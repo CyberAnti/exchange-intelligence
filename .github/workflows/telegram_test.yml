@@ -1,0 +1,86 @@
+
+name: EXCHANGE Telegram Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  telegram-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Test Telegram Delivery
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_GROUP_CHAT_ID: ${{ secrets.TELEGRAM_GROUP_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          token = os.environ["TELEGRAM_BOT_TOKEN"]
+
+          targets = {
+              "PERSONAL": os.environ["TELEGRAM_CHAT_ID"],
+              "GROUP": os.environ["TELEGRAM_GROUP_CHAT_ID"]
+          }
+
+          message = (
+              "◆ EXCHANGE INTELLIGENCE V1.0\n"
+              "━━━━━━━━━━━━━━━━━━━━\n"
+              "🟢 텔레그램 연결 테스트\n\n"
+              "BINANCE : 데이터 확보\n"
+              "BYBIT : 데이터 확보\n"
+              "OKX : 글로벌 공지 검증 중\n"
+              "BITHUMB : 데이터 확보\n"
+              "UPBIT : 대체 경로 검토 중\n\n"
+              "감시 주기 : 5분 예정\n"
+              "발송 대상 : 개인 + 그룹\n"
+              "━━━━━━━━━━━━━━━━━━━━\n"
+              "SYSTEM CONNECTION TEST"
+          )
+
+          failed = False
+
+          for name, chat_id in targets.items():
+              try:
+                  payload = json.dumps({
+                      "chat_id": chat_id,
+                      "text": message
+                  }).encode("utf-8")
+
+                  request = urllib.request.Request(
+                      f"https://api.telegram.org/bot{token}/sendMessage",
+                      data=payload,
+                      headers={
+                          "Content-Type": "application/json"
+                      }
+                  )
+
+                  with urllib.request.urlopen(
+                      request, timeout=20
+                  ) as response:
+                      result = json.load(response)
+
+                  if result.get("ok"):
+                      print(f"{name}: SUCCESS")
+                  else:
+                      print(f"{name}: FAILED")
+                      failed = True
+
+              except Exception as error:
+                  print(f"{name}: FAILED")
+                  print(type(error).__name__)
+                  failed = True
+
+          if failed:
+              raise SystemExit(1)
+
+          print("Dual delivery test complete")
+          PY
