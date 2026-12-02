@@ -1,5 +1,5 @@
 
-name: EXCHANGE Intelligence V1.0
+name: EXCHANGE Intelligence V1.1
 
 on:
   workflow_dispatch:
@@ -40,7 +40,7 @@ jobs:
 
       - name: Check Python syntax
         run: |
-          python -m py_compile sources.py notifier.py monitor.py
+          python -m py_compile sources.py notifier.py monitor.py notifier_v11.py monitor_v11.py
 
       - name: Run EXCHANGE Intelligence
         env:
@@ -48,7 +48,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_GROUP_CHAT_ID: ${{ secrets.TELEGRAM_GROUP_CHAT_ID }}
           TEST_MODE: ${{ inputs.test_mode || 'false' }}
-        run: python monitor.py
+        run: python monitor_v11.py
 
       - name: Save monitoring state
         if: always()
