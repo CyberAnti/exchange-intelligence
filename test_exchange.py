@@ -3,83 +3,91 @@ import requests
 from concurrent.futures import ThreadPoolExecutor
 
 SOURCES = {
-    "BINANCE": (
-        "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query",
-        {"type": 1, "pageNo": 1, "pageSize": 20}
-    ),
-    "BYBIT": (
+    "BYBIT API": (
         "https://api.bybit.com/v5/announcements/index",
         {"locale": "en-US", "limit": 20}
     ),
-    "OKX": (
+    "BYBIT PUBLIC WEB": (
+        "https://announcements.bybit.com/en/",
+        {}
+    ),
+    "UPBIT API": (
+        "https://api-manager.upbit.com/api/v1/announcements",
+        {
+            "os": "web",
+            "page": 1,
+            "per_page": 20,
+            "category": "all"
+        }
+    ),
+    "UPBIT PUBLIC WEB": (
+        "https://upbit.com/service_center/notice",
+        {}
+    ),
+    "BINANCE CHECK": (
+        "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query",
+        {"type": 1, "pageNo": 1, "pageSize": 20}
+    ),
+    "OKX CHECK": (
         "https://www.okx.com/api/v5/support/announcements",
         {}
-    ),
-    "BITHUMB": (
-        "https://api.bithumb.com/v1/notices",
-        {}
-    ),
-    "UPBIT": (
-        "https://api-manager.upbit.com/api/v1/announcements",
-        {"os": "web", "page": 1, "per_page": 20, "category": "all"}
     )
 }
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0",
-    "Accept": "application/json",
-    "Accept-Language": "en-US,en;q=0.9"
+    "User-Agent": "ExchangeIntelligence/1.0",
+    "Accept": "*/*"
 }
 
 
-def check_exchange(item):
+def check(item):
 
     name, (url, params) = item
 
     try:
 
-        response = requests.get(
+        r = requests.get(
             url,
             params=params,
             headers=HEADERS,
             timeout=20
         )
 
-        status = response.status_code
-
-        if status != 200:
-            return f"{name}: FAILED | HTTP {status}"
+        print(f"\n{name}: HTTP {r.status_code}")
+        print(f"Content-Type: {r.headers.get('Content-Type')}")
 
         try:
-            data = response.json()
-        except ValueError:
-            return f"{name}: FAILED | Not JSON"
 
-        return (
-            f"{name}: HTTP 200 | JSON received\n"
-            f"Response: {str(data)[:1500]}"
-        )
+            data = r.json()
+
+            if name == "BINANCE CHECK":
+                catalogs = data.get("data", {}).get("catalogs", [])
+
+                for catalog in catalogs:
+                    print(
+                        catalog.get("catalogName"),
+                        "Articles:",
+                        len(catalog.get("articles", []))
+                    )
+
+            else:
+                print(str(data)[:2000])
+
+        except ValueError:
+
+            print(r.text[:1500])
 
     except Exception as error:
 
-        return f"{name}: FAILED | {type(error).__name__}"
+        print(f"{name}: {type(error).__name__}")
 
 
 print("=" * 55)
 print("EXCHANGE Intelligence V1.0")
-print("Exchange Connection Test")
+print("Secondary Connection Test")
 print("=" * 55)
 
-with ThreadPoolExecutor(max_workers=5) as executor:
+with ThreadPoolExecutor(max_workers=3) as executor:
+    list(executor.map(check, SOURCES.items()))
 
-    results = list(executor.map(
-        check_exchange,
-        SOURCES.items()
-    ))
-
-for result in results:
-
-    print(result)
-    print("-" * 55)
-
-print("Connection test complete")
+print("\nSecondary test complete")
