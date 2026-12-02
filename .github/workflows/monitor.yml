@@ -1,0 +1,66 @@
+
+name: EXCHANGE Intelligence V1.0
+
+on:
+  workflow_dispatch:
+    inputs:
+      test_mode:
+        description: 'Send sample announcements'
+        required: false
+        type: boolean
+        default: false
+
+  schedule:
+    - cron: '2-57/5 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: exchange-intelligence
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          pip install requests deep-translator
+
+      - name: Check Python syntax
+        run: |
+          python -m py_compile sources.py notifier.py monitor.py
+
+      - name: Run EXCHANGE Intelligence
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_GROUP_CHAT_ID: ${{ secrets.TELEGRAM_GROUP_CHAT_ID }}
+          TEST_MODE: ${{ inputs.test_mode || 'false' }}
+        run: python monitor.py
+
+      - name: Save monitoring state
+        if: always()
+        run: |
+          if [ -f state.json ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+            git add state.json
+
+            if ! git diff --cached --quiet; then
+              git commit -m 'Update exchange monitoring state'
+              git push
+            fi
+          fi
