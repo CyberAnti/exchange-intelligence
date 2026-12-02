@@ -1,93 +1,123 @@
 
 import requests
-from concurrent.futures import ThreadPoolExecutor
-
-SOURCES = {
-    "BYBIT API": (
-        "https://api.bybit.com/v5/announcements/index",
-        {"locale": "en-US", "limit": 20}
-    ),
-    "BYBIT PUBLIC WEB": (
-        "https://announcements.bybit.com/en/",
-        {}
-    ),
-    "UPBIT API": (
-        "https://api-manager.upbit.com/api/v1/announcements",
-        {
-            "os": "web",
-            "page": 1,
-            "per_page": 20,
-            "category": "all"
-        }
-    ),
-    "UPBIT PUBLIC WEB": (
-        "https://upbit.com/service_center/notice",
-        {}
-    ),
-    "BINANCE CHECK": (
-        "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query",
-        {"type": 1, "pageNo": 1, "pageSize": 20}
-    ),
-    "OKX CHECK": (
-        "https://www.okx.com/api/v5/support/announcements",
-        {}
-    )
-}
+import re
+import json
+from html.parser import HTMLParser
 
 HEADERS = {
-    "User-Agent": "ExchangeIntelligence/1.0",
-    "Accept": "*/*"
+    "User-Agent": "Mozilla/5.0",
+    "Accept-Language": "en-US,en;q=0.9"
 }
 
 
-def check(item):
+class LinkParser(HTMLParser):
 
-    name, (url, params) = item
+    def __init__(self):
+        super().__init__()
+        self.links = []
 
-    try:
+    def handle_starttag(self, tag, attrs):
 
-        r = requests.get(
-            url,
-            params=params,
-            headers=HEADERS,
-            timeout=20
-        )
+        if tag == "a":
+            href = dict(attrs).get("href", "")
 
-        print(f"\n{name}: HTTP {r.status_code}")
-        print(f"Content-Type: {r.headers.get('Content-Type')}")
-
-        try:
-
-            data = r.json()
-
-            if name == "BINANCE CHECK":
-                catalogs = data.get("data", {}).get("catalogs", [])
-
-                for catalog in catalogs:
-                    print(
-                        catalog.get("catalogName"),
-                        "Articles:",
-                        len(catalog.get("articles", []))
-                    )
-
-            else:
-                print(str(data)[:2000])
-
-        except ValueError:
-
-            print(r.text[:1500])
-
-    except Exception as error:
-
-        print(f"{name}: {type(error).__name__}")
+            if "/article/" in href:
+                self.links.append(href)
 
 
 print("=" * 55)
 print("EXCHANGE Intelligence V1.0")
-print("Secondary Connection Test")
+print("Advanced Source Test")
 print("=" * 55)
 
-with ThreadPoolExecutor(max_workers=3) as executor:
-    list(executor.map(check, SOURCES.items()))
 
-print("\nSecondary test complete")
+# BYBIT
+
+try:
+
+    r = requests.get(
+        "https://announcements.bybit.com/en/",
+        headers=HEADERS,
+        timeout=20
+    )
+
+    print("\n[BYBIT PUBLIC WEB]")
+    print("HTTP:", r.status_code)
+    print("HTML size:", len(r.text))
+
+    parser = LinkParser()
+    parser.feed(r.text)
+
+    links = list(dict.fromkeys(parser.links))
+
+    print("Article links:", len(links))
+
+    for link in links[:10]:
+        print(link)
+
+    match = re.search(
+        r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.*?)</script>',
+        r.text,
+        re.S
+    )
+
+    if match:
+
+        data = json.loads(match.group(1))
+
+        print("NEXT_DATA: FOUND")
+        print("Data preview:")
+        print(json.dumps(
+            data,
+            ensure_ascii=False
+        )[:6000])
+
+    else:
+        print("NEXT_DATA: NOT FOUND")
+
+except Exception as e:
+
+    print("BYBIT ERROR:", type(e).__name__)
+
+
+# OKX
+
+for language in ["en-US", "en-GB", "en"]:
+
+    try:
+
+        r = requests.get(
+            "https://www.okx.com/api/v5/support/announcements",
+            headers={
+                **HEADERS,
+                "Accept-Language": language
+            },
+            timeout=20
+        )
+
+        print("\n[OKX]", language)
+        print("HTTP:", r.status_code)
+
+        if r.status_code == 200:
+
+            data = r.json()
+
+            for page in data.get("data", []):
+
+                details = page.get("details", [])
+
+                print("Articles:", len(details))
+
+                for article in details[:5]:
+
+                    print("TITLE:", article.get("title"))
+                    print("URL:", article.get("url"))
+                    print("TIME:", article.get("pTime"))
+
+    except Exception as e:
+
+        print("OKX ERROR:", type(e).__name__)
+
+
+print("\n" + "=" * 55)
+print("Advanced source test complete")
