@@ -1,123 +1,52 @@
 
 import requests
-import re
-import json
-from html.parser import HTMLParser
-
-HEADERS = {
-    "User-Agent": "Mozilla/5.0",
-    "Accept-Language": "en-US,en;q=0.9"
-}
-
-
-class LinkParser(HTMLParser):
-
-    def __init__(self):
-        super().__init__()
-        self.links = []
-
-    def handle_starttag(self, tag, attrs):
-
-        if tag == "a":
-            href = dict(attrs).get("href", "")
-
-            if "/article/" in href:
-                self.links.append(href)
-
 
 print("=" * 55)
 print("EXCHANGE Intelligence V1.0")
-print("Advanced Source Test")
+print("OKX Global API Test")
 print("=" * 55)
-
-
-# BYBIT
 
 try:
 
-    r = requests.get(
-        "https://announcements.bybit.com/en/",
-        headers=HEADERS,
+    response = requests.get(
+        "https://openapi.okx.com/api/v5/support/announcements",
+        headers={
+            "User-Agent": "Mozilla/5.0",
+            "Accept": "application/json",
+            "Accept-Language": "en-US"
+        },
         timeout=20
     )
 
-    print("\n[BYBIT PUBLIC WEB]")
-    print("HTTP:", r.status_code)
-    print("HTML size:", len(r.text))
+    print("HTTP:", response.status_code)
 
-    parser = LinkParser()
-    parser.feed(r.text)
+    if response.status_code == 200:
 
-    links = list(dict.fromkeys(parser.links))
+        data = response.json()
 
-    print("Article links:", len(links))
+        print("API Code:", data.get("code"))
 
-    for link in links[:10]:
-        print(link)
+        for page in data.get("data", []):
 
-    match = re.search(
-        r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.*?)</script>',
-        r.text,
-        re.S
-    )
+            articles = page.get("details", [])
 
-    if match:
+            print("Total articles:", len(articles))
 
-        data = json.loads(match.group(1))
+            for article in articles:
 
-        print("NEXT_DATA: FOUND")
-        print("Data preview:")
-        print(json.dumps(
-            data,
-            ensure_ascii=False
-        )[:6000])
+                print("-" * 55)
+                print("TITLE:", article.get("title"))
+                print("CATEGORY:", article.get("annType"))
+                print("URL:", article.get("url"))
+                print("TIME:", article.get("pTime"))
 
     else:
-        print("NEXT_DATA: NOT FOUND")
+
+        print(response.text[:1500])
 
 except Exception as e:
 
-    print("BYBIT ERROR:", type(e).__name__)
+    print("ERROR:", type(e).__name__)
 
-
-# OKX
-
-for language in ["en-US", "en-GB", "en"]:
-
-    try:
-
-        r = requests.get(
-            "https://www.okx.com/api/v5/support/announcements",
-            headers={
-                **HEADERS,
-                "Accept-Language": language
-            },
-            timeout=20
-        )
-
-        print("\n[OKX]", language)
-        print("HTTP:", r.status_code)
-
-        if r.status_code == 200:
-
-            data = r.json()
-
-            for page in data.get("data", []):
-
-                details = page.get("details", [])
-
-                print("Articles:", len(details))
-
-                for article in details[:5]:
-
-                    print("TITLE:", article.get("title"))
-                    print("URL:", article.get("url"))
-                    print("TIME:", article.get("pTime"))
-
-    except Exception as e:
-
-        print("OKX ERROR:", type(e).__name__)
-
-
-print("\n" + "=" * 55)
-print("Advanced source test complete")
+print("=" * 55)
+print("OKX Global API Test complete")
