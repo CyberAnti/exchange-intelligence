@@ -192,24 +192,27 @@
     "BITHUMB:1656029": "ad448405f6702733d92b81b8d60f08cafc71230d2a4755ab5f555a7c936aa13f",
     "BINANCE:291569": "d925aa126b5a27908db2a2a2f23b43dfe145555116f8e787acbcf1484a059211",
     "BYBIT:article.artede59b6a6330": "e94d6e6b932b1619bd9d92fa13de1bdf3e18492b380ea255919304ab19622fc2",
-    "BYBIT:article.art66b4073a1e83": "f33153e48c3ce5d7f8b89e31aef3b13fabcf953d8b8856e25facba74bfe50aa2"
+    "BYBIT:article.art66b4073a1e83": "f33153e48c3ce5d7f8b89e31aef3b13fabcf953d8b8856e25facba74bfe50aa2",
+    "BINANCE:291585": "815fc7cabae497a0cafaea25d74d053adcba674cc6a36ae0518d1936047722ba",
+    "BINANCE:291590": "50f930a76a8cf52f71d03af7c12d0db7a31a7445f9d16026945eccdcd5446eff",
+    "BYBIT:article.artb14828fa743f": "a38ed9605790ebfa6c20295128fae9d6ed0fe219c83cfa1e713495c472f28dcf"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-03T19:45:00.679090+09:00"
+      "checked": "2026-12-03T22:01:59.854941+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-03T19:45:00.679304+09:00"
+      "checked": "2026-12-03T22:01:59.855096+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-03T19:45:00.679362+09:00"
+      "checked": "2026-12-03T22:01:59.855116+09:00"
     }
   },
   "report_queue": {}
