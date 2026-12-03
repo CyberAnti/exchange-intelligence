@@ -182,7 +182,7 @@
     "BITHUMB:1656013": "0f77ac09fcf05ee14417776f8172107b601860411451361bec075fc311312008",
     "BYBIT:article.arta3448e2e6e1a": "9bec2d3061a5bdbed729a6f8167aa88df3330de4812e083f4153029144334bfc",
     "BYBIT:article.art8c7f26891886": "89906e26315bbab5e0db812708da15d29ff28e4d7a75f933da9027f8647d0877",
-    "BITHUMB:1656026": "e4894171b733428a8f72895612739230a921bab57489ad367f4b86428700fe85",
+    "BITHUMB:1656026": "1595a47d584612f5263c8d09d630e040a1e242d2f314597779bc8d55e0d08e09",
     "BITHUMB:1656017": "0a2d5bb67f80b0cd170dbdd7134115c32f6bf1cf736d58dc96f14602fc80dc99",
     "BITHUMB:1656023": "83b8492d3c105b852ddf1457e6e9229788346f797b80fc3cc63640d128c0fcc9",
     "BITHUMB:1656016": "e8d0a8ef0d8e12de8e6d0bf31c19ebc4b11d56765985686e2058caeab3b6a3dc"
@@ -192,17 +192,17 @@
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-03T12:40:42.269378+09:00"
+      "checked": "2026-12-03T14:57:01.753086+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-03T12:40:42.269582+09:00"
+      "checked": "2026-12-03T14:57:01.753245+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-03T12:40:42.269611+09:00"
+      "checked": "2026-12-03T14:57:01.753267+09:00"
     }
   },
   "report_queue": {}
