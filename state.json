@@ -183,7 +183,7 @@
     "BYBIT:article.arta3448e2e6e1a": "9bec2d3061a5bdbed729a6f8167aa88df3330de4812e083f4153029144334bfc",
     "BYBIT:article.art8c7f26891886": "89906e26315bbab5e0db812708da15d29ff28e4d7a75f933da9027f8647d0877",
     "BITHUMB:1656026": "1595a47d584612f5263c8d09d630e040a1e242d2f314597779bc8d55e0d08e09",
-    "BITHUMB:1656017": "0a2d5bb67f80b0cd170dbdd7134115c32f6bf1cf736d58dc96f14602fc80dc99",
+    "BITHUMB:1656017": "4f2aeb78430f24f6619ce827b6467a72be7d58acca5dce83f0a260a6a003c509",
     "BITHUMB:1656023": "83b8492d3c105b852ddf1457e6e9229788346f797b80fc3cc63640d128c0fcc9",
     "BITHUMB:1656016": "e8d0a8ef0d8e12de8e6d0bf31c19ebc4b11d56765985686e2058caeab3b6a3dc",
     "BINANCE:291546": "ece6a20c41e18a62a29f742c6238a304f896634357763d8631e75be4a20f43ad",
@@ -196,24 +196,25 @@
     "BINANCE:291585": "815fc7cabae497a0cafaea25d74d053adcba674cc6a36ae0518d1936047722ba",
     "BINANCE:291590": "50f930a76a8cf52f71d03af7c12d0db7a31a7445f9d16026945eccdcd5446eff",
     "BYBIT:article.artb14828fa743f": "a38ed9605790ebfa6c20295128fae9d6ed0fe219c83cfa1e713495c472f28dcf",
-    "BITHUMB:1656031": "66f33b1b2584080de5672bc0ca654cdf8097f9eafba343a365d8fbe28bcf7fde"
+    "BITHUMB:1656031": "66f33b1b2584080de5672bc0ca654cdf8097f9eafba343a365d8fbe28bcf7fde",
+    "BINANCE:291594": "3694e1aeb26d1cccbfac4b78262e93bb1e4c6b18158a59d85162d2cb8235f2ab"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-04T11:56:06.450793+09:00"
+      "checked": "2026-12-04T13:06:19.263090+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-04T11:56:06.451020+09:00"
+      "checked": "2026-12-04T13:06:19.263311+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-04T11:56:06.451053+09:00"
+      "checked": "2026-12-04T13:06:19.263337+09:00"
     }
   },
   "report_queue": {}
