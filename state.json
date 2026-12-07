@@ -219,26 +219,29 @@
     "BYBIT:article.artc721bfa711e5": "b403949a936bcf2bfbe6c0ee4d778915747ec682fd2aa0089f385c031f093ff6",
     "BITHUMB:1656053": "24f36856749d0fa38dec81eb1150ac771bf0928d29081aa65658f1bc79120123",
     "BYBIT:article.art54a2c39f03f9": "7539ea0f52830be9424cd6aca13c5c1d9877a36203bb6e5269d9332152e342c6",
-    "BITHUMB:1656056": "e628e1f0158510e471decffe1a5141b6f7c6ef89ea3b4d3b1d4b3a7996ea62be",
+    "BITHUMB:1656056": "1b29bff572c1664fbafef73162a3bacc774faf6b74d6b6fde95e3060d6cf185b",
     "BITHUMB:1656054": "0f33637d2cdd948f9be72352e7802c9b528a304031222f4c6b7734916359e79b",
-    "BINANCE:291690": "22758d7efc04967a6bbef3daadff98abda05af7a2ee3ec38cba55377da1bddc7"
+    "BINANCE:291690": "22758d7efc04967a6bbef3daadff98abda05af7a2ee3ec38cba55377da1bddc7",
+    "BINANCE:291705": "291a7721ac8cb644ec20e0d0b3842ff324f2c8b7b441ec9686d5d0cb1774cc83",
+    "BYBIT:article.art219473402301": "b26a9f2042cc542c9a47d6ad5fe5e2d6a68cdb5afad085d6e4ad367897dae630",
+    "BYBIT:article.artd767b35b0102": "2f53c1c2c8ac4bc56c5c553fa0ca78653b2abf9e47be40bc0a49ce8271261ff6"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-07T18:58:35.327103+09:00"
+      "checked": "2026-12-07T20:03:42.639226+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-07T18:58:35.327336+09:00"
+      "checked": "2026-12-07T20:03:42.639407+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-07T18:58:35.327362+09:00"
+      "checked": "2026-12-07T20:03:42.639431+09:00"
     }
   },
   "report_queue": {
@@ -316,6 +319,25 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 18:58 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스 선물은 여러 개의 TradFi USDⓈ 마진 무기한 계약을 출시합니다(2026-12-08)\n<i>Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)</i>\n12/07 18:45:04 · <a href=\"https://www.binance.com/en/support/announcement/13229760a8d2412eb063f6005c3229f8\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n마인드네트워크(FHE) 원화 마켓 추가\n🔄 기존 공지 변경\n12/07 17:28:08 · <a href=\"https://feed.bithumb.com/notice/1656056\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "1be9999239dc7ae874629dfcb207a76b1a0a2a43ce19adff7512f071e02a499a": {
+      "events": [
+        "BINANCE:291705:291a7721ac8cb644ec20e0d0b3842ff324f2c8b7b441ec9686d5d0cb1774cc83",
+        "BYBIT:article.art219473402301:b26a9f2042cc542c9a47d6ad5fe5e2d6a68cdb5afad085d6e4ad367897dae630",
+        "BYBIT:article.artd767b35b0102:2f53c1c2c8ac4bc56c5c553fa0ca78653b2abf9e47be40bc0a49ce8271261ff6",
+        "BITHUMB:1656056:1b29bff572c1664fbafef73162a3bacc774faf6b74d6b6fde95e3060d6cf185b"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 20:03 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔴 <b>거래지원 종료</b>\n바이낸스 마진 및 대출은 2026년 12월 11일에 GLMR, PORTO를 상장 폐지합니다\n<i>Binance Margin And Loans Will Delist GLMR, PORTO on 2026-12-11</i>\n12/07 20:00:04 · <a href=\"https://www.binance.com/en/support/announcement/4ac62a4fbc444662a667fc6912feb82d\">원문 보기</a>\n\n<b>🟠 BYBIT · 2건</b>\n\n🎁 <b>이벤트</b>\nBybit Pay의 새로운 소식: 최대 10% 캐시백으로 Steam 충전 가능\n<i>New on Bybit Pay: Steam Top-Up With Up to 10% Cashback</i>\n12/07 19:19:49 · <a href=\"https://announcements.bybit.com/en/article/new-on-bybit-pay-steam-top-up-with-up-to-10-cashback--artd767b35b0102/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\nEasy Earn(Flexible Savings)을 위한 6가지 새로운 자산을 살펴보세요!\n<i>Explore 6 new assets for Easy Earn (Flexible Savings)!</i>\n12/07 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/explore-6-new-assets-for-easy-earn-flexible-savings--art219473402301/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n마인드네트워크(FHE) 원화 마켓 추가\n🔄 기존 공지 변경\n12/07 17:28:08 · <a href=\"https://feed.bithumb.com/notice/1656056\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
