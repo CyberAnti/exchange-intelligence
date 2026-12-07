@@ -215,24 +215,26 @@
     "BITHUMB:1656040": "e7dafde868fd7d999dbc4813892d8455c41e651867cf1bc61073441236f52e28",
     "BINANCE:291656": "aa440f589db4c649eafe98de23b136638fc79b6ee84537e24a7f857f14c413ca",
     "BINANCE:291676": "11578f1635415444bb0063d426326ae9a9c7376ca189db6a6d9f9b4c18c8e213",
-    "BITHUMB:1656052": "1c2615843553d0c6dc31c276b7018a804cf2c1b43367bfe435abfb96003b2472"
+    "BITHUMB:1656052": "1c2615843553d0c6dc31c276b7018a804cf2c1b43367bfe435abfb96003b2472",
+    "BYBIT:article.artc721bfa711e5": "b403949a936bcf2bfbe6c0ee4d778915747ec682fd2aa0089f385c031f093ff6",
+    "BITHUMB:1656053": "24f36856749d0fa38dec81eb1150ac771bf0928d29081aa65658f1bc79120123"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-07T13:51:32.066307+09:00"
+      "checked": "2026-12-07T14:55:20.118382+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-07T13:51:32.066483+09:00"
+      "checked": "2026-12-07T14:55:20.118626+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-07T13:51:32.066503+09:00"
+      "checked": "2026-12-07T14:55:20.118662+09:00"
     }
   },
   "report_queue": {
@@ -258,6 +260,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 13:51 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n캐스퍼(CSPR) 입출금 일시 중지 안내 (12/08 오후 6시~)\n12/07 12:30:00 · <a href=\"https://feed.bithumb.com/notice/1656052\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "ec486d362d49d84e78c8558c2e540ef25af0820a1d08a854d919006b14206833": {
+      "events": [
+        "BYBIT:article.artc721bfa711e5:b403949a936bcf2bfbe6c0ee4d778915747ec682fd2aa0089f385c031f093ff6",
+        "BITHUMB:1656053:24f36856749d0fa38dec81eb1150ac771bf0928d29081aa65658f1bc79120123"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 14:55 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🟠 <b>입출금</b>\nNEAR 프로토콜(NEAR) 네트워크 입출금 중단 안내 (2026.12.07)\n<i>Notice of Suspension for NEAR Protocol (NEAR) Network Deposit and Withdrawal (Dec 07, 2026)</i>\n12/07 14:26:09 · <a href=\"https://announcements.bybit.com/en/article/notice-of-suspension-for-near-protocol-near-network-deposit-and-withdrawal-dec-07-2026--artc721bfa711e5/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n스택스(STX) 입출금 일시 중지 안내 (12/09 오후 6시~)\n12/07 14:00:00 · <a href=\"https://feed.bithumb.com/notice/1656053\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
