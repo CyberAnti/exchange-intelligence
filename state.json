@@ -225,24 +225,25 @@
     "BINANCE:291705": "291a7721ac8cb644ec20e0d0b3842ff324f2c8b7b441ec9686d5d0cb1774cc83",
     "BYBIT:article.art219473402301": "b26a9f2042cc542c9a47d6ad5fe5e2d6a68cdb5afad085d6e4ad367897dae630",
     "BYBIT:article.artd767b35b0102": "2f53c1c2c8ac4bc56c5c553fa0ca78653b2abf9e47be40bc0a49ce8271261ff6",
-    "BITHUMB:1656059": "ef662523d5c81043a4c543ebdaaf8d8f509544d9efa4ab0ea0a8d625b09c39da"
+    "BITHUMB:1656059": "ef662523d5c81043a4c543ebdaaf8d8f509544d9efa4ab0ea0a8d625b09c39da",
+    "BINANCE:291719": "5bdc52059d7a9b9f9c9c0a664b5cb16685c102ae5d8f3dac809307b8e5dded64"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-07T21:58:01.712132+09:00"
+      "checked": "2026-12-07T23:22:20.091853+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-07T21:58:01.712339+09:00"
+      "checked": "2026-12-07T23:22:20.092036+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-07T21:58:01.712369+09:00"
+      "checked": "2026-12-07T23:22:20.092063+09:00"
     }
   },
   "report_queue": {
@@ -355,6 +356,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 20:58 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n리추얼(RITUAL) 입출금 일시 중지 안내 (12/07 오후 7시 10분~)\n12/07 19:10:00 · <a href=\"https://feed.bithumb.com/notice/1656059\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "2bde6dc6cc660ba8886b37b75d49eadd3e09a6315992a75715e32e8c3b05b591": {
+      "events": [
+        "BINANCE:291719:5bdc52059d7a9b9f9c9c0a664b5cb16685c102ae5d8f3dac809307b8e5dded64"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 23:22 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 KOL 소개 프로그램 시즌 3: KOL을 소개하고 최대 8,000 USDC를 획득하세요\n<i>Binance KOL Introduction Program Season 3: Introduce KOLs and Earn Up to 8,000 USDC</i>\n12/07 22:00:05 · <a href=\"https://www.binance.com/en/support/announcement/438d392f92a84049ad03fb4bfa99ebc5\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
