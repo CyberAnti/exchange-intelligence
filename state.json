@@ -217,24 +217,27 @@
     "BINANCE:291676": "11578f1635415444bb0063d426326ae9a9c7376ca189db6a6d9f9b4c18c8e213",
     "BITHUMB:1656052": "1c2615843553d0c6dc31c276b7018a804cf2c1b43367bfe435abfb96003b2472",
     "BYBIT:article.artc721bfa711e5": "b403949a936bcf2bfbe6c0ee4d778915747ec682fd2aa0089f385c031f093ff6",
-    "BITHUMB:1656053": "24f36856749d0fa38dec81eb1150ac771bf0928d29081aa65658f1bc79120123"
+    "BITHUMB:1656053": "24f36856749d0fa38dec81eb1150ac771bf0928d29081aa65658f1bc79120123",
+    "BYBIT:article.art54a2c39f03f9": "7539ea0f52830be9424cd6aca13c5c1d9877a36203bb6e5269d9332152e342c6",
+    "BITHUMB:1656056": "e00051a09012d56b0a9d4b1dbb58ef6f299e93bcd8b9c9e60f62bb1e75ac079f",
+    "BITHUMB:1656054": "0f33637d2cdd948f9be72352e7802c9b528a304031222f4c6b7734916359e79b"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-07T16:06:05.488714+09:00"
+      "checked": "2026-12-07T17:47:11.702254+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-07T16:06:05.488946+09:00"
+      "checked": "2026-12-07T17:47:11.702423+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-07T16:06:05.488977+09:00"
+      "checked": "2026-12-07T17:47:11.702467+09:00"
     }
   },
   "report_queue": {
@@ -277,6 +280,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 14:55 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🟠 <b>입출금</b>\nNEAR 프로토콜(NEAR) 네트워크 입출금 중단 안내 (2026.12.07)\n<i>Notice of Suspension for NEAR Protocol (NEAR) Network Deposit and Withdrawal (Dec 07, 2026)</i>\n12/07 14:26:09 · <a href=\"https://announcements.bybit.com/en/article/notice-of-suspension-for-near-protocol-near-network-deposit-and-withdrawal-dec-07-2026--artc721bfa711e5/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n스택스(STX) 입출금 일시 중지 안내 (12/09 오후 6시~)\n12/07 14:00:00 · <a href=\"https://feed.bithumb.com/notice/1656053\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "1e516526f5780edbaade18cad92f591caff16a5d15f5c336139cbdfb61999332": {
+      "events": [
+        "BYBIT:article.art54a2c39f03f9:7539ea0f52830be9424cd6aca13c5c1d9877a36203bb6e5269d9332152e342c6",
+        "BITHUMB:1656056:e00051a09012d56b0a9d4b1dbb58ef6f299e93bcd8b9c9e60f62bb1e75ac079f",
+        "BITHUMB:1656054:0f33637d2cdd948f9be72352e7802c9b528a304031222f4c6b7734916359e79b"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 17:47 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit, BNB 스마트 체인(BSC) v1.8.2 네트워크 업그레이드 지원\n<i>Bybit to Support BNB Smart Chain (BSC) v1.8.2 Network Upgrade</i>\n12/07 17:40:01 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-bnb-smart-chain-bsc-v1-8-2-network-upgrade--art54a2c39f03f9/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟢 <b>신규 상장</b>\n마인드네트워크(FHE) 원화 마켓 추가\n12/07 17:28:08 · <a href=\"https://feed.bithumb.com/notice/1656056\">원문 보기</a>\n\n\n🟣 <b>에어드롭</b>\n12월 1주차 가스(GAS) 에어드랍 지급 안내\n12/07 15:30:57 · <a href=\"https://feed.bithumb.com/notice/1656054\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
