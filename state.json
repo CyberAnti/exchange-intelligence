@@ -213,25 +213,43 @@
     "BYBIT:article.art1f7f758852a6": "84d43816dd335e60026af7c62a7e3598d2057272bdeff0be2484a8664e614497",
     "BINANCE:291636": "37907bf1baef052ab4b265ba283c6cd48e12a75e246794c55a47d2cfa87fafa5",
     "BITHUMB:1656040": "e7dafde868fd7d999dbc4813892d8455c41e651867cf1bc61073441236f52e28",
-    "BINANCE:291656": "aa440f589db4c649eafe98de23b136638fc79b6ee84537e24a7f857f14c413ca"
+    "BINANCE:291656": "aa440f589db4c649eafe98de23b136638fc79b6ee84537e24a7f857f14c413ca",
+    "BINANCE:291676": "11578f1635415444bb0063d426326ae9a9c7376ca189db6a6d9f9b4c18c8e213"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-07T10:28:30.616743+09:00"
+      "checked": "2026-12-07T11:34:37.256248+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-07T10:28:30.616930+09:00"
+      "checked": "2026-12-07T11:34:37.256470+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-07T10:28:30.616954+09:00"
+      "checked": "2026-12-07T11:34:37.256496+09:00"
     }
   },
-  "report_queue": {}
+  "report_queue": {
+    "e3f660c86dc89179eff1d31eeb6613ce238b39577849a0ef5727d9b218f8d127": {
+      "events": [
+        "BINANCE:291676:11578f1635415444bb0063d426326ae9a9c7376ca189db6a6d9f9b4c18c8e213"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 11:34 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n오늘의 단어: BNB 보상을 잠금 해제하려면 &quot;바이낸스의 홍콩 주식&quot;에 대한 지식을 테스트해보세요!\n<i>Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards!</i>\n12/07 11:00:03 · <a href=\"https://www.binance.com/en/support/announcement/5cc98c2c05994a828b152be4232a3913\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    }
+  }
 }
