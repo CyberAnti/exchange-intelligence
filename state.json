@@ -219,25 +219,26 @@
     "BYBIT:article.artc721bfa711e5": "b403949a936bcf2bfbe6c0ee4d778915747ec682fd2aa0089f385c031f093ff6",
     "BITHUMB:1656053": "24f36856749d0fa38dec81eb1150ac771bf0928d29081aa65658f1bc79120123",
     "BYBIT:article.art54a2c39f03f9": "7539ea0f52830be9424cd6aca13c5c1d9877a36203bb6e5269d9332152e342c6",
-    "BITHUMB:1656056": "e00051a09012d56b0a9d4b1dbb58ef6f299e93bcd8b9c9e60f62bb1e75ac079f",
-    "BITHUMB:1656054": "0f33637d2cdd948f9be72352e7802c9b528a304031222f4c6b7734916359e79b"
+    "BITHUMB:1656056": "e628e1f0158510e471decffe1a5141b6f7c6ef89ea3b4d3b1d4b3a7996ea62be",
+    "BITHUMB:1656054": "0f33637d2cdd948f9be72352e7802c9b528a304031222f4c6b7734916359e79b",
+    "BINANCE:291690": "22758d7efc04967a6bbef3daadff98abda05af7a2ee3ec38cba55377da1bddc7"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-07T17:47:11.702254+09:00"
+      "checked": "2026-12-07T18:58:35.327103+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-07T17:47:11.702423+09:00"
+      "checked": "2026-12-07T18:58:35.327336+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-07T17:47:11.702467+09:00"
+      "checked": "2026-12-07T18:58:35.327362+09:00"
     }
   },
   "report_queue": {
@@ -298,6 +299,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 17:47 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit, BNB 스마트 체인(BSC) v1.8.2 네트워크 업그레이드 지원\n<i>Bybit to Support BNB Smart Chain (BSC) v1.8.2 Network Upgrade</i>\n12/07 17:40:01 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-bnb-smart-chain-bsc-v1-8-2-network-upgrade--art54a2c39f03f9/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟢 <b>신규 상장</b>\n마인드네트워크(FHE) 원화 마켓 추가\n12/07 17:28:08 · <a href=\"https://feed.bithumb.com/notice/1656056\">원문 보기</a>\n\n\n🟣 <b>에어드롭</b>\n12월 1주차 가스(GAS) 에어드랍 지급 안내\n12/07 15:30:57 · <a href=\"https://feed.bithumb.com/notice/1656054\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "2c7d199d54c54281e04281bb571c264940ba5e27f00dd5a238e4b4a43c67605d": {
+      "events": [
+        "BINANCE:291690:22758d7efc04967a6bbef3daadff98abda05af7a2ee3ec38cba55377da1bddc7",
+        "BITHUMB:1656056:e628e1f0158510e471decffe1a5141b6f7c6ef89ea3b4d3b1d4b3a7996ea62be"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.07 18:58 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스 선물은 여러 개의 TradFi USDⓈ 마진 무기한 계약을 출시합니다(2026-12-08)\n<i>Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)</i>\n12/07 18:45:04 · <a href=\"https://www.binance.com/en/support/announcement/13229760a8d2412eb063f6005c3229f8\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n마인드네트워크(FHE) 원화 마켓 추가\n🔄 기존 공지 변경\n12/07 17:28:08 · <a href=\"https://feed.bithumb.com/notice/1656056\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
