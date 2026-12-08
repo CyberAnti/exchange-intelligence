@@ -231,24 +231,25 @@
     "BINANCE:291730": "142c724320cbec024dd633ef60c6705bb5eb201961dd12ce4edac7d67a958988",
     "BINANCE:291728": "477febcf71ace1561abebe1d66d7f05427576560b8ad002ad17b3fec50c950cf",
     "BINANCE:291748": "9ea6da4dba198eb8c3752a44730713906c05f8cfeec05c972c2482bdef931cd2",
-    "BINANCE:291733": "9606758d2b32c606c7d63bb4da5da74f78d38b0307621409048139e6284e7409"
+    "BINANCE:291733": "9606758d2b32c606c7d63bb4da5da74f78d38b0307621409048139e6284e7409",
+    "BINANCE:291789": "8eceb704091a7678ba53200b308bd730b99ecb46da225677fdd7bec86aac9393"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-08T13:43:24.105580+09:00"
+      "checked": "2026-12-08T14:39:28.929829+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-08T13:43:24.105798+09:00"
+      "checked": "2026-12-08T14:39:28.930013+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-08T13:43:24.105857+09:00"
+      "checked": "2026-12-08T14:39:28.930036+09:00"
     }
   },
   "report_queue": {
@@ -427,6 +428,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 12:42 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🎁 <b>이벤트</b>\n바이낸스, 모든 사용자를 위한 RWUSD 거래 수수료 제로 프로모션 업데이트\n<i>Binance Updates the RWUSD Zero Trading Fee Promotion for All Users</i>\n12/08 12:30:10 · <a href=\"https://www.binance.com/en/support/announcement/d579912042e845428ffe86c46a55df0d\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\n바이낸스는 2026년 12월 22일에 GLMR, GNS, HEI, MOVR을 상장 폐지합니다\n<i>Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22</i>\n12/08 12:00:11 · <a href=\"https://www.binance.com/en/support/announcement/a9b5f94d2f3b4c8c9acf1ce01aae75de\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "206a8a70a9a3623a0ad63984e841857df8e87aaec9b54bd0098bbb5d54f213b8": {
+      "events": [
+        "BINANCE:291789:8eceb704091a7678ba53200b308bd730b99ecb46da225677fdd7bec86aac9393"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 14:39 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스 마진 시스템 점검이 2026년 12월 18일로 연기됨: 특정 주문 유형이 취소됩니다\n<i>Binance Margin System Maintenance Postponed to 2026-12-18: Certain Order Types Will Be Canceled</i>\n12/08 14:00:03 · <a href=\"https://www.binance.com/en/support/announcement/1339c9dd1c284d43b5a0a43d58d210f6\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
