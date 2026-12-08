@@ -227,7 +227,7 @@
     "BYBIT:article.artd767b35b0102": "2f53c1c2c8ac4bc56c5c553fa0ca78653b2abf9e47be40bc0a49ce8271261ff6",
     "BITHUMB:1656059": "ef662523d5c81043a4c543ebdaaf8d8f509544d9efa4ab0ea0a8d625b09c39da",
     "BINANCE:291719": "5bdc52059d7a9b9f9c9c0a664b5cb16685c102ae5d8f3dac809307b8e5dded64",
-    "BITHUMB:1656060": "396f1ac03bfdc7695e52215ed76c698b6d92721d89d5b30aa1421c24972e592d",
+    "BITHUMB:1656060": "f385055dff0e726ce6ce3b63f44a3215465fc96b4907b1e562fad9d184618cf9",
     "BINANCE:291730": "142c724320cbec024dd633ef60c6705bb5eb201961dd12ce4edac7d67a958988",
     "BINANCE:291728": "477febcf71ace1561abebe1d66d7f05427576560b8ad002ad17b3fec50c950cf",
     "BINANCE:291748": "9ea6da4dba198eb8c3752a44730713906c05f8cfeec05c972c2482bdef931cd2",
@@ -250,17 +250,17 @@
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-08T18:56:13.547472+09:00"
+      "checked": "2026-12-08T19:48:08.302307+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-08T18:56:13.547704+09:00"
+      "checked": "2026-12-08T19:48:08.302480+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-08T18:56:13.547736+09:00"
+      "checked": "2026-12-08T19:48:08.302504+09:00"
     }
   },
   "report_queue": {
@@ -526,6 +526,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 18:56 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 7건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스는 3개의 bStocks 토큰화 증권을 담보 자산으로 추가할 예정입니다 - 2026-12-09\n<i>Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09</i>\n12/08 18:30:05 · <a href=\"https://www.binance.com/en/support/announcement/f06c83e4cb8c49b49920120335584004\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n바이낸스 거래소, 바이낸스 현물/전환에 새로운 Costco, Xiaomi Corp 및 Zhongji Innolight Co Ltd bStocks 거래 쌍 추가 - 2026-12-09\n<i>Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09</i>\n12/08 18:00:03 · <a href=\"https://www.binance.com/en/support/announcement/153f84a0fadc4700aa48f1725ad164f9\">원문 보기</a>\n\n<b>🟠 BYBIT · 4건</b>\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 8일 오전 11시(UTC) Bybit TradFi Perpetual에 ANUUUSDT 상장\n<i>New listing: Listing of ANUUUSDT on Bybit TradFi Perpetual on Dec 8, 2026, 11:00AM UTC</i>\n12/08 18:39:38 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-anuuusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--arta38ea1741304/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 8일 오전 11시(UTC) Bybit TradFi Perpetual에 RBLXUSDT 상장\n<i>New listing: Listing of RBLXUSDT on Bybit TradFi Perpetual on Dec 8, 2026, 11:00AM UTC</i>\n12/08 18:39:34 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-rblxusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--art4297e3c0bcba/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 8일 오전 11시(UTC) Bybit TradFi Perpetual에 QBTSUSDT 상장\n<i>New listing: Listing of QBTSUSDT on Bybit TradFi Perpetual on Dec 8, 2026, 11:00AM UTC</i>\n12/08 18:39:30 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-qbtsusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--art16ec64535ab8/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 8일 오전 11시(UTC) Bybit TradFi Perpetual에 DAMDUSDT 상장\n<i>New listing: Listing of DAMDUSDT on Bybit TradFi Perpetual on Dec 8, 2026, 11:00AM UTC</i>\n12/08 18:39:26 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-damdusdt-on-bybit-tradfi-perpetual-on-dec-8-2026-11-00am-utc--artccc1517e9e6a/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n아카시네트워크(AKT) 입출금 일시 중지 안내 (12/09 오후 7시~)\n12/08 18:30:00 · <a href=\"https://feed.bithumb.com/notice/1656082\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "138471d8ff79c496e0a2604ec1207753e0b244fe631d0b4a459691db1897bee5": {
+      "events": [
+        "BITHUMB:1656060:f385055dff0e726ce6ce3b63f44a3215465fc96b4907b1e562fad9d184618cf9"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 19:48 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n마인드네트워크(FHE) 입출금 일시 중지 안내 (12/08 재개)\n🔄 기존 공지 변경\n12/08 09:35:00 · <a href=\"https://feed.bithumb.com/notice/1656060\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
