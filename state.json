@@ -247,24 +247,25 @@
     "BINANCE:291880": "8ff40a1be1dfc8ec381481df9750180beec5b42a3c569a10f62de47e13eabfa5",
     "BYBIT:article.art0cf92c16af8b": "b1db267ecc5f701ecea742433ecd7a5b138dbaa3d6ec37bbd5512d91ed12c22a",
     "BITHUMB:1656083": "111fe4ffa3bd1dcf22adc0ff1fa66e7fece6df9407b29b540be3b73c263b2462",
-    "BINANCE:291883": "efe7bf4b2d62c3e276c7bbfdc434e0868ef5242c297fd9f2655ab418476bb2b6"
+    "BINANCE:291883": "efe7bf4b2d62c3e276c7bbfdc434e0868ef5242c297fd9f2655ab418476bb2b6",
+    "BITHUMB:1656084": "6e9f3f7fc4ea198dbf6559bf63d9697b1ad54503b66d286a4580bfffab08f769"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-09T01:52:09.502946+09:00"
+      "checked": "2026-12-09T02:42:39.227256+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-09T01:52:09.503134+09:00"
+      "checked": "2026-12-09T02:42:39.227525+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-09T01:52:09.503158+09:00"
+      "checked": "2026-12-09T02:42:39.227589+09:00"
     }
   },
   "report_queue": {
@@ -580,6 +581,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 21:47 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nBinance AI Pro의 전략 허브 소개\n<i>Introducing Strategy Hub on Binance AI Pro</i>\n12/08 21:00:02 · <a href=\"https://www.binance.com/en/support/announcement/03177aaff93747d1ab3bcb61cfc45c13\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "624cb9b11bf422a717addc3924c813c7b2d11840c0376427dd8625040c476cf4": {
+      "events": [
+        "BITHUMB:1656084:6e9f3f7fc4ea198dbf6559bf63d9697b1ad54503b66d286a4580bfffab08f769"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 02:42 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n테더(USDT) Kaia 네트워크 출금 일시 중단 안내\n12/09 01:35:00 · <a href=\"https://feed.bithumb.com/notice/1656084\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
