@@ -232,24 +232,25 @@
     "BINANCE:291728": "477febcf71ace1561abebe1d66d7f05427576560b8ad002ad17b3fec50c950cf",
     "BINANCE:291748": "9ea6da4dba198eb8c3752a44730713906c05f8cfeec05c972c2482bdef931cd2",
     "BINANCE:291733": "9606758d2b32c606c7d63bb4da5da74f78d38b0307621409048139e6284e7409",
-    "BINANCE:291789": "8eceb704091a7678ba53200b308bd730b99ecb46da225677fdd7bec86aac9393"
+    "BINANCE:291789": "8eceb704091a7678ba53200b308bd730b99ecb46da225677fdd7bec86aac9393",
+    "BINANCE:291803": "9f27e5562dd77fa8ba8905c9384ee2efc462742b6aa56df6b5508c8b875273e3"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-08T14:39:28.929829+09:00"
+      "checked": "2026-12-08T15:35:18.691333+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-08T14:39:28.930013+09:00"
+      "checked": "2026-12-08T15:35:18.691564+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-08T14:39:28.930036+09:00"
+      "checked": "2026-12-08T15:35:18.691590+09:00"
     }
   },
   "report_queue": {
@@ -444,6 +445,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 14:39 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스 마진 시스템 점검이 2026년 12월 18일로 연기됨: 특정 주문 유형이 취소됩니다\n<i>Binance Margin System Maintenance Postponed to 2026-12-18: Certain Order Types Will Be Canceled</i>\n12/08 14:00:03 · <a href=\"https://www.binance.com/en/support/announcement/1339c9dd1c284d43b5a0a43d58d210f6\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "5206750eade168fdcf2c8c214f68481079104f207cf67eebaf6752f718a69e5f": {
+      "events": [
+        "BINANCE:291803:9f27e5562dd77fa8ba8905c9384ee2efc462742b6aa56df6b5508c8b875273e3"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 15:35 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n다수의 USDⓈ-M 영구 선물 계약에 대한 호가 단위 업데이트(2026-12-09)\n<i>Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-09)</i>\n12/08 15:00:06 · <a href=\"https://www.binance.com/en/support/announcement/09f67956f86949e886ab5f0d56c70050\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
