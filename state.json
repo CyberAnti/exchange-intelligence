@@ -227,24 +227,26 @@
     "BYBIT:article.artd767b35b0102": "2f53c1c2c8ac4bc56c5c553fa0ca78653b2abf9e47be40bc0a49ce8271261ff6",
     "BITHUMB:1656059": "ef662523d5c81043a4c543ebdaaf8d8f509544d9efa4ab0ea0a8d625b09c39da",
     "BINANCE:291719": "5bdc52059d7a9b9f9c9c0a664b5cb16685c102ae5d8f3dac809307b8e5dded64",
-    "BITHUMB:1656060": "396f1ac03bfdc7695e52215ed76c698b6d92721d89d5b30aa1421c24972e592d"
+    "BITHUMB:1656060": "396f1ac03bfdc7695e52215ed76c698b6d92721d89d5b30aa1421c24972e592d",
+    "BINANCE:291730": "142c724320cbec024dd633ef60c6705bb5eb201961dd12ce4edac7d67a958988",
+    "BINANCE:291728": "477febcf71ace1561abebe1d66d7f05427576560b8ad002ad17b3fec50c950cf"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-08T10:49:53.163195+09:00"
+      "checked": "2026-12-08T11:44:59.215176+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-08T10:49:53.163359+09:00"
+      "checked": "2026-12-08T11:44:59.215433+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-08T10:49:53.163380+09:00"
+      "checked": "2026-12-08T11:44:59.215468+09:00"
     }
   },
   "report_queue": {
@@ -389,6 +391,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 10:49 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n마인드네트워크(FHE) 입출금 일시 중지 안내 (12/08 오전 9시 45분~)\n12/08 09:35:00 · <a href=\"https://feed.bithumb.com/notice/1656060\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "cce85ad38b39b01ceaf11f1973502c801bc08f3d527c26bba771b1c2840293da": {
+      "events": [
+        "BINANCE:291730:142c724320cbec024dd633ef60c6705bb5eb201961dd12ce4edac7d67a958988",
+        "BINANCE:291728:477febcf71ace1561abebe1d66d7f05427576560b8ad002ad17b3fec50c950cf"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 11:44 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n⚪ <b>일반 공지</b>\nUSDⓈ마진 SNXXUSDT 무기한 계약 규모 조정 완료 시점 연기 안내 (2026-12-08)\n<i>Contract Size Adjustment Completion Time of USDⓈ-Margined SNXXUSDT Perpetual Contract Will Be Postponed (2026-12-08)</i>\n12/08 11:05:32 · <a href=\"https://www.binance.com/en/support/announcement/ff5b128950214e5bb78bc000f5c6cd44\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n바이낸스 수익 업데이트 주요 ETF: 현금 관리를 넘어 다양한 성장으로 나아가세요\n<i>Binance Earn Updates Featured ETF: Go Beyond Cash Management to Diversified Growth and More</i>\n12/08 11:00:14 · <a href=\"https://www.binance.com/en/support/announcement/7dbe82dfa015429dacd98dfb89954d94\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
