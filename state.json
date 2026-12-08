@@ -235,24 +235,25 @@
     "BINANCE:291789": "8eceb704091a7678ba53200b308bd730b99ecb46da225677fdd7bec86aac9393",
     "BINANCE:291803": "9f27e5562dd77fa8ba8905c9384ee2efc462742b6aa56df6b5508c8b875273e3",
     "BINANCE:291818": "65bbba33d51c3b80c9754a67cbbd12f67d63f6b1f7d73fd0392462d65c5566e5",
-    "BITHUMB:1656080": "60f34755bdd4d7ffbcb4e383d3d87a773c8bc40ac909f53ae7237f3e392aac8c"
+    "BITHUMB:1656080": "60f34755bdd4d7ffbcb4e383d3d87a773c8bc40ac909f53ae7237f3e392aac8c",
+    "BINANCE:291840": "cb6f671c44e56c4f8fade7f5911d630c842b98a0176de4c0a106b2dd0dafe137"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-08T16:58:35.453855+09:00"
+      "checked": "2026-12-08T17:55:40.832641+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-08T16:58:35.454074+09:00"
+      "checked": "2026-12-08T17:55:40.833004+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-08T16:58:35.454106+09:00"
+      "checked": "2026-12-08T17:55:40.833046+09:00"
     }
   },
   "report_queue": {
@@ -480,6 +481,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 16:58 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스는 Fusionist(ACE) BEP20 계약 스왑을 지원합니다\n<i>Binance Will Support the Fusionist (ACE) BEP20 Contract Swap</i>\n12/08 16:00:02 · <a href=\"https://www.binance.com/en/support/announcement/25cb0c060ed04bd5b535b8c747116a06\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🔴 <b>투자유의</b>\n아하토큰(AHT) 거래유의종목 지정\n12/08 16:00:00 · <a href=\"https://feed.bithumb.com/notice/1656080\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "1752958e4a8b745f31bcf9b89a75fa2ac8022356f9602cc34744e2b5cde8f303": {
+      "events": [
+        "BINANCE:291840:cb6f671c44e56c4f8fade7f5911d630c842b98a0176de4c0a106b2dd0dafe137"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 17:55 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔴 <b>거래지원 종료</b>\nGLMR 및 PORTO의 바이낸스 마진 및 대출 상장 폐지가 2026년 12월 14일로 연기됨\n<i>Binance Margin and Loans Delisting of GLMR and PORTO Postponed to 2026-12-14</i>\n12/08 17:00:01 · <a href=\"https://www.binance.com/en/support/announcement/94d1122c75c741aca623fb9aebf68c72\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
