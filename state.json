@@ -246,24 +246,25 @@
     "BITHUMB:1656082": "ccc1e3a408497d522e062550f508644430c420c56482881fac86eb4258ae9fd4",
     "BINANCE:291880": "8ff40a1be1dfc8ec381481df9750180beec5b42a3c569a10f62de47e13eabfa5",
     "BYBIT:article.art0cf92c16af8b": "b1db267ecc5f701ecea742433ecd7a5b138dbaa3d6ec37bbd5512d91ed12c22a",
-    "BITHUMB:1656083": "111fe4ffa3bd1dcf22adc0ff1fa66e7fece6df9407b29b540be3b73c263b2462"
+    "BITHUMB:1656083": "111fe4ffa3bd1dcf22adc0ff1fa66e7fece6df9407b29b540be3b73c263b2462",
+    "BINANCE:291883": "efe7bf4b2d62c3e276c7bbfdc434e0868ef5242c297fd9f2655ab418476bb2b6"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-08T20:44:28.868855+09:00"
+      "checked": "2026-12-08T21:47:46.460189+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-08T20:44:28.869038+09:00"
+      "checked": "2026-12-08T21:47:46.460375+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-08T20:44:28.869063+09:00"
+      "checked": "2026-12-08T21:47:46.460403+09:00"
     }
   },
   "report_queue": {
@@ -563,6 +564,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 20:44 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 알파 거래 대회: 수십억 달러 네트워크(BILL) 거래 및 20만 달러 상당의 보상 공유(2026-12-08)\n<i>Binance Alpha Trading Competition: Trade Billions Network (BILL) and Share $200K Worth of Rewards (2026-12-08)</i>\n12/08 20:00:02 · <a href=\"https://www.binance.com/en/support/announcement/f15413555fda493e897364e5082fabb7\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\n[중요] 주식 CFD 최소 로트 크기 업데이트: 12월 12일부터 유효\n<i>[Important] Stock CFD Minimum Lot Size Update: Effective Dec 12</i>\n12/08 20:00:00 · <a href=\"https://announcements.bybit.com/en/article/important-stock-cfd-minimum-lot-size-update-effective-dec-12--art0cf92c16af8b/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n루나2(LUNA2) 출금 일시 중지 안내 (12/10 오후 7시~)\n12/08 19:00:00 · <a href=\"https://feed.bithumb.com/notice/1656083\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "36aa5704557db1120e61a384d12ac26c9699b448051943541dfd0f9a57ef0342": {
+      "events": [
+        "BINANCE:291883:efe7bf4b2d62c3e276c7bbfdc434e0868ef5242c297fd9f2655ab418476bb2b6"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.08 21:47 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nBinance AI Pro의 전략 허브 소개\n<i>Introducing Strategy Hub on Binance AI Pro</i>\n12/08 21:00:02 · <a href=\"https://www.binance.com/en/support/announcement/03177aaff93747d1ab3bcb61cfc45c13\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
