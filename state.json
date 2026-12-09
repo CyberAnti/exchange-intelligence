@@ -271,24 +271,26 @@
     "BYBIT:article.arta38f52430e5d": "885da68167b07244d4d57079190896a1d93a1be54b57cc3abf1ff4f9e490e1c8",
     "BYBIT:article.art42d6678accc7": "5511b8e9fad24f2916daf1776ce60c5b8f0a4f07837760a4ca32a139dc722bdb",
     "BITHUMB:1656118": "a8952510fcb144f5397409a369e848b0b36cd413fa89f45c0bb9d86e69472a4a",
-    "BYBIT:article.art7aa853a21658": "bd970fbcd6a9e7669b2bb096525d124d361c5ce3d722858e276b61fe90745f95"
+    "BYBIT:article.art7aa853a21658": "bd970fbcd6a9e7669b2bb096525d124d361c5ce3d722858e276b61fe90745f95",
+    "BINANCE:292002": "efcd88eafea6eab08181b52779b554ff5f816e5faf37341097561b7c20cd6a8c",
+    "BINANCE:291995": "16ec9031bb6bcce2b2931b7d2d1654ba2be816dd35d873adceee45cf60202e1f"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-09T23:10:35.619707+09:00"
+      "checked": "2026-12-10T00:47:24.864463+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-09T23:10:35.619914+09:00"
+      "checked": "2026-12-10T00:47:24.864671+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-09T23:10:35.619947+09:00"
+      "checked": "2026-12-10T00:47:24.864701+09:00"
     }
   },
   "report_queue": {
@@ -755,6 +757,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 23:10 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🟢 <b>신규 상장</b>\n신규 상장: 혁신 구역의 STRNUSDT 무기한 계약, 최대 20배 레버리지\n<i>New listing: STRNUSDT Perpetual Contract in Innovation Zone, with up to 20x leverage</i>\n12/09 21:46:53 · <a href=\"https://announcements.bybit.com/en/article/new-listing-strnusdt-perpetual-contract-in-innovation-zone-with-up-to-20x-leverage--art7aa853a21658/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n새턴(STRN) 원화 마켓 추가\n🔄 기존 공지 변경\n12/09 15:21:56 · <a href=\"https://feed.bithumb.com/notice/1656108\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "3e6ed0951c07f44819ff1df048c483a4926de8feaa16fb8f132b257894187a8a": {
+      "events": [
+        "BINANCE:292002:efcd88eafea6eab08181b52779b554ff5f816e5faf37341097561b7c20cd6a8c",
+        "BINANCE:291995:16ec9031bb6bcce2b2931b7d2d1654ba2be816dd35d873adceee45cf60202e1f"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 00:47 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스는 bStocks를 통해 Cypherpunk Technologies(CYPH) 1:10 역주식 분할을 지원합니다\n<i>Binance Will Support Cypherpunk Technologies (CYPH) 1-for-10 Reverse Stock Split via bStocks</i>\n12/10 00:00:12 · <a href=\"https://www.binance.com/en/support/announcement/c1772bbe1c894676848286c854ce89f8\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n바이낸스 선물은 USDⓈ 마진 CYPHUSDT 무기한 계약의 계약 규모를 조정할 예정입니다(2026-12-11)\n<i>Binance Futures Will Adjust The Contract Size of USDⓈ-Margined CYPHUSDT Perpetual Contract (2026-12-11)</i>\n12/09 23:15:08 · <a href=\"https://www.binance.com/en/support/announcement/d7a62e6433ef42158d4ada6648c3ba3d\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
