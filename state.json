@@ -250,28 +250,40 @@
     "BINANCE:291883": "efe7bf4b2d62c3e276c7bbfdc434e0868ef5242c297fd9f2655ab418476bb2b6",
     "BITHUMB:1656084": "6e9f3f7fc4ea198dbf6559bf63d9697b1ad54503b66d286a4580bfffab08f769",
     "BINANCE:291931": "72dd4a9f697db952ea20b46fd1c7f686bb06db1763dfe0f3cf853478ab07dd7c",
-    "BITHUMB:1656085": "569d9104fde2a976b566f7a6e5dc9e8683f108d309d638202c48bdf40e8c4ab4",
+    "BITHUMB:1656085": "0183153532479e9bae307c744878acacb7b7f0381b64528a5bf191777f426ac0",
     "BINANCE:291934": "9739cd3717cc1f56dbce30b7f780d6962d24f08cd41b686dac7316a455fffedf",
     "BYBIT:article.art54d2d6cb8729": "d6753f464cec17ec0fb6d3876e250b212c65431f7c6e42f224a702f9865295ef",
     "BINANCE:291949": "e06612942c2de6ac078abe4906b7a42ddfbd02b8764659d473f55536dbc2a905",
-    "BITHUMB:1656108": "2fd79143c1e483dc997d1f76681c8cbdd31664656400704ddde0cff2ba290b8c"
+    "BITHUMB:1656108": "2fd79143c1e483dc997d1f76681c8cbdd31664656400704ddde0cff2ba290b8c",
+    "BINANCE:291957": "5fd0fec5c927faec35ed6131e2dccd598b1966e23b2a913016127b2c68458b9f",
+    "BINANCE:291965": "382c8efe83750bf10a4ed8461578a5ded731b5bb8ab1839c4bd78d2a72be03c2",
+    "BINANCE:291961": "c56825b8f3e1e8f8de5e1125f015c2803a009bdb7c5015f62c0bf9f30ec0d6e6",
+    "BINANCE:291952": "f547a9baeaa32ba7f3bb9b1358da9aebb46e85b178addb29999e45aa5dd899ee",
+    "BYBIT:article.art2f147b834baa": "7ab2a5d48a94c5bfbee944ff19adae16ab39582911b36e8156f7e437255042fa",
+    "BYBIT:article.arte6362dea115a": "fc4a8d01a6f1407d21aff2491e4879706c112fab4d96ba29c1af5b95c437805e",
+    "BYBIT:article.art1eddb24994b7": "66ed137fd6fe353b7282cab7dd62a3ed3ee1ad18e7f0bdb8dfeb234b62a0f899",
+    "BYBIT:article.art88679ee0c4dd": "360c431e19befd0de1c2a68c487f690e3473401d1454bb692a8d46a65df48876",
+    "BYBIT:article.artea8515dcc112": "21a075bb0b8e71e2ef549371e84fcdfdac9e0af2581d66703d4a77ba0b66bafd",
+    "BYBIT:article.art2de9b14a562c": "8df105c6035bea1a7a060e260d0c9c44a143f9c98dccbfbe176659646c7c8c41",
+    "BYBIT:article.arte396d95ee51f": "fb8910c295dc17163bbe420cda63f1060127cdfc02ae4b6ed3989c765b640782",
+    "BITHUMB:1656109": "665c8539f9d5ff9ca507dd59ab41bdfab1dd45313e41e9a1c141e12cdeb11a2d"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-09T16:11:59.693590+09:00"
+      "checked": "2026-12-09T18:11:14.258376+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-09T16:11:59.693819+09:00"
+      "checked": "2026-12-09T18:11:14.258539+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-09T16:11:59.693847+09:00"
+      "checked": "2026-12-09T18:11:14.258561+09:00"
     }
   },
   "report_queue": {
@@ -656,6 +668,34 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 16:11 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스는 미국 주식 거래 서비스에 대한 예정된 업그레이드를 지원할 예정입니다 - 2026-12-12\n<i>Binance Will Support Scheduled Upgrade for U.S. Stock Trading Services - 2026-12-12</i>\n12/09 16:00:06 · <a href=\"https://www.binance.com/en/support/announcement/4759b364ff3e4872b8b326d6b13a0b3d\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟢 <b>신규 상장</b>\n새턴(STRN) 원화 마켓 추가\n12/09 15:21:56 · <a href=\"https://feed.bithumb.com/notice/1656108\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n[빗썸 정보보호의 날 캠페인] &quot;아직 열리지 않은 블록체인, 먼저 들어오라고요?&quot; — 가짜 체인 사칭 사기 주의\n🔄 기존 공지 변경\n12/09 11:08:58 · <a href=\"https://feed.bithumb.com/notice/1656085\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "85800183f12434c5ca120f0b14c3f6d8deaa106ff20a418cdaacf0173598e2f2": {
+      "events": [
+        "BINANCE:291957:5fd0fec5c927faec35ed6131e2dccd598b1966e23b2a913016127b2c68458b9f",
+        "BINANCE:291965:382c8efe83750bf10a4ed8461578a5ded731b5bb8ab1839c4bd78d2a72be03c2",
+        "BINANCE:291961:c56825b8f3e1e8f8de5e1125f015c2803a009bdb7c5015f62c0bf9f30ec0d6e6",
+        "BINANCE:291952:f547a9baeaa32ba7f3bb9b1358da9aebb46e85b178addb29999e45aa5dd899ee",
+        "BYBIT:article.art2f147b834baa:7ab2a5d48a94c5bfbee944ff19adae16ab39582911b36e8156f7e437255042fa",
+        "BYBIT:article.arte6362dea115a:fc4a8d01a6f1407d21aff2491e4879706c112fab4d96ba29c1af5b95c437805e",
+        "BYBIT:article.art1eddb24994b7:66ed137fd6fe353b7282cab7dd62a3ed3ee1ad18e7f0bdb8dfeb234b62a0f899",
+        "BYBIT:article.art88679ee0c4dd:360c431e19befd0de1c2a68c487f690e3473401d1454bb692a8d46a65df48876",
+        "BYBIT:article.artea8515dcc112:21a075bb0b8e71e2ef549371e84fcdfdac9e0af2581d66703d4a77ba0b66bafd",
+        "BYBIT:article.art2de9b14a562c:8df105c6035bea1a7a060e260d0c9c44a143f9c98dccbfbe176659646c7c8c41",
+        "BYBIT:article.arte396d95ee51f:fb8910c295dc17163bbe420cda63f1060127cdfc02ae4b6ed3989c765b640782",
+        "BITHUMB:1656109:665c8539f9d5ff9ca507dd59ab41bdfab1dd45313e41e9a1c141e12cdeb11a2d",
+        "BITHUMB:1656085:0183153532479e9bae307c744878acacb7b7f0381b64528a5bf191777f426ac0"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 18:11 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 13건  |  거래소 3/5\n\n<b>🟡 BINANCE · 4건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 VIP: VIP 등급을 올려 두바이에서 프로와 함께 골프를 칠 기회를 잡으세요\n<i>Binance VIP: Climb VIP Tiers for a Chance to Play Golf With A Pro in Dubai</i>\n12/09 18:00:05 · <a href=\"https://www.binance.com/en/support/announcement/a8199869afcb4498bdee473ba2587464\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n현물 거래 토너먼트 시즌 15: 거래하여 최대 8,000,000개의 SENT 토큰 바우처를 공유하세요\n<i>Spot Trading Tournament Season 15: Trade to Share Up to 8,000,000 SENT Token Vouchers</i>\n12/09 17:30:08 · <a href=\"https://www.binance.com/en/support/announcement/42161ade98b0410aa927ec09f984810a\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n바이낸스, 암호화폐 송금으로 아프리카 전역으로 국경 간 송금 확대\n<i>Binance Expands Cross-Border Transfers Across Africa with Send Money via Crypto</i>\n12/09 17:00:07 · <a href=\"https://www.binance.com/en/support/announcement/671d5b11675f446b871960f7423a8521\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n온체인 거래 및 승리 캠페인 시즌 8: 이제 바이낸스 지갑에서 100,000달러 상당의 보상을 받을 수 있습니다\n<i>The On-Chain Trade &amp; Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards</i>\n12/09 16:45:03 · <a href=\"https://www.binance.com/en/support/announcement/71bf973bdbe342b287a2c2e9a3299deb\">원문 보기</a>\n\n<b>🟠 BYBIT · 7건</b>\n\n🔴 <b>거래지원 종료</b>\nDRIFTUSDT 무기한 계약 상장 폐지\n<i>Delisting of DRIFTUSDT Perpetual Contract</i>\n12/09 18:04:40 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-driftusdt-perpetual-contract--arte396d95ee51f/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nMAVIAUSDT 무기한 계약 상장 폐지\n<i>Delisting of MAVIAUSDT Perpetual Contract</i>\n12/09 18:04:35 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-maviausdt-perpetual-contract--art2de9b14a562c/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nRLUSDUSDT 무기한계약 상장폐지\n<i>Delisting of RLUSDUSDT Perpetual Contract</i>\n12/09 18:04:31 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-rlusdusdt-perpetual-contract--art88679ee0c4dd/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nSNTUSDT 무기한계약 상장폐지\n<i>Delisting of SNTUSDT Perpetual Contract</i>\n12/09 18:04:27 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-sntusdt-perpetual-contract--artea8515dcc112/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nGUNUSDT 무기한계약 상장폐지\n<i>Delisting of GUNUSDT Perpetual Contract</i>\n12/09 18:04:23 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-gunusdt-perpetual-contract--art1eddb24994b7/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nCTCUSDT 무기한계약 상장폐지 안내\n<i>Delisting of CTCUSDT Perpetual Contract</i>\n12/09 18:04:19 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-ctcusdt-perpetual-contract--arte6362dea115a/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nPUFFERUSDT 무기한계약 상장폐지\n<i>Delisting of PUFFERUSDT Perpetual Contract</i>\n12/09 18:04:11 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-pufferusdt-perpetual-contract--art2f147b834baa/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟢 <b>신규 상장</b>\n총 1억원 상당, 새턴(STRN) 원화마켓 추가 기념 에어드랍 이벤트\n12/09 17:50:00 · <a href=\"https://feed.bithumb.com/notice/1656109\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n[빗썸 정보보호의 날 캠페인] &quot;아직 열리지 않은 블록체인, 먼저 들어오라고요?&quot; — 가짜 체인 사칭 사기 주의\n🔄 기존 공지 변경\n12/09 11:08:58 · <a href=\"https://feed.bithumb.com/notice/1656085\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
