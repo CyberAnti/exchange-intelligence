@@ -248,24 +248,26 @@
     "BYBIT:article.art0cf92c16af8b": "b1db267ecc5f701ecea742433ecd7a5b138dbaa3d6ec37bbd5512d91ed12c22a",
     "BITHUMB:1656083": "111fe4ffa3bd1dcf22adc0ff1fa66e7fece6df9407b29b540be3b73c263b2462",
     "BINANCE:291883": "efe7bf4b2d62c3e276c7bbfdc434e0868ef5242c297fd9f2655ab418476bb2b6",
-    "BITHUMB:1656084": "6e9f3f7fc4ea198dbf6559bf63d9697b1ad54503b66d286a4580bfffab08f769"
+    "BITHUMB:1656084": "6e9f3f7fc4ea198dbf6559bf63d9697b1ad54503b66d286a4580bfffab08f769",
+    "BINANCE:291931": "72dd4a9f697db952ea20b46fd1c7f686bb06db1763dfe0f3cf853478ab07dd7c",
+    "BITHUMB:1656085": "9767817f73a9ca824c58519f23ba7aa31892977d85e8c23a30c383d3851ddc2f"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-09T10:37:32.974640+09:00"
+      "checked": "2026-12-09T11:48:24.819287+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-09T10:37:32.974848+09:00"
+      "checked": "2026-12-09T11:48:24.819492+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-09T10:37:32.974872+09:00"
+      "checked": "2026-12-09T11:48:24.819515+09:00"
     }
   },
   "report_queue": {
@@ -597,6 +599,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 02:42 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n테더(USDT) Kaia 네트워크 출금 일시 중단 안내\n12/09 01:35:00 · <a href=\"https://feed.bithumb.com/notice/1656084\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "3a2fe8fe565b79d7232c9e37f4b28d8841dcae24d85b22747703f3e211e40120": {
+      "events": [
+        "BINANCE:291931:72dd4a9f697db952ea20b46fd1c7f686bb06db1763dfe0f3cf853478ab07dd7c",
+        "BITHUMB:1656085:9767817f73a9ca824c58519f23ba7aa31892977d85e8c23a30c383d3851ddc2f"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 11:48 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n아프리카 모바일 머니 암호화폐 구매 — 올해 말 수수료 없음을 즐기세요\n<i>Africa Mobile Money Buy Crypto — Enjoy Zero Fee this Year-End</i>\n12/09 11:00:57 · <a href=\"https://www.binance.com/en/support/announcement/dac02c6618d94057b46cceb12199a949\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n[빗썸 정보보호의 날 캠페인] &quot;아직 열리지 않은 블록체인, 먼저 들어오라고요?&quot; — 가짜 체인 사칭 사기 주의\n12/09 11:08:58 · <a href=\"https://feed.bithumb.com/notice/1656085\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
