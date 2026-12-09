@@ -254,7 +254,7 @@
     "BINANCE:291934": "9739cd3717cc1f56dbce30b7f780d6962d24f08cd41b686dac7316a455fffedf",
     "BYBIT:article.art54d2d6cb8729": "d6753f464cec17ec0fb6d3876e250b212c65431f7c6e42f224a702f9865295ef",
     "BINANCE:291949": "e06612942c2de6ac078abe4906b7a42ddfbd02b8764659d473f55536dbc2a905",
-    "BITHUMB:1656108": "fea51de01f58d196251c5eddd377d76879ed6884247dcfc22d8870bb5a7af1f4",
+    "BITHUMB:1656108": "d2e2785f7968bbfad463974812356659b2188e796d913aef348e9b2661ccce70",
     "BINANCE:291957": "5fd0fec5c927faec35ed6131e2dccd598b1966e23b2a913016127b2c68458b9f",
     "BINANCE:291965": "382c8efe83750bf10a4ed8461578a5ded731b5bb8ab1839c4bd78d2a72be03c2",
     "BINANCE:291961": "c56825b8f3e1e8f8de5e1125f015c2803a009bdb7c5015f62c0bf9f30ec0d6e6",
@@ -270,24 +270,25 @@
     "BYBIT:article.art20d68937b1e7": "972c3fe8c41d5514a797b3acb31eb86d84caee763562628bdb0251ebc56bcf7c",
     "BYBIT:article.arta38f52430e5d": "885da68167b07244d4d57079190896a1d93a1be54b57cc3abf1ff4f9e490e1c8",
     "BYBIT:article.art42d6678accc7": "5511b8e9fad24f2916daf1776ce60c5b8f0a4f07837760a4ca32a139dc722bdb",
-    "BITHUMB:1656118": "a8952510fcb144f5397409a369e848b0b36cd413fa89f45c0bb9d86e69472a4a"
+    "BITHUMB:1656118": "a8952510fcb144f5397409a369e848b0b36cd413fa89f45c0bb9d86e69472a4a",
+    "BYBIT:article.art7aa853a21658": "bd970fbcd6a9e7669b2bb096525d124d361c5ce3d722858e276b61fe90745f95"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-09T21:21:06.693194+09:00"
+      "checked": "2026-12-09T23:10:35.619707+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-09T21:21:06.693330+09:00"
+      "checked": "2026-12-09T23:10:35.619914+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-09T21:21:06.693348+09:00"
+      "checked": "2026-12-09T23:10:35.619947+09:00"
     }
   },
   "report_queue": {
@@ -737,6 +738,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 21:21 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n미버스(MEV) 입출금 일시 중지 안내\n12/09 19:33:00 · <a href=\"https://feed.bithumb.com/notice/1656118\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n새턴(STRN) 원화 마켓 추가\n🔄 기존 공지 변경\n12/09 15:21:56 · <a href=\"https://feed.bithumb.com/notice/1656108\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "2cdcd5b94056b047ba66a98a61e2418e9131e821c3d7e8a78eb27073caaa758b": {
+      "events": [
+        "BYBIT:article.art7aa853a21658:bd970fbcd6a9e7669b2bb096525d124d361c5ce3d722858e276b61fe90745f95",
+        "BITHUMB:1656108:d2e2785f7968bbfad463974812356659b2188e796d913aef348e9b2661ccce70"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 23:10 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🟢 <b>신규 상장</b>\n신규 상장: 혁신 구역의 STRNUSDT 무기한 계약, 최대 20배 레버리지\n<i>New listing: STRNUSDT Perpetual Contract in Innovation Zone, with up to 20x leverage</i>\n12/09 21:46:53 · <a href=\"https://announcements.bybit.com/en/article/new-listing-strnusdt-perpetual-contract-in-innovation-zone-with-up-to-20x-leverage--art7aa853a21658/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n새턴(STRN) 원화 마켓 추가\n🔄 기존 공지 변경\n12/09 15:21:56 · <a href=\"https://feed.bithumb.com/notice/1656108\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
