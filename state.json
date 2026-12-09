@@ -254,7 +254,7 @@
     "BINANCE:291934": "9739cd3717cc1f56dbce30b7f780d6962d24f08cd41b686dac7316a455fffedf",
     "BYBIT:article.art54d2d6cb8729": "d6753f464cec17ec0fb6d3876e250b212c65431f7c6e42f224a702f9865295ef",
     "BINANCE:291949": "e06612942c2de6ac078abe4906b7a42ddfbd02b8764659d473f55536dbc2a905",
-    "BITHUMB:1656108": "fb7bb4d5d119e2056365e28473d73dcada5c0a9195cefa75597fac374b75acc5",
+    "BITHUMB:1656108": "fea51de01f58d196251c5eddd377d76879ed6884247dcfc22d8870bb5a7af1f4",
     "BINANCE:291957": "5fd0fec5c927faec35ed6131e2dccd598b1966e23b2a913016127b2c68458b9f",
     "BINANCE:291965": "382c8efe83750bf10a4ed8461578a5ded731b5bb8ab1839c4bd78d2a72be03c2",
     "BINANCE:291961": "c56825b8f3e1e8f8de5e1125f015c2803a009bdb7c5015f62c0bf9f30ec0d6e6",
@@ -269,24 +269,25 @@
     "BITHUMB:1656109": "665c8539f9d5ff9ca507dd59ab41bdfab1dd45313e41e9a1c141e12cdeb11a2d",
     "BYBIT:article.art20d68937b1e7": "972c3fe8c41d5514a797b3acb31eb86d84caee763562628bdb0251ebc56bcf7c",
     "BYBIT:article.arta38f52430e5d": "885da68167b07244d4d57079190896a1d93a1be54b57cc3abf1ff4f9e490e1c8",
-    "BYBIT:article.art42d6678accc7": "5511b8e9fad24f2916daf1776ce60c5b8f0a4f07837760a4ca32a139dc722bdb"
+    "BYBIT:article.art42d6678accc7": "5511b8e9fad24f2916daf1776ce60c5b8f0a4f07837760a4ca32a139dc722bdb",
+    "BITHUMB:1656118": "a8952510fcb144f5397409a369e848b0b36cd413fa89f45c0bb9d86e69472a4a"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-09T19:55:01.669381+09:00"
+      "checked": "2026-12-09T21:21:06.693194+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-09T19:55:01.669592+09:00"
+      "checked": "2026-12-09T21:21:06.693330+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-09T19:55:01.669625+09:00"
+      "checked": "2026-12-09T21:21:06.693348+09:00"
     }
   },
   "report_queue": {
@@ -719,6 +720,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 19:55 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 5건  |  거래소 3/5\n\n<b>🟠 BYBIT · 3건</b>\n\n🔵 <b>시스템</b>\nBybit 지원 스택(STX) v4.1.0 네트워크 업그레이드\n<i>Bybit to Support Stacks (STX) v4.1.0 Network Upgrade</i>\n12/09 19:23:09 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-stacks-stx-v4-1-0-network-upgrade--art20d68937b1e7/\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n2026년 요약이 준비되었습니다: 여러분의 한 해를 하나씩\n<i>2026 Recap Is Ready: Your Year, Piece by Piece</i>\n12/09 19:00:01 · <a href=\"https://announcements.bybit.com/en/article/2026-recap-is-ready-your-year-piece-by-piece--arta38f52430e5d/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\n5개 무기한계약 상장폐지\n<i>Delisting of 5 Perpetual Contracts</i>\n12/09 19:00:01 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-5-perpetual-contracts--art42d6678accc7/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟢 <b>신규 상장</b>\n새턴(STRN) 원화 마켓 추가\n🔄 기존 공지 변경\n12/09 15:21:56 · <a href=\"https://feed.bithumb.com/notice/1656108\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n[빗썸 정보보호의 날 캠페인] &quot;아직 열리지 않은 블록체인, 먼저 들어오라고요?&quot; — 가짜 체인 사칭 사기 주의\n🔄 기존 공지 변경\n12/09 11:08:58 · <a href=\"https://feed.bithumb.com/notice/1656085\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "6f8bb3f2a3bcf8c5c4021d3dc856015bcb367528a5e28e060f1eaf233a271837": {
+      "events": [
+        "BITHUMB:1656118:a8952510fcb144f5397409a369e848b0b36cd413fa89f45c0bb9d86e69472a4a",
+        "BITHUMB:1656108:fea51de01f58d196251c5eddd377d76879ed6884247dcfc22d8870bb5a7af1f4"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 21:21 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n미버스(MEV) 입출금 일시 중지 안내\n12/09 19:33:00 · <a href=\"https://feed.bithumb.com/notice/1656118\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n새턴(STRN) 원화 마켓 추가\n🔄 기존 공지 변경\n12/09 15:21:56 · <a href=\"https://feed.bithumb.com/notice/1656108\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
