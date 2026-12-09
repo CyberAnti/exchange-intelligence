@@ -250,24 +250,26 @@
     "BINANCE:291883": "efe7bf4b2d62c3e276c7bbfdc434e0868ef5242c297fd9f2655ab418476bb2b6",
     "BITHUMB:1656084": "6e9f3f7fc4ea198dbf6559bf63d9697b1ad54503b66d286a4580bfffab08f769",
     "BINANCE:291931": "72dd4a9f697db952ea20b46fd1c7f686bb06db1763dfe0f3cf853478ab07dd7c",
-    "BITHUMB:1656085": "9767817f73a9ca824c58519f23ba7aa31892977d85e8c23a30c383d3851ddc2f"
+    "BITHUMB:1656085": "67aa4b48d52bba1c73835a7869fd11f498e3862c43f128bcc7000d76e5fd082a",
+    "BINANCE:291934": "9739cd3717cc1f56dbce30b7f780d6962d24f08cd41b686dac7316a455fffedf",
+    "BYBIT:article.art54d2d6cb8729": "d6753f464cec17ec0fb6d3876e250b212c65431f7c6e42f224a702f9865295ef"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-09T11:48:24.819287+09:00"
+      "checked": "2026-12-09T13:04:16.022328+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-09T11:48:24.819492+09:00"
+      "checked": "2026-12-09T13:04:16.022492+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-09T11:48:24.819515+09:00"
+      "checked": "2026-12-09T13:04:16.022511+09:00"
     }
   },
   "report_queue": {
@@ -616,6 +618,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 11:48 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n아프리카 모바일 머니 암호화폐 구매 — 올해 말 수수료 없음을 즐기세요\n<i>Africa Mobile Money Buy Crypto — Enjoy Zero Fee this Year-End</i>\n12/09 11:00:57 · <a href=\"https://www.binance.com/en/support/announcement/dac02c6618d94057b46cceb12199a949\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n[빗썸 정보보호의 날 캠페인] &quot;아직 열리지 않은 블록체인, 먼저 들어오라고요?&quot; — 가짜 체인 사칭 사기 주의\n12/09 11:08:58 · <a href=\"https://feed.bithumb.com/notice/1656085\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "2ae8acc5edf86d983410075ab5ae63d130fe1d84ab2d3672ab279a2719bab263": {
+      "events": [
+        "BINANCE:291934:9739cd3717cc1f56dbce30b7f780d6962d24f08cd41b686dac7316a455fffedf",
+        "BYBIT:article.art54d2d6cb8729:d6753f464cec17ec0fb6d3876e250b212c65431f7c6e42f224a702f9865295ef",
+        "BITHUMB:1656085:67aa4b48d52bba1c73835a7869fd11f498e3862c43f128bcc7000d76e5fd082a"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.09 13:04 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 수익 창출 아레나: 이번 주의 새로운 기간 한정 혜택으로 연이율 최대 35%를 획득하세요! (2026-12-09)\n<i>Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09)</i>\n12/09 13:00:09 · <a href=\"https://www.binance.com/en/support/announcement/f9f1ad60297c42bd8e01fe35ba4b536a\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\n12월 8일부터 인류(ANT) 옵션 거래 시작\n<i>Trade Anthropic (ANT) Options Starting Dec 8</i>\n12/09 12:39:43 · <a href=\"https://announcements.bybit.com/en/article/trade-anthropic-ant-options-starting-dec-8--art54d2d6cb8729/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n[빗썸 정보보호의 날 캠페인] &quot;아직 열리지 않은 블록체인, 먼저 들어오라고요?&quot; — 가짜 체인 사칭 사기 주의\n🔄 기존 공지 변경\n12/09 11:08:58 · <a href=\"https://feed.bithumb.com/notice/1656085\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
