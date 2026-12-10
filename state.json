@@ -281,24 +281,29 @@
     "BINANCE:292067": "7988f0e0cebdebd4d1985475142473b91f91985f778d79cf6638f4031bc6489e",
     "BINANCE:292072": "b611aa365b4a08bf01bbf758f3018a6533c366f87981e3296732f09a552c6ed3",
     "BINANCE:292073": "ff3a082f5685e15a4ee088fb0f898c2e782893f133a0c6da987cbfd18ae8ddbc",
-    "BITHUMB:1656122": "7424f36872a4da464211ea63bc5d505b20cde9b5e1baa39f355872903d82ecbe"
+    "BITHUMB:1656122": "7424f36872a4da464211ea63bc5d505b20cde9b5e1baa39f355872903d82ecbe",
+    "BINANCE:292119": "686b9d882506a993f248c73656b960ba5b73a5eed421271691ad4021470c3ee5",
+    "BINANCE:292098": "6c16a27dd3f181e93401a4fc9822f992ef428c1a4a42409acaf0421a493a1932",
+    "BYBIT:article.artc75efaf178c6": "eff903f7632c392c405eb4feac6516e9dcc6b9ffdcedec1e1a74d770589f4625",
+    "BYBIT:article.art31f6883b409e": "5de994cd963392288821f7492195e9aaacc7f12c86bc59095657d5b02ce05f5b",
+    "BYBIT:article.artab1ddd903046": "61f3d9e0c16da79c266e726bad2ca605cab2c3b89f1b055807893dad10a10b68"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-10T16:57:57.235497+09:00"
+      "checked": "2026-12-10T18:55:22.545834+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-10T16:57:57.235710+09:00"
+      "checked": "2026-12-10T18:55:22.546022+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-10T16:57:57.235737+09:00"
+      "checked": "2026-12-10T18:55:22.546042+09:00"
     }
   },
   "report_queue": {
@@ -866,6 +871,26 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 16:57 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🟠 <b>입출금</b>\n바이낸스, 사이버 메인넷을 통한 사이버(CYBER) 입출금 지원 중단\n<i>Binance Ceased Support for Deposits and Withdrawals of Cyber (CYBER) via Cyber Mainnet</i>\n12/10 16:00:04 · <a href=\"https://www.binance.com/en/support/announcement/3c3351ff4aff4e0b89f43141c76ac104\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n바이낸스가 예측(PREDICT) 상장을 재개합니다\n<i>Binance Will Resume Listing of Predict (PREDICT)</i>\n12/10 15:30:04 · <a href=\"https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟣 <b>에어드롭</b>\n이오스트(IOST) 에어드랍 21차 지급 안내\n12/10 14:40:00 · <a href=\"https://feed.bithumb.com/notice/1656122\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "0c84df0d094d1e52515b22d33b5af823ef196ce3661bb3d91642e859051eb095": {
+      "events": [
+        "BINANCE:292119:686b9d882506a993f248c73656b960ba5b73a5eed421271691ad4021470c3ee5",
+        "BINANCE:292098:6c16a27dd3f181e93401a4fc9822f992ef428c1a4a42409acaf0421a493a1932",
+        "BYBIT:article.artc75efaf178c6:eff903f7632c392c405eb4feac6516e9dcc6b9ffdcedec1e1a74d770589f4625",
+        "BYBIT:article.art31f6883b409e:5de994cd963392288821f7492195e9aaacc7f12c86bc59095657d5b02ce05f5b",
+        "BYBIT:article.artab1ddd903046:61f3d9e0c16da79c266e726bad2ca605cab2c3b89f1b055807893dad10a10b68"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 18:55 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 5건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🎁 <b>이벤트</b>\n현물 거래 토너먼트 시즌 16: 거래하여 최대 400개의 BNB 토큰 바우처를 공유하세요\n<i>Spot Trading Tournament Season 16: Trade to Share Up to 400 BNB Token Vouchers</i>\n12/10 18:00:08 · <a href=\"https://www.binance.com/en/support/announcement/ed219baf24d3420cac0e15f53d87f4c8\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n바이낸스 적립: KGST 유연한 제품으로 최대 13% APR을 즐기세요 – 100,000 KGST 한도 사용 가능! (2026-12-12)\n<i>Binance Earn: Enjoy Up to 13% APR with KGST Flexible Products – 100,000 KGST Limit Available! (2026-12-12)</i>\n12/10 17:00:07 · <a href=\"https://www.binance.com/en/support/announcement/91f66bdfd608477ba5bead89b24f7953\">원문 보기</a>\n\n<b>🟠 BYBIT · 3건</b>\n\n🔵 <b>시스템</b>\nBybit의 Terra(LUNA) v2.22.1 네트워크 업그레이드 지원\n<i>Bybit to Support Terra (LUNA) v2.22.1 Network Upgrade</i>\n12/10 17:48:03 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-terra-luna-v2-22-1-network-upgrade--art31f6883b409e/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n[Stockbuzz AI 시즌 라이브 스트리밍] TradFi Perps의 1v1 트레이딩 배틀\n<i>[Stockbuzz AI Season Livestream] 1v1 Trading Battle on TradFi Perps</i>\n12/10 17:14:10 · <a href=\"https://announcements.bybit.com/en/article/stockbuzz-ai-season-livestream-1v1-trading-battle-on-tradfi-perps--artc75efaf178c6/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n현물거래 최대수량 조정 안내 (2026년 12월 14일 UTC)\n<i>Notice on adjustment to maximum spot trade quantity (Dec 14, 2026 UTC) </i>\n12/10 17:00:03 · <a href=\"https://announcements.bybit.com/en/article/notice-on-adjustment-to-maximum-spot-trade-quantity-dec-14-2026-utc--artab1ddd903046/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
