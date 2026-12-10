@@ -291,24 +291,25 @@
     "BINANCE:292134": "fb3680b778fbb3bff07b25d6b85de25e85c4213f8fbcbf174ed8d6d1e2418513",
     "BYBIT:article.art392cb599e3b3": "31400edc336a0b6845008350ebef6167466f1d458d048bcea9cc0a56e593b46b",
     "BYBIT:article.artc7fa20477433": "76d6792851b159c4d6ea9c60a2aa8c83b0e89fc05fc312cd86d67422936f34f1",
-    "BITHUMB:1656123": "4469fbfe0aff1e1b4138db7860bf9302c873c93c6210a618266eb895f875e463"
+    "BITHUMB:1656123": "4469fbfe0aff1e1b4138db7860bf9302c873c93c6210a618266eb895f875e463",
+    "BYBIT:article.art0750753102a3": "59a4b5ea680a9b8568cc0b5394e02d5a9f7ccf07404651c62a34f2fd621afbf3"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-10T21:59:07.407334+09:00"
+      "checked": "2026-12-10T23:51:35.323505+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-10T21:59:07.407581+09:00"
+      "checked": "2026-12-10T23:51:35.323893+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-10T21:59:07.407609+09:00"
+      "checked": "2026-12-10T23:51:35.323951+09:00"
     }
   },
   "report_queue": {
@@ -916,6 +917,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 20:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 5건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 알파 거래 대회: 새턴(STRN) 거래 및 20만 달러 상당의 보상 공유(2026-12-10)\n<i>Binance Alpha Trading Competition: Trade Saturn (STRN) and Share $200K Worth of Rewards (2026-12-10)</i>\n12/10 20:00:12 · <a href=\"https://www.binance.com/en/support/announcement/c60cf576f4f84d258e62300547caf88b\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n바이낸스 선물: 바이낸스 선물에서 목표를 달성하고 100,000 USDC 보상을 공유하세요!\n<i>Binance Treats: Hit Targets on Binance Futures and Share 100,000 USDC Rewards!</i>\n12/10 19:00:09 · <a href=\"https://www.binance.com/en/support/announcement/2c2312d75ef946fd896d391214480012\">원문 보기</a>\n\n<b>🟠 BYBIT · 2건</b>\n\n🎁 <b>이벤트</b>\nStock Buzz AI 시즌: 최대 500,000 USDT 공유\n<i>Stock Buzz AI Season: Share up to 500,000 USDT </i>\n12/10 19:24:20 · <a href=\"https://announcements.bybit.com/en/article/stock-buzz-ai-season-share-up-to-500-000-usdt--art392cb599e3b3/\">원문 보기</a>\n\n\n🟣 <b>에어드롭</b>\n연휴 시즌 추천 러시: 25,000 USDT 에어드랍을 공유하세요!\n<i>Holiday Season Referral Rush: Share 25,000 USDT in Airdrops!</i>\n12/10 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/holiday-season-referral-rush-share-25-000-usdt-in-airdrops--artc7fa20477433/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n니어프로토콜(NEAR) 입출금 일시 중지 안내 (12/14 오후 12시~)\n12/10 18:00:00 · <a href=\"https://feed.bithumb.com/notice/1656123\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "e1be412610c9c3049ee66ae81f2760c19881903900d0b44fa65756234eb73ea4": {
+      "events": [
+        "BYBIT:article.art0750753102a3:59a4b5ea680a9b8568cc0b5394e02d5a9f7ccf07404651c62a34f2fd621afbf3"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 23:51 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\nAMA에서 브라질의 Bybit P2P 형성을 도와주세요\n<i>Help Shape Bybit P2P in Brazil at Our AMA</i>\n12/10 22:00:01 · <a href=\"https://announcements.bybit.com/en/article/help-shape-bybit-p2p-in-brazil-at-our-ama--art0750753102a3/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
