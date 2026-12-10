@@ -270,28 +270,30 @@
     "BYBIT:article.art20d68937b1e7": "972c3fe8c41d5514a797b3acb31eb86d84caee763562628bdb0251ebc56bcf7c",
     "BYBIT:article.arta38f52430e5d": "885da68167b07244d4d57079190896a1d93a1be54b57cc3abf1ff4f9e490e1c8",
     "BYBIT:article.art42d6678accc7": "5511b8e9fad24f2916daf1776ce60c5b8f0a4f07837760a4ca32a139dc722bdb",
-    "BITHUMB:1656118": "a8952510fcb144f5397409a369e848b0b36cd413fa89f45c0bb9d86e69472a4a",
+    "BITHUMB:1656118": "45a4001d4a6ae025440105b35a89a5a7a8371c4e8d73bc73792b31be0eda27b5",
     "BYBIT:article.art7aa853a21658": "bd970fbcd6a9e7669b2bb096525d124d361c5ce3d722858e276b61fe90745f95",
     "BINANCE:292002": "efcd88eafea6eab08181b52779b554ff5f816e5faf37341097561b7c20cd6a8c",
     "BINANCE:291995": "16ec9031bb6bcce2b2931b7d2d1654ba2be816dd35d873adceee45cf60202e1f",
-    "BYBIT:article.artb71d639a9bde": "05039c800ee20b29813fa0100e7fdf0a9cda0293e25aedce906809650211f030"
+    "BYBIT:article.artb71d639a9bde": "05039c800ee20b29813fa0100e7fdf0a9cda0293e25aedce906809650211f030",
+    "BINANCE:292009": "31a522b3388bf13208f4dcf5ad61d403497c2a6c026f9952b7e0e66d48985945",
+    "BINANCE:292006": "69bc4d4840fafdf2fe57c13a6fed0cdaa5cfb869ab8833c07ae6d8678e801422"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-10T09:51:21.178781+09:00"
+      "checked": "2026-12-10T11:40:11.613853+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-10T09:51:21.178943+09:00"
+      "checked": "2026-12-10T11:40:11.614199+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-10T09:51:21.178961+09:00"
+      "checked": "2026-12-10T11:40:11.614234+09:00"
     }
   },
   "report_queue": {
@@ -791,6 +793,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 04:37 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\n중요: 1:10 주식 분할로 인한 CYPHUSDT 무기한 계약 조정\n<i>Important: CYPHUSDT Perpetual Contract Adjustment Due to a 1-for-10 Reverse Stock Split</i>\n12/10 03:44:55 · <a href=\"https://announcements.bybit.com/en/article/important-cyphusdt-perpetual-contract-adjustment-due-to-a-1-for-10-reverse-stock-split--artb71d639a9bde/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "2bd231a8bb87b6d21b7434b7f65d09f50e270f05bf83ef5d075b050b874eff9b": {
+      "events": [
+        "BINANCE:292009:31a522b3388bf13208f4dcf5ad61d403497c2a6c026f9952b7e0e66d48985945",
+        "BINANCE:292006:69bc4d4840fafdf2fe57c13a6fed0cdaa5cfb869ab8833c07ae6d8678e801422",
+        "BITHUMB:1656118:45a4001d4a6ae025440105b35a89a5a7a8371c4e8d73bc73792b31be0eda27b5"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 11:40 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n⚪ <b>일반 공지</b>\n현물 거래 쌍의 틱 크기 업데이트(2026-12-17)\n<i>Updates on Tick Size for Spot Trading Pairs (2026-12-17)</i>\n12/10 11:00:02 · <a href=\"https://www.binance.com/en/support/announcement/136f661ee4fa45d2992fafc8156ab8ef\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\n비트코인(BTC) 네트워크 지갑 유지 관리 - 2026-12-10\n<i>Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10</i>\n12/10 10:00:04 · <a href=\"https://www.binance.com/en/support/announcement/b189abea36314447886dcbdca573e88a\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n미버스(MEV) 입출금 일시 중지 안내 (12/10 재개)\n🔄 기존 공지 변경\n12/09 19:33:00 · <a href=\"https://feed.bithumb.com/notice/1656118\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
