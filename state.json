@@ -292,24 +292,25 @@
     "BYBIT:article.art392cb599e3b3": "31400edc336a0b6845008350ebef6167466f1d458d048bcea9cc0a56e593b46b",
     "BYBIT:article.artc7fa20477433": "76d6792851b159c4d6ea9c60a2aa8c83b0e89fc05fc312cd86d67422936f34f1",
     "BITHUMB:1656123": "4469fbfe0aff1e1b4138db7860bf9302c873c93c6210a618266eb895f875e463",
-    "BYBIT:article.art0750753102a3": "59a4b5ea680a9b8568cc0b5394e02d5a9f7ccf07404651c62a34f2fd621afbf3"
+    "BYBIT:article.art0750753102a3": "59a4b5ea680a9b8568cc0b5394e02d5a9f7ccf07404651c62a34f2fd621afbf3",
+    "BYBIT:article.artf14eff19ea72": "158e878656392b646c5573cc1fdcb8e2d1ccadff46787e8038dba59239ab4842"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-10T23:51:35.323505+09:00"
+      "checked": "2026-12-11T01:25:04.506715+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-10T23:51:35.323893+09:00"
+      "checked": "2026-12-11T01:25:04.506897+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-10T23:51:35.323951+09:00"
+      "checked": "2026-12-11T01:25:04.506920+09:00"
     }
   },
   "report_queue": {
@@ -933,6 +934,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 23:51 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\nAMA에서 브라질의 Bybit P2P 형성을 도와주세요\n<i>Help Shape Bybit P2P in Brazil at Our AMA</i>\n12/10 22:00:01 · <a href=\"https://announcements.bybit.com/en/article/help-shape-bybit-p2p-in-brazil-at-our-ama--art0750753102a3/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "87059be4c5e955032a04cb6b97f49fb059ee73cc62b5fecd74f1e8dca38c10fe": {
+      "events": [
+        "BYBIT:article.artf14eff19ea72:158e878656392b646c5573cc1fdcb8e2d1ccadff46787e8038dba59239ab4842"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.11 01:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBRL 관련 서비스의 일시적 이용 불가\n<i>Temporary Unavailability of BRL-Related Services</i>\n12/11 00:32:54 · <a href=\"https://announcements.bybit.com/en/article/indisponibilidade-temporaria-de-servicos-relacionados-ao-brl--artf14eff19ea72/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
