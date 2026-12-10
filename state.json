@@ -277,24 +277,25 @@
     "BYBIT:article.artb71d639a9bde": "05039c800ee20b29813fa0100e7fdf0a9cda0293e25aedce906809650211f030",
     "BINANCE:292009": "31a522b3388bf13208f4dcf5ad61d403497c2a6c026f9952b7e0e66d48985945",
     "BINANCE:292006": "69bc4d4840fafdf2fe57c13a6fed0cdaa5cfb869ab8833c07ae6d8678e801422",
-    "BINANCE:292050": "b49912b1effa0f4623a74e4c95d101aa8d30e3d85154cf3a17637e1b1997cfa1"
+    "BINANCE:292050": "b49912b1effa0f4623a74e4c95d101aa8d30e3d85154cf3a17637e1b1997cfa1",
+    "BINANCE:292067": "7988f0e0cebdebd4d1985475142473b91f91985f778d79cf6638f4031bc6489e"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-10T13:21:12.110596+09:00"
+      "checked": "2026-12-10T15:07:16.656525+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-10T13:21:12.110821+09:00"
+      "checked": "2026-12-10T15:07:16.656894+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-10T13:21:12.110844+09:00"
+      "checked": "2026-12-10T15:07:16.656955+09:00"
     }
   },
   "report_queue": {
@@ -828,6 +829,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 13:21 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스, 새로운 JPY 현물 거래 쌍 추가 및 제로 메이커 수수료 프로모션 시작 - 2026-12-14\n<i>Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14</i>\n12/10 12:00:05 · <a href=\"https://www.binance.com/en/support/announcement/b267fc0660104973be898182153a9b5d\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "4196c48b6669dd670cf19cde57a0023181fab29c617bea92f177aca4710ff4e4": {
+      "events": [
+        "BINANCE:292067:7988f0e0cebdebd4d1985475142473b91f91985f778d79cf6638f4031bc6489e"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.10 15:07 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 주식 거래 시 미국 주식에 대한 ADR 수수료 공지 - 2026년 11월\n<i>Notice on ADR Fees for U.S. Stocks on Binance Stock Trading - November 2026</i>\n12/10 15:00:10 · <a href=\"https://www.binance.com/en/support/announcement/484d9e81efcb4ec79deebc7a6df90137\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
