@@ -303,27 +303,30 @@
     "BYBIT:article.art3012665c0a3b": "8c3e4c9914172113729fcf3de97312c500f542d85085a129ec449e5d4017cc0a",
     "BYBIT:article.art10b766ca810d": "cc5307095c62db9a567a8165cd764dc62d66ffa08133c9a542c6fb4b5dc058b8",
     "BITHUMB:1656127": "ae6e23402d7fc35107181466fa754772762c335a2f8a9c60849f0705179dd172",
-    "BINANCE:292192": "b8dac2cdcb77fa6b9706ab78e749c4350ca3c7b8e1a04b89f80b18d7483459a9",
+    "BINANCE:292192": "4a213fec563ddcdbf8fce998763c685a61e2010e476e28547e133e456203a42c",
     "BINANCE:292189": "423ceaacd4a047a9f86add2db0181236cfdb4f7bd672f77b675f74a60e002e61",
     "BITHUMB:1656129": "b21214fd239cf49de30e05dc70da2987d9dc28af5ca2b73bc7a35bba416231f5",
-    "BITHUMB:1656128": "b341085ced3d95a48bc8d34cbb9ca746778bf45b628bc74f002a35c2c19603d1"
+    "BITHUMB:1656128": "b341085ced3d95a48bc8d34cbb9ca746778bf45b628bc74f002a35c2c19603d1",
+    "BINANCE:292231": "eb879bba64924c8f2bc8e5a560f409ea9aea9e75ad362fc8948c0cce0aaf7a85",
+    "BYBIT:article.art95805d9d5a7b": "f28f6df723215cf781c031c8bf51ab032bf2434aa2354fdd1ccd8fc0e0287756",
+    "BITHUMB:1656126": "a0289ae810b6f6cd1853e67266332973a040eb01d1196c499b56a74d7be419ee"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-11T18:59:57.222729+09:00"
+      "checked": "2026-12-11T20:27:28.062913+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-11T18:59:57.222966+09:00"
+      "checked": "2026-12-11T20:27:28.063157+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-11T18:59:57.222994+09:00"
+      "checked": "2026-12-11T20:27:28.063185+09:00"
     }
   },
   "report_queue": {
@@ -1037,6 +1040,25 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.11 18:59 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스는 수익 창출, 암호화폐 구매, 전환, VIP 대출 및 마진에 예측(PREDICT)을 추가합니다.\n<i>Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan &amp; Margin</i>\n12/11 18:45:05 · <a href=\"https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n바이낸스는 Meta Platforms, Inc.(META), iShares MSCI South Korea ETF(EWY), iShares MSCI Brazil ETF(EWZ), iShares MSCI Brazil Small-Cap ETF(EWZS), iShares MSCI Taiwan ETF(EWT), iShares MSCI Japan ETF(EWJ), iShares Russell 2000 ETF(IWM), iShares Semiconductor ETF의 현금 배당금 분배를 지원합니다. (SOXX), iShares Expanded Tech-Software Sector ETF(IGV), iShares Future AI &amp; Tech ETF(ARTY), Salesforce, Inc.(CRM) 및 bStocks를 통한 SPDR S&amp;P 500 ETF Trust(SPY)\n<i>Binance Will Support the Cash Dividend Distribution of Meta Platforms, Inc. (META), iShares MSCI South Korea ETF (EWY), iShares MSCI Brazil ETF (EWZ), iShares MSCI Brazil Small-Cap ETF (EWZS), iShares MSCI Taiwan ETF (EWT), iShares MSCI Japan ETF (EWJ), iShares Russell 2000 ETF (IWM), iShares Semiconductor ETF (SOXX), iShares Expanded Tech-Software Sector ETF (IGV), iShares Future AI &amp; Tech ETF (ARTY), Salesforce, Inc. (CRM), and SPDR S&amp;P 500 ETF Trust (SPY) via bStocks</i>\n12/11 18:00:08 · <a href=\"https://www.binance.com/en/support/announcement/6aa342d0fc094247b161cb8624824485\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n디와이디엑스(DYDX) 입출금 일시 중지 안내 (12/14 오후 8시~)\n12/11 17:30:00 · <a href=\"https://feed.bithumb.com/notice/1656129\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n폴리곤에코시스템토큰(POL) 입출금 일시 중지 안내 (12/14 오후 8시~)\n12/11 17:00:00 · <a href=\"https://feed.bithumb.com/notice/1656128\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "981d4020c39517ca6129b2bda54695a166a9f9112b84de7ae769196b5359b714": {
+      "events": [
+        "BINANCE:292192:4a213fec563ddcdbf8fce998763c685a61e2010e476e28547e133e456203a42c",
+        "BINANCE:292231:eb879bba64924c8f2bc8e5a560f409ea9aea9e75ad362fc8948c0cce0aaf7a85",
+        "BYBIT:article.art95805d9d5a7b:f28f6df723215cf781c031c8bf51ab032bf2434aa2354fdd1ccd8fc0e0287756",
+        "BITHUMB:1656126:a0289ae810b6f6cd1853e67266332973a040eb01d1196c499b56a74d7be419ee"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.11 20:27 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🎁 <b>이벤트</b>\n남아시아 독점 추천 대작전: 친구를 초대하고 순위표에 오르고 15,000 USDC 상금 풀을 공유하세요\n<i>South Asia Exclusive Referral Rumble: Invite Friends, Climb the Leaderboard and Share a 15,000 USDC Prize Pool</i>\n12/11 20:00:06 · <a href=\"https://www.binance.com/en/support/announcement/ad32a6578c5a4620971da82736466e42\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n바이낸스는 수익 창출, 암호화폐 구매, 전환, VIP 대출, 마진 및 선물에 예측(PREDICT)을 추가합니다.\n<i>Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin &amp; Futures</i>\n🔄 기존 공지 변경\n12/11 18:45:05 · <a href=\"https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🟢 <b>신규 상장</b>\nBybit에서 PREDICTUSDT 프리마켓 무기한 계약을 표준 무기한 계약으로 전환합니다.\n<i>Bybit to convert PREDICTUSDT Pre-Market Perpetual Contract to Standard Perpetual Contract</i>\n12/11 19:17:58 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-convert-predictusdt-pre-market-perpetual-contract-to-standard-perpetual-contract--art95805d9d5a7b/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n보안 강화를 위한 지갑 이전 안내\n12/11 18:00:00 · <a href=\"https://feed.bithumb.com/notice/1656126\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
