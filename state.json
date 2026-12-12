@@ -309,24 +309,25 @@
     "BITHUMB:1656128": "b341085ced3d95a48bc8d34cbb9ca746778bf45b628bc74f002a35c2c19603d1",
     "BINANCE:292231": "eb879bba64924c8f2bc8e5a560f409ea9aea9e75ad362fc8948c0cce0aaf7a85",
     "BYBIT:article.art95805d9d5a7b": "f28f6df723215cf781c031c8bf51ab032bf2434aa2354fdd1ccd8fc0e0287756",
-    "BITHUMB:1656126": "a0289ae810b6f6cd1853e67266332973a040eb01d1196c499b56a74d7be419ee"
+    "BITHUMB:1656126": "a0289ae810b6f6cd1853e67266332973a040eb01d1196c499b56a74d7be419ee",
+    "BITHUMB:1656130": "c3ab7e305e91bc3bf7b173d5282963a875f5d3f95ae41cc0256786cedae2ab67"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-12T12:28:14.384300+09:00"
+      "checked": "2026-12-12T13:56:22.389385+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-12T12:28:14.384495+09:00"
+      "checked": "2026-12-12T13:56:22.389631+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-12T12:28:14.384519+09:00"
+      "checked": "2026-12-12T13:56:22.389659+09:00"
     }
   },
   "report_queue": {
@@ -1059,6 +1060,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.11 20:27 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🎁 <b>이벤트</b>\n남아시아 독점 추천 대작전: 친구를 초대하고 순위표에 오르고 15,000 USDC 상금 풀을 공유하세요\n<i>South Asia Exclusive Referral Rumble: Invite Friends, Climb the Leaderboard and Share a 15,000 USDC Prize Pool</i>\n12/11 20:00:06 · <a href=\"https://www.binance.com/en/support/announcement/ad32a6578c5a4620971da82736466e42\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n바이낸스는 수익 창출, 암호화폐 구매, 전환, VIP 대출, 마진 및 선물에 예측(PREDICT)을 추가합니다.\n<i>Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin &amp; Futures</i>\n🔄 기존 공지 변경\n12/11 18:45:05 · <a href=\"https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🟢 <b>신규 상장</b>\nBybit에서 PREDICTUSDT 프리마켓 무기한 계약을 표준 무기한 계약으로 전환합니다.\n<i>Bybit to convert PREDICTUSDT Pre-Market Perpetual Contract to Standard Perpetual Contract</i>\n12/11 19:17:58 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-convert-predictusdt-pre-market-perpetual-contract-to-standard-perpetual-contract--art95805d9d5a7b/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n보안 강화를 위한 지갑 이전 안내\n12/11 18:00:00 · <a href=\"https://feed.bithumb.com/notice/1656126\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "a0aca004c9d1b91665becca0430d7b2afe58fa571a6f9a2c90827e03ca062734": {
+      "events": [
+        "BITHUMB:1656130:c3ab7e305e91bc3bf7b173d5282963a875f5d3f95ae41cc0256786cedae2ab67"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.12 13:56 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n리추얼(RITUAL) 입출금 일시 중지 안내\n12/12 12:24:25 · <a href=\"https://feed.bithumb.com/notice/1656130\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
