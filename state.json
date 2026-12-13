@@ -311,24 +311,25 @@
     "BYBIT:article.art95805d9d5a7b": "f28f6df723215cf781c031c8bf51ab032bf2434aa2354fdd1ccd8fc0e0287756",
     "BITHUMB:1656126": "a0289ae810b6f6cd1853e67266332973a040eb01d1196c499b56a74d7be419ee",
     "BITHUMB:1656130": "3ac121769c4df31658dce2977f1c504177335ffea077f2fee08cd8a004df2905",
-    "BITHUMB:1656131": "7873bf59d8be132bd70c32711ac979a12d38610baebb58f22a8b8ebe9eebf6bb"
+    "BITHUMB:1656131": "7873bf59d8be132bd70c32711ac979a12d38610baebb58f22a8b8ebe9eebf6bb",
+    "BYBIT:article.art3d24fa6e0d04": "851584ae7d2ded66c926379c19c9f1086ad09c5a610cc1a3a0d4d78c8ed4b35c"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-14T00:35:05.247440+09:00"
+      "checked": "2026-12-14T01:38:02.844133+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-14T00:35:05.247684+09:00"
+      "checked": "2026-12-14T01:38:02.844390+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-14T00:35:05.247708+09:00"
+      "checked": "2026-12-14T01:38:02.844428+09:00"
     }
   },
   "report_queue": {
@@ -1109,6 +1110,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.13 11:27 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n리추얼(RITUAL) 입출금 일시 중지 안내(12/13 재개)\n🔄 기존 공지 변경\n12/12 12:24:25 · <a href=\"https://feed.bithumb.com/notice/1656130\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "39fce21865ba0f092bb2b2219fa6e692d371f7cb291110fecd8e026f4096adea": {
+      "events": [
+        "BYBIT:article.art3d24fa6e0d04:851584ae7d2ded66c926379c19c9f1086ad09c5a610cc1a3a0d4d78c8ed4b35c"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 01:38 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit, NEAR 프로토콜(NEAR) v2.15.0 네트워크 업그레이드 지원\n<i>Bybit to Support NEAR Protocol (NEAR) v2.15.0 Network Upgrade</i>\n12/14 00:57:50 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-near-protocol-near-v2-15-0-network-upgrade--art3d24fa6e0d04/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
