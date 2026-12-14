@@ -319,24 +319,31 @@
     "BINANCE:292314": "1dbd054de08d698e48965b19e7e83acde6657c36083245d1357158a1990ecd0a",
     "BINANCE:292347": "db82c75a16695f789ea7bd547782c20317837388284f34c99b7ab23c59615e7b",
     "BYBIT:article.art0a6badc1cc07": "065e0d284c64600dc2d61a398fe34d9318e4c5112307f23154738fed32f32f08",
-    "BITHUMB:1656143": "d3285edcf654162081687bdf2e375b7960c859e45a556bb06907880c7d83e4bb"
+    "BITHUMB:1656143": "d3285edcf654162081687bdf2e375b7960c859e45a556bb06907880c7d83e4bb",
+    "BINANCE:292368": "e454292118ab7b282c943b62ac1c33d41cda0da4becea1cfe32ff4459bb61f76",
+    "BINANCE:292371": "80fbfe25ff0fb2a2d8503b7cfc6ac9b4ce0f197a96e6ce112486dfe87381a511",
+    "BYBIT:article.art67aebcfb0006": "a999a2902acb59ec281f19d45721fbd23ef65310843c2ba48a74c20847d2a4e4",
+    "BYBIT:article.art1964fed78994": "3db7c12f21655751b03e742e306563394700b605896288dc25ddc08798a2528f",
+    "BYBIT:article.art9c9ed9a0c770": "d6dce382d58e72726471567b6b2d3661c70bc48a7ef11c3001611ee5f983e188",
+    "BYBIT:article.art065b8da8023a": "9f3fe27db1cd62296d3d36512332d9599db2211ec8193f99f4025ccaec6bb5e5",
+    "BITHUMB:1656152": "ddfd79d8e90d7d69b79b3e063618e9c1990c5d379c9e8530de2e5c31aba42efa"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-14T16:43:26.975396+09:00"
+      "checked": "2026-12-14T19:05:11.331784+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-14T16:43:26.975630+09:00"
+      "checked": "2026-12-14T19:05:11.332190+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-14T16:43:26.975667+09:00"
+      "checked": "2026-12-14T19:05:11.332260+09:00"
     }
   },
   "report_queue": {
@@ -1200,6 +1207,28 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 16:43 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit, DYDX(DYDX) v9.10.0 네트워크 업그레이드 지원\n<i>Bybit to Support DYDX (DYDX) v9.10.0 Network Upgrade</i>\n12/14 16:22:45 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-dydx-dydx-v9-10-0-network-upgrade--art0a6badc1cc07/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🔴 <b>투자유의</b>\n플럭스(FLUX) 거래유의종목 지정\n12/14 16:00:00 · <a href=\"https://feed.bithumb.com/notice/1656143\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "e190c868b019f9537f47efec2be8443e68a3c15abee148d8bfc5a65ab47b9a86": {
+      "events": [
+        "BINANCE:292368:e454292118ab7b282c943b62ac1c33d41cda0da4becea1cfe32ff4459bb61f76",
+        "BINANCE:292371:80fbfe25ff0fb2a2d8503b7cfc6ac9b4ce0f197a96e6ce112486dfe87381a511",
+        "BYBIT:article.art67aebcfb0006:a999a2902acb59ec281f19d45721fbd23ef65310843c2ba48a74c20847d2a4e4",
+        "BYBIT:article.art1964fed78994:3db7c12f21655751b03e742e306563394700b605896288dc25ddc08798a2528f",
+        "BYBIT:article.art9c9ed9a0c770:d6dce382d58e72726471567b6b2d3661c70bc48a7ef11c3001611ee5f983e188",
+        "BYBIT:article.art065b8da8023a:9f3fe27db1cd62296d3d36512332d9599db2211ec8193f99f4025ccaec6bb5e5",
+        "BITHUMB:1656152:ddfd79d8e90d7d69b79b3e063618e9c1990c5d379c9e8530de2e5c31aba42efa"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 19:05 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 7건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🎁 <b>이벤트</b>\nBALLER SQUAD S1: 크리스마스 시즌이 다가오고 있습니다. 팀을 구성하고 NBA를 예측하고 30,000 USDT를 공유하세요!\n<i>BALLER SQUAD S1: CHRISTMAS SEASON Is Coming — Team Up, Predict NBA, and Share 30,000 USDT!</i>\n12/14 18:30:11 · <a href=\"https://www.binance.com/en/support/announcement/9cbde00c118743c19a1c3a89925c52ff\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n바이낸스 P2P 신규 사용자 슈퍼 딜: 미션을 완료하고 보상으로 300,000 USDT를 공유하세요\n<i>Binance P2P New User Super Deal: Complete Missions and Share 300,000 USDT in Rewards</i>\n12/14 18:00:02 · <a href=\"https://www.binance.com/en/support/announcement/c68c22c0559c47c1aa0d38556178c7b7\">원문 보기</a>\n\n<b>🟠 BYBIT · 4건</b>\n\n🔵 <b>시스템</b>\n[중요] 2026년 12월 18일 마진 거래 포지션 등급 업데이트\n<i>[Important] Margin Trading Position Tier Updates on Dec 18, 2026</i>\n12/14 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/important-margin-trading-position-tier-updates-on-dec-18-2026--art9c9ed9a0c770/\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\nUTA 대출: 코인 18개에 대한 대출 한도 업데이트\n<i>UTA Loans: Borrowing Limits Updated for 18 Coins</i>\n12/14 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/uta-loans-borrowing-limits-updated-for-18-coins--art065b8da8023a/\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\nBybit, Polygon (POL) v2.13.0 네트워크 업그레이드 지원\n<i>Bybit to Support Polygon (POL) v2.13.0 Network Upgrade</i>\n12/14 17:21:21 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-polygon-pol-v2-13-0-network-upgrade--art67aebcfb0006/\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\n선택된 무기한 계약에 대한 위험 한도 조정 EWYUSDT,EWTUSDT...(2026년 12월 14일)\n<i>Risk limit adjustment for selected Perpetual Contracts EWYUSDT,EWTUSDT...(Dec 14, 2026)</i>\n12/14 16:57:43 · <a href=\"https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-ewyusdt-ewtusdt-dec-14-2026--art1964fed78994/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟣 <b>에어드롭</b>\n12월 2주차 가스(GAS) 에어드랍 지급 안내\n12/14 16:15:31 · <a href=\"https://feed.bithumb.com/notice/1656152\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
