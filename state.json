@@ -331,24 +331,25 @@
     "BINANCE:292407": "e03e9c1853750582d175dc562ef5ddcd53045b905b9a36473c8947a5029e7774",
     "BYBIT:article.art4bbcd96c31b0": "17a23403c73dadee2ccb37c7758ff03ba540366bbcd1d76c25207198fc89c92c",
     "BYBIT:article.art30e6f8900672": "2cf4b76dc47c11b7478e83260c6a76306674fffde6a720347d793da73bf72890",
-    "BYBIT:article.artacbaf6fcd6f3": "37c647ce9bea715346c6255a26435afb52669d8048c55039d6550a6846411ce2"
+    "BYBIT:article.artacbaf6fcd6f3": "37c647ce9bea715346c6255a26435afb52669d8048c55039d6550a6846411ce2",
+    "BYBIT:article.art297529068ac5": "f3ff87e92982b1a7e245d35d7b061e7c1285b4ecd50192400b32c896cf88bee6"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-15T00:30:25.741746+09:00"
+      "checked": "2026-12-15T02:07:23.033946+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-15T00:30:25.741972+09:00"
+      "checked": "2026-12-15T02:07:23.034155+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-15T00:30:25.742010+09:00"
+      "checked": "2026-12-15T02:07:23.034181+09:00"
     }
   },
   "report_queue": {
@@ -1285,6 +1286,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 00:30 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 2건</b>\n\n🔵 <b>시스템</b>\nEWYUSDT, EWTUSDT, ARTYSTOCKUSDT 무기한 계약에 대한 펀딩 비율 제한 변경\n<i>Changes to Funding Rate Limits for EWYUSDT, EWTUSDT, ARTYSTOCKUSDT Perpetual Contracts</i>\n12/15 00:23:23 · <a href=\"https://announcements.bybit.com/en/article/changes-to-funding-rate-limits-for-ewyusdt-ewtusdt-artystockusdt-perpetual-contracts--artacbaf6fcd6f3/\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\n유지 관리 업데이트: BRL 관련 서비스를 일시적으로 사용할 수 없음\n<i>Maintenance Update: Temporary Unavailability of BRL-Related Services</i>\n🔄 기존 공지 변경\n12/14 23:38:01 · <a href=\"https://announcements.bybit.com/en/article/indisponibilidade-temporaria-de-servicos-relacionados-ao-brl--artf14eff19ea72/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "0e108e3663f614f9ac889c5b1d1d47013925a5c56794f318c65e0e662e39b342": {
+      "events": [
+        "BYBIT:article.art297529068ac5:f3ff87e92982b1a7e245d35d7b061e7c1285b4ecd50192400b32c896cf88bee6"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 02:07 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🎁 <b>이벤트</b>\n[AMA] LATAM 지역의 P2P 강화: 대화에 참여하세요\n<i>[AMA] Powering Up P2P in LATAM: Join the Conversation</i>\n12/15 01:00:01 · <a href=\"https://announcements.bybit.com/en/article/ama-powering-up-p2p-in-latam-join-the-conversation--art297529068ac5/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
