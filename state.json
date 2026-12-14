@@ -316,24 +316,25 @@
     "BINANCE:292301": "3ecb2df8396795575561d2a683b3921cb5d4bc471b8952f81b5940d231ae4aef",
     "BINANCE:291930": "80b89a68a6dafe711d3b1c20276e5c3a7d626071e92d50a829ebd328489043dd",
     "BINANCE:292315": "07530ba3ef0c7895aaf920923f5390da91d011c46ac909c4781575caf7a504a3",
-    "BINANCE:292314": "1dbd054de08d698e48965b19e7e83acde6657c36083245d1357158a1990ecd0a"
+    "BINANCE:292314": "1dbd054de08d698e48965b19e7e83acde6657c36083245d1357158a1990ecd0a",
+    "BINANCE:292347": "db82c75a16695f789ea7bd547782c20317837388284f34c99b7ab23c59615e7b"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-14T13:04:47.004327+09:00"
+      "checked": "2026-12-14T14:50:35.642963+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-14T13:04:47.004494+09:00"
+      "checked": "2026-12-14T14:50:35.643203+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-14T13:04:47.004513+09:00"
+      "checked": "2026-12-14T14:50:35.643237+09:00"
     }
   },
   "report_queue": {
@@ -1164,6 +1165,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 13:04 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 3건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 페이는 관광객을 위한 기간 한정 10% 할인과 함께 인도네시아에 QR 결제를 제공합니다!\n<i>Binance Pay Brings QR Payments to Indonesia with a Limited-Time 10% Discount for Tourists!</i>\n12/14 13:00:10 · <a href=\"https://www.binance.com/en/support/announcement/2f95ec976d9c465495502540e17aaf05\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n바이낸스는 bStocks를 통해 iShares MSCI South Korea ETF(EWY), iShares MSCI Taiwan ETF(EWT), iShares Future AI &amp; Tech ETF(ARTY)의 자본 이득 분배를 지원합니다\n<i>Binance Will Support the Capital Gains Distribution of iShares MSCI South Korea ETF (EWY), iShares MSCI Taiwan ETF (EWT), iShares Future AI &amp; Tech ETF (ARTY) via bStocks</i>\n12/14 12:00:06 · <a href=\"https://www.binance.com/en/support/announcement/2f624db7b7af45299cc9701ff3697719\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\n바이낸스 지갑 예측 시장: 2026년 12월 14일 통합 업그레이드 예정\n<i>Binance Wallet Prediction Markets: Scheduled Integration Upgrade on 2026-12-14</i>\n12/14 11:30:04 · <a href=\"https://www.binance.com/en/support/announcement/19175c901b7049cb910a06f9865f6f72\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "898b43b91e9396e32c169e220be0940549ab2db7c1b929d9a88b8c41be925db9": {
+      "events": [
+        "BINANCE:292347:db82c75a16695f789ea7bd547782c20317837388284f34c99b7ab23c59615e7b"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 14:50 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스는 bStocks를 통해 Direxion Daily MU Bull 2X Shares(MUU)의 자본 이득 분배를 지원합니다\n<i>Binance Will Support the Capital Gains Distribution of Direxion Daily MU Bull 2X Shares (MUU) via bStocks</i>\n12/14 14:00:04 · <a href=\"https://www.binance.com/en/support/announcement/24799231888c4dd8b7321d12d8caa82d\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
