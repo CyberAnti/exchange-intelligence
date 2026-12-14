@@ -327,24 +327,27 @@
     "BYBIT:article.art9c9ed9a0c770": "d6dce382d58e72726471567b6b2d3661c70bc48a7ef11c3001611ee5f983e188",
     "BYBIT:article.art065b8da8023a": "9f3fe27db1cd62296d3d36512332d9599db2211ec8193f99f4025ccaec6bb5e5",
     "BITHUMB:1656152": "ddfd79d8e90d7d69b79b3e063618e9c1990c5d379c9e8530de2e5c31aba42efa",
-    "BINANCE:292383": "f52cbade288a16a812e2c394200d15245b56dc29010a13cebd5b92f0b15891c0"
+    "BINANCE:292383": "f52cbade288a16a812e2c394200d15245b56dc29010a13cebd5b92f0b15891c0",
+    "BINANCE:292407": "e03e9c1853750582d175dc562ef5ddcd53045b905b9a36473c8947a5029e7774",
+    "BYBIT:article.art4bbcd96c31b0": "17a23403c73dadee2ccb37c7758ff03ba540366bbcd1d76c25207198fc89c92c",
+    "BYBIT:article.art30e6f8900672": "2cf4b76dc47c11b7478e83260c6a76306674fffde6a720347d793da73bf72890"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-14T20:56:15.404134+09:00"
+      "checked": "2026-12-14T22:32:17.551804+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-14T20:56:15.404460+09:00"
+      "checked": "2026-12-14T22:32:17.552046+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-14T20:56:15.404505+09:00"
+      "checked": "2026-12-14T22:32:17.552079+09:00"
     }
   },
   "report_queue": {
@@ -1246,6 +1249,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 20:56 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 옵션: 일일 옵션 행사 수수료 없음(2026-12-16)\n<i>Binance Options: Zero Exercise Fee on Daily Options (2026-12-16)</i>\n12/14 20:30:06 · <a href=\"https://www.binance.com/en/support/announcement/4c92625b5d8a4d7d894d264a8422435a\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "f2fe37adb6221f4aa75ee774a76103e3857908104fb04e67dc76b61ce5f3924c": {
+      "events": [
+        "BINANCE:292407:e03e9c1853750582d175dc562ef5ddcd53045b905b9a36473c8947a5029e7774",
+        "BYBIT:article.art4bbcd96c31b0:17a23403c73dadee2ccb37c7758ff03ba540366bbcd1d76c25207198fc89c92c",
+        "BYBIT:article.art30e6f8900672:2cf4b76dc47c11b7478e83260c6a76306674fffde6a720347d793da73bf72890"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 22:32 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nEWYUSDT, EWTUSDT 및 ARTYUSDT 무기한 계약의 특별 배당 자금 조달 금액 업데이트 공지\n<i>Notice of Updates on the Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts</i>\n12/14 22:03:04 · <a href=\"https://www.binance.com/en/support/announcement/838676f930e840e5b8cb5ad4632dd30d\">원문 보기</a>\n\n<b>🟠 BYBIT · 2건</b>\n\n🎁 <b>이벤트</b>\n현물 거래 개시 프로모션 | USDG/USDT 수수료 없음\n<i>Spot Trading Launch Promotion | Zero Fees on USDG/USDT</i>\n12/14 22:00:00 · <a href=\"https://announcements.bybit.com/en/article/spot-trading-launch-promotion-zero-fees-on-usdg-usdt--art4bbcd96c31b0/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\nBybit, 글로벌 달러(USDG) 현물 상장\n<i>Bybit to List Global Dollar (USDG) on Spot</i>\n12/14 22:00:00 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-list-global-dollar-usdg-on-spot--art30e6f8900672/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
