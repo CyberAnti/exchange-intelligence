@@ -312,24 +312,25 @@
     "BITHUMB:1656126": "a0289ae810b6f6cd1853e67266332973a040eb01d1196c499b56a74d7be419ee",
     "BITHUMB:1656130": "3ac121769c4df31658dce2977f1c504177335ffea077f2fee08cd8a004df2905",
     "BITHUMB:1656131": "7873bf59d8be132bd70c32711ac979a12d38610baebb58f22a8b8ebe9eebf6bb",
-    "BYBIT:article.art3d24fa6e0d04": "851584ae7d2ded66c926379c19c9f1086ad09c5a610cc1a3a0d4d78c8ed4b35c"
+    "BYBIT:article.art3d24fa6e0d04": "851584ae7d2ded66c926379c19c9f1086ad09c5a610cc1a3a0d4d78c8ed4b35c",
+    "BINANCE:292301": "3ecb2df8396795575561d2a683b3921cb5d4bc471b8952f81b5940d231ae4aef"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-14T09:31:39.477737+09:00"
+      "checked": "2026-12-14T11:23:51.246576+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-14T09:31:39.477940+09:00"
+      "checked": "2026-12-14T11:23:51.246834+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-14T09:31:39.477963+09:00"
+      "checked": "2026-12-14T11:23:51.246864+09:00"
     }
   },
   "report_queue": {
@@ -1126,6 +1127,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 01:38 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit, NEAR 프로토콜(NEAR) v2.15.0 네트워크 업그레이드 지원\n<i>Bybit to Support NEAR Protocol (NEAR) v2.15.0 Network Upgrade</i>\n12/14 00:57:50 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-near-protocol-near-v2-15-0-network-upgrade--art3d24fa6e0d04/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "52afddecfe6dc8b20124e18ea68ad8e326f434d4d6b49e1c1971ec3cfb1a27ac": {
+      "events": [
+        "BINANCE:292301:3ecb2df8396795575561d2a683b3921cb5d4bc471b8952f81b5940d231ae4aef"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.14 11:23 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n오늘의 단어: BNB 보상을 잠금 해제하려면 &quot;양자 보안&quot;에 대한 지식을 테스트하세요!\n<i>Word of the Day: Test Your Knowledge on “Quantum Security” to Unlock BNB Rewards!</i>\n12/14 11:00:35 · <a href=\"https://www.binance.com/en/support/announcement/0e5e97c083c346a6a9fa2dc049477811\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
