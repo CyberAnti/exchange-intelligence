@@ -350,24 +350,25 @@
     "BYBIT:article.art53f2abe92016": "d7f5209eb473403d676e1a20e1710ccb6095d5756de967cc03fa6ccdccdc0ad4",
     "BYBIT:article.art3ff392e77ee6": "0537edea318f1e1aba91211f6d0b022be9cc8afbe5b5a0a64839cf929960b57a",
     "BYBIT:article.arte7714ab3a94a": "3d838633aef1075cbaf3c366117f2ee945e217f896c4810e169622f98e3ca40b",
-    "BYBIT:article.art952ff293ccbe": "6764d7f2598ba002706223b1bafe20801c0666d8147b005daa87afda0429deaf"
+    "BYBIT:article.art952ff293ccbe": "6764d7f2598ba002706223b1bafe20801c0666d8147b005daa87afda0429deaf",
+    "BINANCE:292527": "9eebc3b35183e2b4bcd83c44f962f7957d80d96a77581e2f692ed0f6dd6de8c2"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-16T01:33:13.673114+09:00"
+      "checked": "2026-12-16T02:57:26.851968+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-16T01:33:13.673358+09:00"
+      "checked": "2026-12-16T02:57:26.852182+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-16T01:33:13.673388+09:00"
+      "checked": "2026-12-16T02:57:26.852207+09:00"
     }
   },
   "report_queue": {
@@ -1479,6 +1480,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 22:16 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 5건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 옵션: 일일 옵션 행사 수수료 없음 - 연기됨(2026-12-16)\n<i>Binance Options: Zero Exercise Fee on Daily Options - Postponed (2026-12-16)</i>\n🔄 기존 공지 변경\n12/14 20:30:06 · <a href=\"https://www.binance.com/en/support/announcement/4c92625b5d8a4d7d894d264a8422435a\">원문 보기</a>\n\n<b>🟠 BYBIT · 4건</b>\n\n🟢 <b>신규 상장</b>\n새 목록: XPDUSDT TradFi 무기한 계약, 최대 100배 레버리지\n<i>New listing: XPDUSDT TradFi Perpetual Contract, with up to 100x leverage</i>\n12/15 21:40:52 · <a href=\"https://announcements.bybit.com/en/article/new-listing-xpdusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art53f2abe92016/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: XPTUSDT TradFi 무기한 계약, 최대 100배 레버리지\n<i>New listing: XPTUSDT TradFi Perpetual Contract, with up to 100x leverage</i>\n12/15 21:40:48 · <a href=\"https://announcements.bybit.com/en/article/new-listing-xptusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art952ff293ccbe/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: XCUUSDT TradFi 무기한 계약, 최대 100배 레버리지\n<i>New listing: XCUUSDT TradFi Perpetual Contract, with up to 100x leverage</i>\n12/15 21:40:44 · <a href=\"https://announcements.bybit.com/en/article/new-listing-xcuusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--arte7714ab3a94a/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: NATGASUSDT TradFi 무기한 계약, 최대 100배 레버리지\n<i>New listing: NATGASUSDT TradFi Perpetual Contract, with up to 100x leverage</i>\n12/15 21:40:39 · <a href=\"https://announcements.bybit.com/en/article/new-listing-natgasusdt-tradfi-perpetual-contract-with-up-to-100x-leverage--art3ff392e77ee6/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "938113912ec6f0850bd29112ec8fb6b8674c8bb48150ce604c8b75df03dbf957": {
+      "events": [
+        "BINANCE:292527:9eebc3b35183e2b4bcd83c44f962f7957d80d96a77581e2f692ed0f6dd6de8c2"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.16 02:57 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔴 <b>거래지원 종료</b>\n바이낸스는 2026년 12월 16일에 PNUT를 상장폐지할 예정입니다\n<i>Binance Will Delist PNUT on 2026-12-16</i>\n12/16 02:13:02 · <a href=\"https://www.binance.com/en/support/announcement/22be6a6edc4a482987fb477e2d33b6da\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
