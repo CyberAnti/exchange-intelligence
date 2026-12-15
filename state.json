@@ -341,24 +341,25 @@
     "BYBIT:article.artf837a4a4af2a": "725431a34476f6c380e7f6326cbfed1c23e7236f04cb31283656f75a7defada0",
     "BINANCE:292462": "8da8d75e85732ac2b13e7b1849353050258052cf426b1d1a11c55e750576ffe3",
     "BINANCE:292466": "e17dddd3472834a491bf42bde996350b12e2f8b7f5e2d071f6116fc566ee5a90",
-    "BYBIT:article.artd90d9d2c89c9": "137cb1bff7a1fb8cf7b51c0347841b83b93bb92afb9636da72dfbdb461cb2e8f"
+    "BYBIT:article.artd90d9d2c89c9": "137cb1bff7a1fb8cf7b51c0347841b83b93bb92afb9636da72dfbdb461cb2e8f",
+    "BINANCE:292481": "75d4550d4f5859ecf231baf34468dfcb0f07c9094f0e12c42e7e63434a1d15ca"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-15T17:30:38.567898+09:00"
+      "checked": "2026-12-15T19:19:25.904159+09:00"
     },
     "BYBIT": {
-      "status": "SUCCESS",
-      "articles": 20,
-      "checked": "2026-12-15T17:30:38.568098+09:00"
+      "status": "FAILED",
+      "error": "HTTPError",
+      "checked": "2026-12-15T19:19:25.904358+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-15T17:30:38.568125+09:00"
+      "checked": "2026-12-15T19:19:25.904362+09:00"
     }
   },
   "report_queue": {
@@ -1415,6 +1416,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 17:30 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스 선물은 USDⓈ 마진이 있는 여러 TradFi 무기한 계약을 출시합니다(2026-12-18)\n<i>Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)</i>\n12/15 17:15:30 · <a href=\"https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🎁 <b>이벤트</b>\n[MENA 독점] 새로운 VIP: 50% APR 부스트를 잠금 해제하고 최대 1,000 USDT를 추가로 획득하세요\n<i>[MENA exclusive] New VIPs: Unlock a 50% APR Boost and Earn Up to 1,000 USDT Extra</i>\n12/15 15:56:20 · <a href=\"https://announcements.bybit.com/en/article/mena-exclusive-new-vips-unlock-a-50-apr-boost-and-earn-up-to-1-000-usdt-extra--artd90d9d2c89c9/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n클리어풀(CPOOL) 리브랜딩 및 토큰 스왑으로 인한 입출금 일시 중지 안내 (12/15 오후 6시~)\n🔄 기존 공지 변경\n12/15 11:00:00 · <a href=\"https://feed.bithumb.com/notice/1656169\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "3549e1dfe32916d785ad4db2366bb2aa21c16eb5d32575d8da25e4643b7161b4": {
+      "events": [
+        "BINANCE:292481:75d4550d4f5859ecf231baf34468dfcb0f07c9094f0e12c42e7e63434a1d15ca"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 19:19 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 2/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔴 <b>거래지원 종료</b>\n바이낸스 마진 및 대출은 2026년 12월 18일에 ADX, DCR, MBL 및 SC를 상장 폐지합니다\n<i>Binance Margin And Loans Will Delist ADX, DCR, MBL and SC on 2026-12-18</i>\n12/15 18:30:02 · <a href=\"https://www.binance.com/en/support/announcement/6c4e4c32a51e47b58d939aa3a2f94908\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BITHUMB\n⚪ 미연결·오류: BYBIT, OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
