@@ -334,24 +334,26 @@
     "BYBIT:article.artacbaf6fcd6f3": "37c647ce9bea715346c6255a26435afb52669d8048c55039d6550a6846411ce2",
     "BYBIT:article.art297529068ac5": "f3ff87e92982b1a7e245d35d7b061e7c1285b4ecd50192400b32c896cf88bee6",
     "BINANCE:292432": "d621a841ade0fb61682863cf95e50b951174ed3d9a763cc64b922da467b4d99a",
-    "BITHUMB:1656181": "b599889b2f7cfb945453d0f547aad341c98a66e039337f3dcae0b7372fdcddd1"
+    "BITHUMB:1656181": "b599889b2f7cfb945453d0f547aad341c98a66e039337f3dcae0b7372fdcddd1",
+    "BITHUMB:1656169": "c52e3c8eb5075a380fcd4c6eed8e31e47a8e281686f00b00d925e11dc57a5ca0",
+    "BITHUMB:1656182": "c2315320d7d288aca12d5479b81a58065fd4e51270b013a62ff81c3299d27d1c"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-15T10:36:45.497454+09:00"
+      "checked": "2026-12-15T12:15:57.014318+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-15T10:36:45.497699+09:00"
+      "checked": "2026-12-15T12:15:57.014521+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-15T10:36:45.497730+09:00"
+      "checked": "2026-12-15T12:15:57.014544+09:00"
     }
   },
   "report_queue": {
@@ -1337,6 +1339,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 10:36 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nEWYUSDT, EWTUSDT 및 ARTYUSDT 영구 계약의 특별 배당 자금 업데이트 금액 공지\n<i>Updated Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts Notice</i>\n🔄 기존 공지 변경\n12/15 09:00:42 · <a href=\"https://www.binance.com/en/support/announcement/a5c5119fe99245e08d5903f1a9e3073c\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n유에스디코인(USDC) 입출금 일시 중지 안내 (12/15 오후 7시~)\n12/15 10:30:00 · <a href=\"https://feed.bithumb.com/notice/1656181\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "cc4b66deaa5b5a14671a7c832045c38dd2842c6d5073063ceb5f5e4edf425336": {
+      "events": [
+        "BITHUMB:1656169:c52e3c8eb5075a380fcd4c6eed8e31e47a8e281686f00b00d925e11dc57a5ca0",
+        "BITHUMB:1656182:c2315320d7d288aca12d5479b81a58065fd4e51270b013a62ff81c3299d27d1c"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 12:15 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n클리어풀(CPOOL) 리브랜딩 및 토큰 스왑으로 인한 입출금 일시 중지 안내 (12/15 오후 6시~)\n12/15 11:00:00 · <a href=\"https://feed.bithumb.com/notice/1656169\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n밈코인(MEME), 퀀트(QNT) 원화 마켓 추가\n12/15 10:51:11 · <a href=\"https://feed.bithumb.com/notice/1656182\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
