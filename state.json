@@ -333,24 +333,25 @@
     "BYBIT:article.art30e6f8900672": "2cf4b76dc47c11b7478e83260c6a76306674fffde6a720347d793da73bf72890",
     "BYBIT:article.artacbaf6fcd6f3": "37c647ce9bea715346c6255a26435afb52669d8048c55039d6550a6846411ce2",
     "BYBIT:article.art297529068ac5": "f3ff87e92982b1a7e245d35d7b061e7c1285b4ecd50192400b32c896cf88bee6",
-    "BINANCE:292432": "d1bba3dd92bafcc7f41c3306ffe214618778552ccb6758c596701b6c8fda79ff"
+    "BINANCE:292432": "d621a841ade0fb61682863cf95e50b951174ed3d9a763cc64b922da467b4d99a",
+    "BITHUMB:1656181": "b599889b2f7cfb945453d0f547aad341c98a66e039337f3dcae0b7372fdcddd1"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-15T09:05:00.170102+09:00"
+      "checked": "2026-12-15T10:36:45.497454+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-15T09:05:00.170335+09:00"
+      "checked": "2026-12-15T10:36:45.497699+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-15T09:05:00.170392+09:00"
+      "checked": "2026-12-15T10:36:45.497730+09:00"
     }
   },
   "report_queue": {
@@ -1319,6 +1320,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 09:05 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nEWYUSDT, EWTUSDT 및 ARTYUSDT 무기한 계약의 최종 특별 배당금 자금 업데이트 공지\n<i>Notice of Updates on the Final Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts</i>\n12/15 09:00:42 · <a href=\"https://www.binance.com/en/support/announcement/a5c5119fe99245e08d5903f1a9e3073c\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "d19a7473ec91731c327eee0be76a87e951d8b5eeea0f04396b01538eb8ff28a3": {
+      "events": [
+        "BINANCE:292432:d621a841ade0fb61682863cf95e50b951174ed3d9a763cc64b922da467b4d99a",
+        "BITHUMB:1656181:b599889b2f7cfb945453d0f547aad341c98a66e039337f3dcae0b7372fdcddd1"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 10:36 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nEWYUSDT, EWTUSDT 및 ARTYUSDT 영구 계약의 특별 배당 자금 업데이트 금액 공지\n<i>Updated Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts Notice</i>\n🔄 기존 공지 변경\n12/15 09:00:42 · <a href=\"https://www.binance.com/en/support/announcement/a5c5119fe99245e08d5903f1a9e3073c\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n유에스디코인(USDC) 입출금 일시 중지 안내 (12/15 오후 7시~)\n12/15 10:30:00 · <a href=\"https://feed.bithumb.com/notice/1656181\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
