@@ -335,27 +335,28 @@
     "BYBIT:article.art297529068ac5": "f3ff87e92982b1a7e245d35d7b061e7c1285b4ecd50192400b32c896cf88bee6",
     "BINANCE:292432": "d621a841ade0fb61682863cf95e50b951174ed3d9a763cc64b922da467b4d99a",
     "BITHUMB:1656181": "b599889b2f7cfb945453d0f547aad341c98a66e039337f3dcae0b7372fdcddd1",
-    "BITHUMB:1656169": "c52e3c8eb5075a380fcd4c6eed8e31e47a8e281686f00b00d925e11dc57a5ca0",
-    "BITHUMB:1656182": "6d1fa65d832c4eafff86d176972f313b2943300afdbb3720bd3656935b4340d5",
+    "BITHUMB:1656169": "5162af015d053cca71be3ead0b0c2fbb9cfd15b213a1f866233be4dfeab21918",
+    "BITHUMB:1656182": "117b4e7e4f7fd0ac0cbb577b93eda32840dbfe6edc6eabe4f2d5536ed7baa4a3",
     "BINANCE:292447": "cb6627a29ce0247daac427882d181914d23a10a5214039c99e50d195f129cc9c",
-    "BYBIT:article.artf837a4a4af2a": "725431a34476f6c380e7f6326cbfed1c23e7236f04cb31283656f75a7defada0"
+    "BYBIT:article.artf837a4a4af2a": "725431a34476f6c380e7f6326cbfed1c23e7236f04cb31283656f75a7defada0",
+    "BINANCE:292462": "8da8d75e85732ac2b13e7b1849353050258052cf426b1d1a11c55e750576ffe3"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-15T13:54:24.092117+09:00"
+      "checked": "2026-12-15T15:26:30.485607+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-15T13:54:24.092363+09:00"
+      "checked": "2026-12-15T15:26:30.485813+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-15T13:54:24.092393+09:00"
+      "checked": "2026-12-15T15:26:30.485841+09:00"
     }
   },
   "report_queue": {
@@ -1376,6 +1377,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 13:54 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n다수의 USDⓈ-M 영구 선물 계약에 대한 호가 단위 업데이트(2026-12-16)\n<i>Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-16)</i>\n12/15 13:00:08 · <a href=\"https://www.binance.com/en/support/announcement/5783ebdb1bdc47d8978997e5df727000\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit에서 Arc(ARC) v0.9.0 네트워크 업그레이드를 지원합니다.\n<i>Bybit to Support Arc (ARC) v0.9.0 Network Upgrade</i>\n12/15 12:38:52 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-arc-arc-v0-9-0-network-upgrade--artf837a4a4af2a/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n밈코인(MEME), 퀀트(QNT) 원화 마켓 추가 (QNT 거래 오픈 오후 3시 예정)\n🔄 기존 공지 변경\n12/15 10:51:11 · <a href=\"https://feed.bithumb.com/notice/1656182\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "47eea4acfe71eec641d316c0d696475c9e55abcc60272309a8f4d0edb547f45e": {
+      "events": [
+        "BINANCE:292462:8da8d75e85732ac2b13e7b1849353050258052cf426b1d1a11c55e750576ffe3",
+        "BITHUMB:1656169:5162af015d053cca71be3ead0b0c2fbb9cfd15b213a1f866233be4dfeab21918",
+        "BITHUMB:1656182:117b4e7e4f7fd0ac0cbb577b93eda32840dbfe6edc6eabe4f2d5536ed7baa4a3"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 15:26 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스 포트폴리오 마진 계정 조건부 주문 서비스 점검 (2026-12-16)\n<i>Binance Portfolio Margin Account Conditional Order Service Maintenance (2026-12-16)</i>\n12/15 15:00:20 · <a href=\"https://www.binance.com/en/support/announcement/830529c225544fd793055a17c7cce514\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n클리어풀(CPOOL) 리브랜딩 및 토큰 스왑으로 인한 입출금 일시 중지 안내 (12/15 오후 6시~)\n🔄 기존 공지 변경\n12/15 11:00:00 · <a href=\"https://feed.bithumb.com/notice/1656169\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n밈코인(MEME), 퀀트(QNT) 원화 마켓 추가 (QNT 거래 오픈 오후 3시 예정)\n🔄 기존 공지 변경\n12/15 10:51:11 · <a href=\"https://feed.bithumb.com/notice/1656182\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
