@@ -342,24 +342,28 @@
     "BINANCE:292462": "8da8d75e85732ac2b13e7b1849353050258052cf426b1d1a11c55e750576ffe3",
     "BINANCE:292466": "e17dddd3472834a491bf42bde996350b12e2f8b7f5e2d071f6116fc566ee5a90",
     "BYBIT:article.artd90d9d2c89c9": "137cb1bff7a1fb8cf7b51c0347841b83b93bb92afb9636da72dfbdb461cb2e8f",
-    "BINANCE:292481": "75d4550d4f5859ecf231baf34468dfcb0f07c9094f0e12c42e7e63434a1d15ca"
+    "BINANCE:292481": "75d4550d4f5859ecf231baf34468dfcb0f07c9094f0e12c42e7e63434a1d15ca",
+    "BINANCE:292510": "3e17d46ac5a7aadfffc2b3441fa9b7de9d8200fafe619a8597be3968af3852e8",
+    "BINANCE:292495": "8b27d2bdf4ca341a27b5b48698d39e62633bc0634c9deee812d77be4b1a3aca8",
+    "BYBIT:article.art2450718a2198": "8287d1c39b0b32ccd87e912709f7a92c55d5b335ec6034eba0b60b2eae29ad44",
+    "BITHUMB:1656207": "5e7f395dadf8e42aa90359bf708513823ea96305b75b22afe641a5a9662968d0"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-15T19:19:25.904159+09:00"
+      "checked": "2026-12-15T20:56:29.713639+09:00"
     },
     "BYBIT": {
-      "status": "FAILED",
-      "error": "HTTPError",
-      "checked": "2026-12-15T19:19:25.904358+09:00"
+      "status": "SUCCESS",
+      "articles": 20,
+      "checked": "2026-12-15T20:56:29.713792+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-15T19:19:25.904362+09:00"
+      "checked": "2026-12-15T20:56:29.713811+09:00"
     }
   },
   "report_queue": {
@@ -1432,6 +1436,25 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 19:19 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 2/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔴 <b>거래지원 종료</b>\n바이낸스 마진 및 대출은 2026년 12월 18일에 ADX, DCR, MBL 및 SC를 상장 폐지합니다\n<i>Binance Margin And Loans Will Delist ADX, DCR, MBL and SC on 2026-12-18</i>\n12/15 18:30:02 · <a href=\"https://www.binance.com/en/support/announcement/6c4e4c32a51e47b58d939aa3a2f94908\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BITHUMB\n⚪ 미연결·오류: BYBIT, OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "057f57b887a7388183f77a9d128a34281f36b6518f7758e84514718f7d5888cd": {
+      "events": [
+        "BINANCE:292510:3e17d46ac5a7aadfffc2b3441fa9b7de9d8200fafe619a8597be3968af3852e8",
+        "BINANCE:292495:8b27d2bdf4ca341a27b5b48698d39e62633bc0634c9deee812d77be4b1a3aca8",
+        "BYBIT:article.art2450718a2198:8287d1c39b0b32ccd87e912709f7a92c55d5b335ec6034eba0b60b2eae29ad44",
+        "BITHUMB:1656207:5e7f395dadf8e42aa90359bf708513823ea96305b75b22afe641a5a9662968d0"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.15 20:56 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🔴 <b>거래지원 종료</b>\n바이낸스 마진, 2026년 12월 16일에 PNUT 상장 폐지 예정\n<i>Binance Margin Will Delist PNUT on 2026-12-16</i>\n12/15 20:45:14 · <a href=\"https://www.binance.com/en/support/announcement/2f39c62edfab485c8b9127b7ea4d14a9\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\n바이낸스 선물, 여러 USDⓈ-M 무기한 계약 상장 폐지 예정\n<i>Binance Futures Will Delist Multiple USDⓈ-M Perpetual Contracts</i>\n12/15 20:14:51 · <a href=\"https://www.binance.com/en/support/announcement/5509303d02154d9295146ce0a4a3177f\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔴 <b>거래지원 종료</b>\nH, HNT, RECALL, POPCAT 담보 및 대출자산 중단\n<i>Discontinuation of H, HNT, RECALL, POPCAT  as Collateral and Lending Asset</i>\n12/15 20:00:03 · <a href=\"https://announcements.bybit.com/en/article/discontinuation-of-h-hnt-recall-popcat-as-collateral-and-lending-asset--art2450718a2198/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n잊고 계셨던 소중한 자산 지금 찾아가세요! &#x27;2,345억 원&#x27; 휴면 자산 찾기 캠페인\n12/15 18:29:26 · <a href=\"https://feed.bithumb.com/notice/1656207\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
