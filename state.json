@@ -362,29 +362,31 @@
     "BITHUMB:1656231": "aabebc28c99c2d810578c4fa2548009437a709958cb77123b343cb1ec42ea28a",
     "BYBIT:article.art6bc6754afbe4": "347a8d2f642e3f53c7f9c0f8b2fcbb4a0e894d94ac134cfec279fc6a61fd2e92",
     "BYBIT:article.art4a45e4ca63db": "3fafc4625248850189129db4f258efd86774f007f11fafe3dfcd7a0d1b2f5a8f",
-    "BITHUMB:1656232": "688b2203c7bbb5b5b08de7925696f1b8df29ac3c3c68359a00ee0624cb8c72d1",
+    "BITHUMB:1656232": "04ead5863ac0967d2e74964be4effbaac0c3ae61dfe0813c3ced39d87c570cc4",
     "BINANCE:292622": "0b07444be7041d88695d4821cba3c25da306085aa0ae9caa59bedc721879c442",
     "BINANCE:292619": "59fad9266a73d2391e65bc848536547086c04073efbac4b1a92062e466a48276",
     "BYBIT:article.arteeba965f7836": "4a5fc983ea6acfd254f2345df28d35d5f710dca63aaa5bcaac4aee4a81a92667",
     "BITHUMB:1656234": "484e6535d35aadbcfd3cd8adec37c1469bc6e744dc9fb3222e1d0b965471fac0",
-    "BITHUMB:1656233": "40b57b1e58beee0850b09be5359736b3b8e6aa2203fe00e274085202f4584300"
+    "BITHUMB:1656233": "40b57b1e58beee0850b09be5359736b3b8e6aa2203fe00e274085202f4584300",
+    "BYBIT:article.artda897bb6fd5a": "7e0adf79dcf10a83f637066334dad43138e2c4b6e7d75c2bdc97124b5905c9b0",
+    "BYBIT:article.art52f4cb4f9396": "9f883972c2c4b376b77808023071fa2927fab4c1ecc2e1b466496fa5e780628b"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-16T18:59:04.025272+09:00"
+      "checked": "2026-12-16T19:40:37.674326+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-16T18:59:04.025444+09:00"
+      "checked": "2026-12-16T19:40:37.674582+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-16T18:59:04.025468+09:00"
+      "checked": "2026-12-16T19:40:37.674620+09:00"
     }
   },
   "report_queue": {
@@ -1652,6 +1654,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.16 18:59 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔴 <b>거래지원 종료</b>\nPNUTUSDT, PNUTPERP USDC 무기한계약 상장폐지 안내\n<i>Delisting of PNUTUSDT, PNUTPERP USDC Perpetual Contract</i>\n🔄 기존 공지 변경\n12/16 18:11:17 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-pnutusdt-perpetual-contract--arteeba965f7836/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "3d95494bfcc3e8681a8faceeb6fa0686064f3c9ac76e4812b5809dc9adfc8704": {
+      "events": [
+        "BYBIT:article.artda897bb6fd5a:7e0adf79dcf10a83f637066334dad43138e2c4b6e7d75c2bdc97124b5905c9b0",
+        "BYBIT:article.art52f4cb4f9396:9f883972c2c4b376b77808023071fa2927fab4c1ecc2e1b466496fa5e780628b",
+        "BITHUMB:1656232:04ead5863ac0967d2e74964be4effbaac0c3ae61dfe0813c3ced39d87c570cc4"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.16 19:40 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟠 BYBIT · 2건</b>\n\n🔵 <b>시스템</b>\nBybit, Zigchain (ZIG) v6.3.0 네트워크 업그레이드 지원\n<i>Bybit to Support Zigchain (ZIG) v6.3.0 Network Upgrade</i>\n12/16 19:08:41 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-zigchain-zig-v6-3-0-network-upgrade--artda897bb6fd5a/\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\n[중요] XAUT, USDe 및 USD1 담보 비율 업데이트\n<i>[Important] Updates To XAUT, USDe, and USD1 Collateral Ratios </i>\n12/16 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/important-updates-to-xaut-usde-and-usd1-collateral-ratios--art52f4cb4f9396/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🎁 <b>이벤트</b>\n이젠 &#x27;빠른체결&#x27;로 안심하고 거래하세요! 빗썸에서 비싸게 사거나 싸게 팔았다면 리워드도 함께 드립니다!\n🔄 기존 공지 변경\n12/16 16:38:34 · <a href=\"https://feed.bithumb.com/notice/1656232\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
