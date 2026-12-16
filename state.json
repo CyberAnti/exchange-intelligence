@@ -353,24 +353,25 @@
     "BYBIT:article.art952ff293ccbe": "6764d7f2598ba002706223b1bafe20801c0666d8147b005daa87afda0429deaf",
     "BINANCE:292527": "9eebc3b35183e2b4bcd83c44f962f7957d80d96a77581e2f692ed0f6dd6de8c2",
     "BINANCE:292554": "761abe27ed8bcd349e2c2d141f3e7ae62eeee49f03ff0f9d0dc0620b6d66ff9c",
-    "BINANCE:292525": "c289650d9bc850379cbb5551c948044aba5aceb98f9d52f7456752b8a754587a"
+    "BINANCE:292525": "c289650d9bc850379cbb5551c948044aba5aceb98f9d52f7456752b8a754587a",
+    "BITHUMB:1656209": "364bc2cd76ea2c792abca0b801585687c891be881406f816058a4851bb445b3f"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-16T10:52:07.351751+09:00"
+      "checked": "2026-12-16T11:28:43.365837+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-16T10:52:07.351946+09:00"
+      "checked": "2026-12-16T11:28:43.366010+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-16T10:52:07.351967+09:00"
+      "checked": "2026-12-16T11:28:43.366030+09:00"
     }
   },
   "report_queue": {
@@ -1516,6 +1517,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.16 10:52 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스는 3개의 bStocks 토큰화 증권을 담보 자산으로 추가할 예정입니다 - 2026-12-16\n<i>Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16</i>\n12/16 10:30:10 · <a href=\"https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n바이낸스 거래소, 바이낸스 현물/전환에 새로운 BYD Company Limited, GigaDevice Semiconductor Inc 및 Pop Mart International Group Ltd bStocks 거래 쌍 추가 - 2026-12-16\n<i>Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16</i>\n12/16 10:00:02 · <a href=\"https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n유에스디코인(USDC) 입출금 일시 중지 안내 (12/16 재개)\n🔄 기존 공지 변경\n12/15 10:30:00 · <a href=\"https://feed.bithumb.com/notice/1656181\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "fe8487ff984c955294e285b668b0371aae00b437caee9fa7097dad2dc879ca66": {
+      "events": [
+        "BITHUMB:1656209:364bc2cd76ea2c792abca0b801585687c891be881406f816058a4851bb445b3f"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.16 11:28 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🔴 <b>투자유의</b>\n펌프(PUMPBTC) 거래유의종목 지정\n12/16 11:00:00 · <a href=\"https://feed.bithumb.com/notice/1656209\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
