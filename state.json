@@ -370,24 +370,25 @@
     "BITHUMB:1656233": "40b57b1e58beee0850b09be5359736b3b8e6aa2203fe00e274085202f4584300",
     "BYBIT:article.artda897bb6fd5a": "7e0adf79dcf10a83f637066334dad43138e2c4b6e7d75c2bdc97124b5905c9b0",
     "BYBIT:article.art52f4cb4f9396": "9f883972c2c4b376b77808023071fa2927fab4c1ecc2e1b466496fa5e780628b",
-    "BINANCE:292651": "b39480bd4efcef648276ed7dbbcca653e0037592d4766aea0c5841ef689b3d58"
+    "BINANCE:292651": "b39480bd4efcef648276ed7dbbcca653e0037592d4766aea0c5841ef689b3d58",
+    "BINANCE:292664": "7ce63a516393dec22fd289f369de279697a3b22256a18df3ca9d89ec10d393fe"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-16T20:25:45.933990+09:00"
+      "checked": "2026-12-16T21:06:28.827789+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-16T20:25:45.934229+09:00"
+      "checked": "2026-12-16T21:06:28.827982+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-16T20:25:45.934258+09:00"
+      "checked": "2026-12-16T21:06:28.828007+09:00"
     }
   },
   "report_queue": {
@@ -1689,6 +1690,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.16 20:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 알파 거래 대회: XnY(XNY) 거래 및 20만 달러 상당의 보상 공유(2026-12-16)\n<i>Binance Alpha Trading Competition: Trade XnY (XNY) and Share $200K Worth of Rewards (2026-12-16)</i>\n12/16 20:00:06 · <a href=\"https://www.binance.com/en/support/announcement/153bd4b97f3e4d22afb33df76924fa3a\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "ca56a6cf452f65c1980df1659297fe37192c5632c98a45c6d681f310ca9dbf73": {
+      "events": [
+        "BINANCE:292664:7ce63a516393dec22fd289f369de279697a3b22256a18df3ca9d89ec10d393fe"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.16 21:06 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n지역 한정: 추천 퀘스트: 친구 초대, 레벨 업 및 최대 1,000 USDC 상당의 보상 잠금 해제!\n<i>Region-Exclusive: Referral Quest: Invite Friends, Level Up and Unlock Rewards Worth Up to 1,000 USDC!</i>\n12/16 21:00:00 · <a href=\"https://www.binance.com/en/support/announcement/40fbc25784bc4752a55f8fb5e9e06d4f\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
