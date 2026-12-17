@@ -373,24 +373,25 @@
     "BINANCE:292651": "b39480bd4efcef648276ed7dbbcca653e0037592d4766aea0c5841ef689b3d58",
     "BINANCE:292664": "7ce63a516393dec22fd289f369de279697a3b22256a18df3ca9d89ec10d393fe",
     "BYBIT:article.art04ce647aac67": "71347302056dc443b1a42670dd7f374c5da7c3678151ba502d11328333d640a1",
-    "BITHUMB:1656252": "2ef5d5c6fa9a1b04063ffaa68cb1df566f35d65c03dc85dde4c070aa3105fe28"
+    "BITHUMB:1656252": "2ef5d5c6fa9a1b04063ffaa68cb1df566f35d65c03dc85dde4c070aa3105fe28",
+    "BINANCE:292666": "f3959138f9c1251d9a20a31dc8ac65ba3ba9d2cd0857828035a58c1acdba54c1"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-17T10:27:49.061344+09:00"
+      "checked": "2026-12-17T11:09:48.348013+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-17T10:27:49.061537+09:00"
+      "checked": "2026-12-17T11:09:48.348236+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-17T10:27:49.061562+09:00"
+      "checked": "2026-12-17T11:09:48.348260+09:00"
     }
   },
   "report_queue": {
@@ -1740,6 +1741,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 00:13 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n이니시아(INIT) 출금 일시 중지 안내\n12/16 22:52:10 · <a href=\"https://feed.bithumb.com/notice/1656252\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "f614ba2bbb1acb9a73e99a9ee6d23e78ad3ecc1902280663c6864622864abed2": {
+      "events": [
+        "BINANCE:292666:f3959138f9c1251d9a20a31dc8ac65ba3ba9d2cd0857828035a58c1acdba54c1"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 11:09 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스는 질리카(ZIL) EVM 네트워크 지원을 중단합니다\n<i>Binance Will Discontinue Support of the Zilliqa (ZIL) EVM Network</i>\n12/17 11:00:02 · <a href=\"https://www.binance.com/en/support/announcement/8314c69ebd904607b170b5493d8757c1\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
