@@ -387,24 +387,30 @@
     "BYBIT:article.art72bc4f4d1035": "d4f15056ff9d53da2d2543d9e9bbcd5ee158f6e78ea6db4d87fe7d8836518cdd",
     "BYBIT:article.artcd37e65b4e07": "77349840f958b65aebe429d44edb52e6404d6c6039d307fafb467da3943fce62",
     "BYBIT:article.art91b2cc492b56": "e6eb4ef2f6127dafe5646fb5a02767825fc32297f89947f1c3eb8064e1f2eb8c",
-    "BYBIT:article.artae05cd4524e7": "b2e62a2f49a66e10e76d4c2288b64720128240e31ab19a34d207f102d3b9bea4"
+    "BYBIT:article.artae05cd4524e7": "b2e62a2f49a66e10e76d4c2288b64720128240e31ab19a34d207f102d3b9bea4",
+    "BINANCE:292692": "3789371d841a90e30a05d92c5a210b27f7cff8302e827423951e03fa5b9399ca",
+    "BYBIT:article.artd9b773a5e400": "f7bd5bbaa2666f4ed6483b0e62102bb46ff2437559388ca2a788f02dff817bf2",
+    "BYBIT:article.artbd85f771eeff": "15ac837e0cf4a7e7fea78c75e2821696b7670299ba24c8bb73ef145f6c17d2e5",
+    "BYBIT:article.artbbe3b612693d": "32569daf592e260141cffa71d4fc67f28d7076da4a717dc66bed17b60ce41611",
+    "BITHUMB:1656267": "1d0bcf3c7595de5c3a44e55ad041ae1e8bc6b90be717a044b4afc49eef27fc60",
+    "BITHUMB:1656265": "e49ca45153637bf9c2db35670f899a0fb3f8cee19fa94ab0de8a3e5d4d03696e"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-17T18:23:07.130256+09:00"
+      "checked": "2026-12-17T19:07:37.812940+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-17T18:23:07.130469+09:00"
+      "checked": "2026-12-17T19:07:37.813147+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-17T18:23:07.130499+09:00"
+      "checked": "2026-12-17T19:07:37.813175+09:00"
     }
   },
   "report_queue": {
@@ -1891,6 +1897,27 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 18:23 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 8건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n현물 거래 토너먼트 시즌 18: 거래하여 최대 2,000,000개의 KITE 토큰 바우처를 공유하세요\n<i>Spot Trading Tournament Season 18: Trade to Share Up to 2,000,000 KITE Token Vouchers</i>\n12/17 18:00:03 · <a href=\"https://www.binance.com/en/support/announcement/28f61f58121945e883e7a4fa20288b58\">원문 보기</a>\n\n<b>🟠 BYBIT · 7건</b>\n\n⚪ <b>일반 공지</b>\n아직 Bybit에 가입하지 않은 경우에도 누구에게나 암호화폐를 보낼 수 있습니다\n<i>Send Crypto to Anyone, Even If They&#x27;re Not on Bybit Yet</i>\n12/17 18:09:46 · <a href=\"https://announcements.bybit.com/en/article/send-crypto-to-anyone-even-if-they-re-not-on-bybit-yet--artae05cd4524e7/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nAIOZUSDT 무기한계약 상장폐지\n<i>Delisting of AIOZUSDT Perpetual Contract</i>\n12/17 17:47:43 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-aiozusdt-perpetual-contract--artad578c8a2a09/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nSOPHUSDT 무기한 계약 상장 폐지\n<i>Delisting of SOPHUSDT Perpetual Contract</i>\n12/17 17:47:03 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-sophusdt-perpetual-contract--art3ec4b1438325/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nRESOLVUSDT 무기한 계약 상장 폐지\n<i>Delisting of RESOLVUSDT Perpetual Contract</i>\n12/17 17:46:57 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-resolvusdt-perpetual-contract--art2320195a7f5b/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nSOSOUSDT 무기한계약 상장폐지 안내\n<i>Delisting of SOSOUSDT Perpetual Contract</i>\n12/17 17:46:53 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-sosousdt-perpetual-contract--art72bc4f4d1035/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nAEONUSDT 무기한계약 상장폐지\n<i>Delisting of AEONUSDT Perpetual Contract</i>\n12/17 17:46:48 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-aeonusdt-perpetual-contract--artcd37e65b4e07/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n청구서부터 일상결제까지 모두 Bybit Pay에서 만나보세요.\n<i>From bills to everyday payments, all on Bybit Pay.</i>\n12/17 17:31:56 · <a href=\"https://announcements.bybit.com/en/article/from-bills-to-everyday-payments-all-on-bybit-pay--art91b2cc492b56/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "086fedf0b161d88dba6b7ba7e2ae0b41ec773ae2d82fbd31bb9637c4a035059d": {
+      "events": [
+        "BINANCE:292692:3789371d841a90e30a05d92c5a210b27f7cff8302e827423951e03fa5b9399ca",
+        "BYBIT:article.artd9b773a5e400:f7bd5bbaa2666f4ed6483b0e62102bb46ff2437559388ca2a788f02dff817bf2",
+        "BYBIT:article.artbd85f771eeff:15ac837e0cf4a7e7fea78c75e2821696b7670299ba24c8bb73ef145f6c17d2e5",
+        "BYBIT:article.artbbe3b612693d:32569daf592e260141cffa71d4fc67f28d7076da4a717dc66bed17b60ce41611",
+        "BITHUMB:1656267:1d0bcf3c7595de5c3a44e55ad041ae1e8bc6b90be717a044b4afc49eef27fc60",
+        "BITHUMB:1656265:e49ca45153637bf9c2db35670f899a0fb3f8cee19fa94ab0de8a3e5d4d03696e"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 19:07 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 6건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\nMU Bell Rush: 수익을 거래하고 최대 20,000 USDT의 보상을 공유하세요\n<i>MU Bell Rush: Trade the Earnings and Share Up to 20,000 USDT in Rewards</i>\n12/17 19:00:03 · <a href=\"https://www.binance.com/en/support/announcement/ce7964d1416048c39a987a0d9a4e1caf\">원문 보기</a>\n\n<b>🟠 BYBIT · 3건</b>\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 17일 오전 11시(UTC) Bybit TradFi Perpetual에 KREUSDT 상장\n<i>New listing: Listing of KREUSDT on Bybit TradFi Perpetual on Dec 17, 2026, 11:00AM UTC</i>\n12/17 18:30:40 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-kreusdt-on-bybit-tradfi-perpetual-on-dec-17-2026-11-00am-utc--artbbe3b612693d/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 17일 오전 11시(UTC) Bybit TradFi Perpetual에 IVVUSDT 상장\n<i>New listing: Listing of IVVUSDT on Bybit TradFi Perpetual on Dec 17, 2026, 11:00AM UTC</i>\n12/17 18:30:36 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-ivvusdt-on-bybit-tradfi-perpetual-on-dec-17-2026-11-00am-utc--artbd85f771eeff/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 17일 오전 11시(UTC) Bybit TradFi Perpetual에 STRCUSDT 상장\n<i>New listing: Listing of STRCUSDT on Bybit TradFi Perpetual on Dec 17, 2026, 11:00AM UTC</i>\n12/17 18:30:31 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-strcusdt-on-bybit-tradfi-perpetual-on-dec-17-2026-11-00am-utc--artd9b773a5e400/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🔴 <b>거래지원 종료</b>\n레이(REI) 거래지원 종료\n12/17 18:40:00 · <a href=\"https://feed.bithumb.com/notice/1656267\">원문 보기</a>\n\n\n🔴 <b>투자유의</b>\n카바(KAVA) 거래유의종목 지정 연장, 멀티버스엑스(EGLD) 거래유의종목 지정 해제\n12/17 18:30:00 · <a href=\"https://feed.bithumb.com/notice/1656265\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
