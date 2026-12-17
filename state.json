@@ -375,24 +375,26 @@
     "BYBIT:article.art04ce647aac67": "71347302056dc443b1a42670dd7f374c5da7c3678151ba502d11328333d640a1",
     "BITHUMB:1656252": "2ef5d5c6fa9a1b04063ffaa68cb1df566f35d65c03dc85dde4c070aa3105fe28",
     "BINANCE:292666": "f3959138f9c1251d9a20a31dc8ac65ba3ba9d2cd0857828035a58c1acdba54c1",
-    "BITHUMB:1656259": "752328ccec14d34eeed0d0136ac1bf411b581978499976915b216863e7c7b910"
+    "BITHUMB:1656259": "752328ccec14d34eeed0d0136ac1bf411b581978499976915b216863e7c7b910",
+    "BYBIT:article.art81d2af1c5885": "7e470a5372a9121d9e640854b833e3dda8dd7560d9c65ecc06ecdd5120561ccb",
+    "BITHUMB:1656260": "b2963350ff418351d54c044e30c4c35c1cfae6fbe6acb24c726bd39626a9210c"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-17T11:51:02.374545+09:00"
+      "checked": "2026-12-17T12:25:45.770865+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-17T11:51:02.374733+09:00"
+      "checked": "2026-12-17T12:25:45.771124+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-17T11:51:02.374758+09:00"
+      "checked": "2026-12-17T12:25:45.771165+09:00"
     }
   },
   "report_queue": {
@@ -1774,6 +1776,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 11:51 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n아카시네트워크(AKT) 입출금 일시 중지 안내 (12/17 오후 8시~)\n12/17 11:00:00 · <a href=\"https://feed.bithumb.com/notice/1656259\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "20a6d3a45ada4213035d8bfe6a046a267c119565cf2d764206a268cbb70ee309": {
+      "events": [
+        "BYBIT:article.art81d2af1c5885:7e470a5372a9121d9e640854b833e3dda8dd7560d9c65ecc06ecdd5120561ccb",
+        "BITHUMB:1656260:b2963350ff418351d54c044e30c4c35c1cfae6fbe6acb24c726bd39626a9210c"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 12:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit에서 INJ(Injective) v1.21.1 네트워크 업그레이드를 지원합니다.\n<i>Bybit to Support Injective (INJ) v1.21.1 Network Upgrade</i>\n12/17 12:12:40 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-injective-inj-v1-21-1-network-upgrade--art81d2af1c5885/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n젠레이어(GEN) 원화 마켓 추가\n12/17 12:15:52 · <a href=\"https://feed.bithumb.com/notice/1656260\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
