@@ -377,25 +377,26 @@
     "BINANCE:292666": "f3959138f9c1251d9a20a31dc8ac65ba3ba9d2cd0857828035a58c1acdba54c1",
     "BITHUMB:1656259": "752328ccec14d34eeed0d0136ac1bf411b581978499976915b216863e7c7b910",
     "BYBIT:article.art81d2af1c5885": "7e470a5372a9121d9e640854b833e3dda8dd7560d9c65ecc06ecdd5120561ccb",
-    "BITHUMB:1656260": "296e4160de740a0b1919809d48fe15a29ec3c5533831afdff90d8947e87e7ed7",
-    "BITHUMB:1656264": "6794214a485273208d743c1ff78eb9d782322aa57c295ce891b90d10813a91da"
+    "BITHUMB:1656260": "f73a3267eb7811d14383cc2a4ed562fe6a11f60c3f8c5f49c5a384ed0bb3da72",
+    "BITHUMB:1656264": "6794214a485273208d743c1ff78eb9d782322aa57c295ce891b90d10813a91da",
+    "BYBIT:article.art81d0c2d4eb34": "b35c8cc3ff36f7e898c74001f7d1c6dc24cf11ec351d85d0777366ac7b351b25"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-17T16:49:47.834528+09:00"
+      "checked": "2026-12-17T17:34:49.607250+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-17T16:49:47.834911+09:00"
+      "checked": "2026-12-17T17:34:49.607423+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-17T16:49:47.835041+09:00"
+      "checked": "2026-12-17T17:34:49.607446+09:00"
     }
   },
   "report_queue": {
@@ -1842,6 +1843,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 15:57 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n총 1.9억원 상당, 젠레이어(GEN) 원화마켓 추가 기념 에어드랍 이벤트\n12/17 15:10:00 · <a href=\"https://feed.bithumb.com/notice/1656264\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "b5fa638228d40a82a8121240b52fc1b0ba7c5f351d3fa6283cc76acfafae8c54": {
+      "events": [
+        "BYBIT:article.art81d0c2d4eb34:b35c8cc3ff36f7e898c74001f7d1c6dc24cf11ec351d85d0777366ac7b351b25",
+        "BITHUMB:1656260:f73a3267eb7811d14383cc2a4ed562fe6a11f60c3f8c5f49c5a384ed0bb3da72"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 17:34 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\n선택된 TradFi 무기한 쌍에 대한 수동적 유동성 보호\n<i>Passive Liquidity Protection for Selected TradFi Perpetual Pairs</i>\n12/17 17:29:36 · <a href=\"https://announcements.bybit.com/en/article/passive-liquidity-protection-for-selected-tradfi-perpetual-pairs--art81d0c2d4eb34/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n젠레이어(GEN) 원화 마켓 추가 (거래 오픈 오후 5시 예정)\n🔄 기존 공지 변경\n12/17 12:15:52 · <a href=\"https://feed.bithumb.com/notice/1656260\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
