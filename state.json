@@ -395,24 +395,26 @@
     "BITHUMB:1656267": "1d0bcf3c7595de5c3a44e55ad041ae1e8bc6b90be717a044b4afc49eef27fc60",
     "BITHUMB:1656265": "e49ca45153637bf9c2db35670f899a0fb3f8cee19fa94ab0de8a3e5d4d03696e",
     "BINANCE:292726": "e4923c7ed7461b0b210eb971ddde72e89324b699287e33f85274d06b2f5086bb",
-    "BINANCE:292736": "b91ab6cd18d3ffa3c07f714755f3467f10ffc2223c9b06d1020727ee29ff2e9f"
+    "BINANCE:292736": "b91ab6cd18d3ffa3c07f714755f3467f10ffc2223c9b06d1020727ee29ff2e9f",
+    "BINANCE:292723": "6d3085f9136ec397fa5fbc9fc1065e6d7cae0aae6be0813993cef77b9f50fa07",
+    "BYBIT:article.art69938219ea69": "4f2f1d1c38efc8097bc7fc78fbdedb1580b96cb5148e44b11c5c44306de10bba"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-17T20:56:21.183734+09:00"
+      "checked": "2026-12-17T21:29:00.589309+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-17T20:56:21.184115+09:00"
+      "checked": "2026-12-17T21:29:00.589489+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-17T20:56:21.184168+09:00"
+      "checked": "2026-12-17T21:29:00.589510+09:00"
     }
   },
   "report_queue": {
@@ -1952,6 +1954,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 20:20 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 알파 거래 대회: Trade Zest 프로토콜(ZEST) 및 20만 달러 상당의 보상 공유(2026-12-17)\n<i>Binance Alpha Trading Competition: Trade Zest Protocol (ZEST) and Share $200K Worth of Rewards (2026-12-17)</i>\n12/17 20:00:04 · <a href=\"https://www.binance.com/en/support/announcement/1aad407bfd874d7fa1255c9a0edcf080\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "d2e2e0e7b08d5b0b78f24444fe28b12feb88a111c4117ac2ebf968f97297ffa6": {
+      "events": [
+        "BINANCE:292723:6d3085f9136ec397fa5fbc9fc1065e6d7cae0aae6be0813993cef77b9f50fa07",
+        "BYBIT:article.art69938219ea69:4f2f1d1c38efc8097bc7fc78fbdedb1580b96cb5148e44b11c5c44306de10bba"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 21:29 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 전환 및 구매/판매 이제 법정화폐 간 거래 지원\n<i>Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction</i>\n12/17 21:00:03 · <a href=\"https://www.binance.com/en/support/announcement/5d3a1796b71749c28c7ab18857a3277a\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🎁 <b>이벤트</b>\n[MENA 독점] VIP 축제 주말 부스트: 풀어볼 가치가 있는 주말\n<i>[MENA exclusive] VIP Festive Weekend Boost: A Weekend Worth Unwrapping</i>\n12/17 21:02:55 · <a href=\"https://announcements.bybit.com/en/article/mena-exclusive-mena-vip-festive-weekend-boost-a-weekend-worth-unwrapping--art69938219ea69/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
