@@ -377,24 +377,24 @@
     "BINANCE:292666": "f3959138f9c1251d9a20a31dc8ac65ba3ba9d2cd0857828035a58c1acdba54c1",
     "BITHUMB:1656259": "752328ccec14d34eeed0d0136ac1bf411b581978499976915b216863e7c7b910",
     "BYBIT:article.art81d2af1c5885": "7e470a5372a9121d9e640854b833e3dda8dd7560d9c65ecc06ecdd5120561ccb",
-    "BITHUMB:1656260": "194e23972c2ec6701500f6f24f905a573632d7752cf7c5f5db72c5d260e78cf7"
+    "BITHUMB:1656260": "296e4160de740a0b1919809d48fe15a29ec3c5533831afdff90d8947e87e7ed7"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-17T14:27:21.063057+09:00"
+      "checked": "2026-12-17T15:07:20.449805+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-17T14:27:21.063246+09:00"
+      "checked": "2026-12-17T15:07:20.449994+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-17T14:27:21.063270+09:00"
+      "checked": "2026-12-17T15:07:20.450018+09:00"
     }
   },
   "report_queue": {
@@ -1809,6 +1809,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 14:27 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n젠레이어(GEN) 원화 마켓 추가\n🔄 기존 공지 변경\n12/17 12:15:52 · <a href=\"https://feed.bithumb.com/notice/1656260\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "6208fa02b0a076c9e22b534c6005f22de8b2b906db232afb657d76a41d287310": {
+      "events": [
+        "BITHUMB:1656260:296e4160de740a0b1919809d48fe15a29ec3c5533831afdff90d8947e87e7ed7"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.17 15:07 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n젠레이어(GEN) 원화 마켓 추가 (거래 오픈 오후 4시 예정)\n🔄 기존 공지 변경\n12/17 12:15:52 · <a href=\"https://feed.bithumb.com/notice/1656260\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
