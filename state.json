@@ -398,24 +398,25 @@
     "BINANCE:292736": "b91ab6cd18d3ffa3c07f714755f3467f10ffc2223c9b06d1020727ee29ff2e9f",
     "BINANCE:292723": "6d3085f9136ec397fa5fbc9fc1065e6d7cae0aae6be0813993cef77b9f50fa07",
     "BYBIT:article.art69938219ea69": "4f2f1d1c38efc8097bc7fc78fbdedb1580b96cb5148e44b11c5c44306de10bba",
-    "BITHUMB:1656268": "662ce72a285bcb731ccbec54769169a48da74c48ebe199610bdea9476503a1ce"
+    "BITHUMB:1656268": "662ce72a285bcb731ccbec54769169a48da74c48ebe199610bdea9476503a1ce",
+    "BINANCE:292768": "708a70e1e82cb5882af5e5c4923748b6ac30d7cd8b924fcf66ae60acd1a8ec83"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-18T09:59:16.005819+09:00"
+      "checked": "2026-12-18T10:46:23.821356+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-18T09:59:16.005993+09:00"
+      "checked": "2026-12-18T10:46:23.821525+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-18T09:59:16.006014+09:00"
+      "checked": "2026-12-18T10:46:23.821543+09:00"
     }
   },
   "report_queue": {
@@ -1988,6 +1989,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 03:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n피르마체인(FCT2) 입출금 일시 중지 안내\n12/18 03:18:02 · <a href=\"https://feed.bithumb.com/notice/1656268\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "c3e1ebd6173ce02014920743d9e5039e3c5633277f6839ba030eeab576dee71d": {
+      "events": [
+        "BINANCE:292768:708a70e1e82cb5882af5e5c4923748b6ac30d7cd8b924fcf66ae60acd1a8ec83"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 10:46 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\nMonad (MON) 잠긴 제품: APR 보상으로 3억 4980만 MON 공유\n<i>Monad (MON) Locked Products: Share 349.8 Million MON in APR Rewards</i>\n12/18 10:00:14 · <a href=\"https://www.binance.com/en/support/announcement/2ef96a97faf1409d8573226751d42998\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
