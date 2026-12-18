@@ -405,24 +405,27 @@
     "BITHUMB:1656270": "53b742d7c692af5227fba499b73276a20a3d8855797107e0e4a8d3ea4a5af6d4",
     "BINANCE:292772": "a95c5413e9dfbe18e0849de3c62fd740a0af56f6fe410f14da0c0acf17497b44",
     "BITHUMB:1656271": "4a7af7b0ec1b2bd10e6c552b89070cf8fca578b7a62bea98545730ae9d5d0df6",
-    "BINANCE:292802": "5bf766a9f38d6a12d7c49f08c14bd1fb312fae4a4014edccc3b467ed21efbaea"
+    "BINANCE:292802": "5bf766a9f38d6a12d7c49f08c14bd1fb312fae4a4014edccc3b467ed21efbaea",
+    "BINANCE:292826": "2282fe86eb1f6df638b745e7f829911875dba86477f728eae2a433bebd20377e",
+    "BYBIT:article.art0d17a5f90f13": "7e0a455e59139fac9eb504a34599b7ba422f6c12337bd2063dd9b7bce361ea13",
+    "BITHUMB:1656272": "deff5d4308dbb8cd5173860fbbe2e632f500299ebb8869d6532aefa0d395980f"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-18T17:24:36.469552+09:00"
+      "checked": "2026-12-18T18:10:11.617935+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-18T17:24:36.469724+09:00"
+      "checked": "2026-12-18T18:10:11.618155+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-18T17:24:36.469745+09:00"
+      "checked": "2026-12-18T18:10:11.618188+09:00"
     }
   },
   "report_queue": {
@@ -2108,6 +2111,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 17:24 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스는 bStocks를 통해 Invesco QQQ Trust(QQQ), VanEck Semiconductor ETF(SMH), Broadcom Inc.(AVGO), Vistra Corp.(VST), Seagate Technology Holdings plc(STX), ProShares UltraPro Short QQQ(SQQQ) 및 ProShares UltraPro QQQ(TQQQ)의 현금 배당금 분배를 지원합니다.\n<i>Binance Will Support the Cash Dividend Distribution of Invesco QQQ Trust (QQQ), VanEck Semiconductor ETF (SMH), Broadcom Inc. (AVGO), Vistra Corp. (VST), Seagate Technology Holdings plc (STX), ProShares UltraPro Short QQQ (SQQQ), and ProShares UltraPro QQQ (TQQQ) via bStocks</i>\n12/18 17:00:03 · <a href=\"https://www.binance.com/en/support/announcement/496e3e0bfa5f4ea6b88ab4c739ca801b\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "2fa6dd2244c2b569acfd8762c65ba32b7e62e07ed227ee8af383e449ddf2da7f": {
+      "events": [
+        "BINANCE:292826:2282fe86eb1f6df638b745e7f829911875dba86477f728eae2a433bebd20377e",
+        "BYBIT:article.art0d17a5f90f13:7e0a455e59139fac9eb504a34599b7ba422f6c12337bd2063dd9b7bce361ea13",
+        "BITHUMB:1656272:deff5d4308dbb8cd5173860fbbe2e632f500299ebb8869d6532aefa0d395980f"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 18:10 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 제휴사 독점: 두바이 데저트 클래식 2027에서 골프 경험을 쌓으세요\n<i>Binance Affiliate Exclusive: Win a Golf Experience at the Dubai Desert Classic 2027</i>\n12/18 18:00:04 · <a href=\"https://www.binance.com/en/support/announcement/9d49d33f4fdb4a319cd34b6e3ba5bebd\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit, Zilliqa(ZIL) v0.24.0 네트워크 업그레이드 지원\n<i>Bybit to Support Zilliqa (ZIL) v0.24.0 Network Upgrade</i>\n12/18 18:05:55 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-zilliqa-zil-v0-24-0-network-upgrade--art0d17a5f90f13/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n디와이디엑스(DYDX) 입출금 일시 중지 안내 (12/18 오후 8시~)\n12/18 16:30:00 · <a href=\"https://feed.bithumb.com/notice/1656272\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
