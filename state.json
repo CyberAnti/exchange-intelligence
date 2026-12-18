@@ -400,24 +400,24 @@
     "BYBIT:article.art69938219ea69": "4f2f1d1c38efc8097bc7fc78fbdedb1580b96cb5148e44b11c5c44306de10bba",
     "BITHUMB:1656268": "662ce72a285bcb731ccbec54769169a48da74c48ebe199610bdea9476503a1ce",
     "BINANCE:292768": "708a70e1e82cb5882af5e5c4923748b6ac30d7cd8b924fcf66ae60acd1a8ec83",
-    "BITHUMB:1656261": "988422a40caa7154df26ade44a13423f263eb65f914db9e1d3ed8d2505b86aaa"
+    "BITHUMB:1656261": "4b179a628aa4529fe7a2e712d0a34ce3f7679d3ca9a9a11782b490632e3e1758"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-18T12:52:33.615511+09:00"
+      "checked": "2026-12-18T13:31:11.258897+09:00"
     },
     "BYBIT": {
-      "status": "SUCCESS",
-      "articles": 20,
-      "checked": "2026-12-18T12:52:33.615795+09:00"
+      "status": "FAILED",
+      "error": "HTTPError",
+      "checked": "2026-12-18T13:31:11.259083+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-18T12:52:33.615832+09:00"
+      "checked": "2026-12-18T13:31:11.259088+09:00"
     }
   },
   "report_queue": {
@@ -2022,6 +2022,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 11:27 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n코인 이자받기(고정형 스테이킹) 트론(TRX) 오픈 안내\n12/18 11:06:50 · <a href=\"https://feed.bithumb.com/notice/1656261\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "fe4503091a7129f46eb5f1db27eebcbe6a1d26b05195e93a8eef2754fb45d33d": {
+      "events": [
+        "BITHUMB:1656261:4b179a628aa4529fe7a2e712d0a34ce3f7679d3ca9a9a11782b490632e3e1758"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 13:31 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 2/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n코인 이자받기(고정형 스테이킹) 트론(TRX) 오픈 안내\n🔄 기존 공지 변경\n12/18 11:06:50 · <a href=\"https://feed.bithumb.com/notice/1656261\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BITHUMB\n⚪ 미연결·오류: BYBIT, OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
