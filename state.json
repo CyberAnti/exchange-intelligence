@@ -401,24 +401,25 @@
     "BITHUMB:1656268": "662ce72a285bcb731ccbec54769169a48da74c48ebe199610bdea9476503a1ce",
     "BINANCE:292768": "708a70e1e82cb5882af5e5c4923748b6ac30d7cd8b924fcf66ae60acd1a8ec83",
     "BITHUMB:1656261": "4b179a628aa4529fe7a2e712d0a34ce3f7679d3ca9a9a11782b490632e3e1758",
-    "BITHUMB:1656269": "d9934fd39753691daece1f74da594cc1742d42547fe3dd3041d645ae254ffada"
+    "BITHUMB:1656269": "d9934fd39753691daece1f74da594cc1742d42547fe3dd3041d645ae254ffada",
+    "BITHUMB:1656270": "53b742d7c692af5227fba499b73276a20a3d8855797107e0e4a8d3ea4a5af6d4"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-18T14:51:54.937863+09:00"
+      "checked": "2026-12-18T15:25:24.174888+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-18T14:51:54.938051+09:00"
+      "checked": "2026-12-18T15:25:24.175079+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-18T14:51:54.938074+09:00"
+      "checked": "2026-12-18T15:25:24.175098+09:00"
     }
   },
   "report_queue": {
@@ -2055,6 +2056,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 14:14 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n오스모시스(OSMO) 입출금 일시 중지 안내 (12/18 오후 8시~)\n12/18 14:00:00 · <a href=\"https://feed.bithumb.com/notice/1656269\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "48c5ffbcd5b049019cdca965467d205f8c5078e0037da6ebc4f1f41873f4aada": {
+      "events": [
+        "BITHUMB:1656270:53b742d7c692af5227fba499b73276a20a3d8855797107e0e4a8d3ea4a5af6d4"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 15:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n루미웨이브프로토콜(LWP) 입출금 일시 중지 안내 (12/22 오후 8시~)\n12/18 14:30:00 · <a href=\"https://feed.bithumb.com/notice/1656270\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
