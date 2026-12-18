@@ -418,24 +418,25 @@
     "BYBIT:article.arte9b3923ed119": "02c2cc16a2f6f022e83f0f8640657229ba37d3958478785dd0f25d1c7ff566fe",
     "BYBIT:article.art9bab9e73e959": "96f33dd9c5d16abe8851d5091d77afdb9664b715270bd4b23e70be5ac45c74ea",
     "BINANCE:292853": "1ac2d5b54a240ac3e36ce02f042be28c9dda03d7a28441b4c15f4dd7fbe6224e",
-    "BYBIT:article.art75f11285d41d": "2e57b52d66cc4001e792bf082404ce949d39b3607833c641d23c8511398b75ce"
+    "BYBIT:article.art75f11285d41d": "2e57b52d66cc4001e792bf082404ce949d39b3607833c641d23c8511398b75ce",
+    "BYBIT:article.artbaf0c3d7b117": "762b4474e1e8e07c0df1b524823038384b96cc4904f4df4b8a31b39dc10a3a6c"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-19T01:56:19.701709+09:00"
+      "checked": "2026-12-19T02:24:07.089623+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-19T01:56:19.701926+09:00"
+      "checked": "2026-12-19T02:24:07.089873+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-19T01:56:19.701957+09:00"
+      "checked": "2026-12-19T02:24:07.089923+09:00"
     }
   },
   "report_queue": {
@@ -2286,6 +2287,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.19 01:56 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\nRLUSD 보유 및 획득 6단계: RLUSD에 대해 최대 3.75% APR 및 150만 XRP 보상\n<i>RLUSD Hold &amp; Earn Phase 6: Up to 3.75% APR on RLUSD &amp; 1.5M XRP Rewards</i>\n12/19 01:30:14 · <a href=\"https://announcements.bybit.com/en/article/rlusd-hold-earn-phase-6-up-to-3-75-apr-on-rlusd-1-5m-xrp-rewards--art75f11285d41d/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "d646f4b5d4952a8d92722a1732b624a6a7fbb145b6ce23536fe0d8d0f1d47983": {
+      "events": [
+        "BYBIT:article.artbaf0c3d7b117:762b4474e1e8e07c0df1b524823038384b96cc4904f4df4b8a31b39dc10a3a6c"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.19 02:24 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\nEU의 22차 제재 패키지에 따른 Bybit의 제한된 상대방 목록 업데이트\n<i>Update to Bybit’s Restricted Counterparty List Following the EU’s 22nd Sanctions Package</i>\n12/19 02:01:32 · <a href=\"https://announcements.bybit.com/en/article/update-to-bybit-s-restricted-counterparty-list-following-the-eu-s-22nd-sanctions-package--artbaf0c3d7b117/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
