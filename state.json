@@ -414,24 +414,25 @@
     "BYBIT:article.art520f2fb5ac59": "5f46fcc26855440442867fb9e775a35796d307bdc6bf3f7cab3fc237b6bdf987",
     "BINANCE:292824": "49b8055a04c5ae5aad7399d8cefdc113f06fe4a51d24530f00a407c73c3255f9",
     "BYBIT:article.artd7568f75fb51": "9d5d986e8aa9d51554d6f8aefff9b6b78376c5060af7d95b5c26437b7abfce38",
-    "BINANCE:292849": "222c214dea6cc73e467fab391452d5a70e297b88bb10a4d9b26d4daf8ae2b70f"
+    "BINANCE:292849": "222c214dea6cc73e467fab391452d5a70e297b88bb10a4d9b26d4daf8ae2b70f",
+    "BYBIT:article.arte9b3923ed119": "02c2cc16a2f6f022e83f0f8640657229ba37d3958478785dd0f25d1c7ff566fe"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-18T20:40:47.693523+09:00"
+      "checked": "2026-12-18T21:15:48.130682+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-18T20:40:47.693797+09:00"
+      "checked": "2026-12-18T21:15:48.130916+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-18T20:40:47.693828+09:00"
+      "checked": "2026-12-18T21:15:48.130946+09:00"
     }
   },
   "report_queue": {
@@ -2202,6 +2203,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 20:40 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 지갑, 사이버 지원 중단\n<i>Binance Wallet to Discontinue Support for Cyber</i>\n12/18 20:30:05 · <a href=\"https://www.binance.com/en/support/announcement/367c518ec27c47f4979b7b8e7edfdc1d\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n⚪ <b>일반 공지</b>\n코인 이자받기(고정형 스테이킹) 트론(TRX) 오픈 안내\n🔄 기존 공지 변경\n12/18 11:06:50 · <a href=\"https://feed.bithumb.com/notice/1656261\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "00e3a77f9e760a67231eca03e1b389e39e3c3a51d475f306f4b51fead686386b": {
+      "events": [
+        "BYBIT:article.arte9b3923ed119:02c2cc16a2f6f022e83f0f8640657229ba37d3958478785dd0f25d1c7ff566fe"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 21:15 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🎁 <b>이벤트</b>\n멋진 연휴 개봉: 80,000 USDT 보상 풀을 공유하는 방법\n<i>The Great Holiday Unwrap: Your Way to Share the 80,000 USDT Reward Pool</i>\n12/18 21:00:29 · <a href=\"https://announcements.bybit.com/en/article/the-great-holiday-unwrap-your-way-to-share-the-80-000-usdt-reward-pool--arte9b3923ed119/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
