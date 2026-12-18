@@ -412,24 +412,25 @@
     "BINANCE:292767": "312af6c681a30454c3e35c47d2bff33ed9f582450dd054a73f4d103ca7dc4a25",
     "BINANCE:292831": "158453e01999dfe68ec85fdecc74e0e19f4cecc989a3bb451adc903618d6db1d",
     "BYBIT:article.art520f2fb5ac59": "5f46fcc26855440442867fb9e775a35796d307bdc6bf3f7cab3fc237b6bdf987",
-    "BINANCE:292824": "49b8055a04c5ae5aad7399d8cefdc113f06fe4a51d24530f00a407c73c3255f9"
+    "BINANCE:292824": "49b8055a04c5ae5aad7399d8cefdc113f06fe4a51d24530f00a407c73c3255f9",
+    "BYBIT:article.artd7568f75fb51": "9d5d986e8aa9d51554d6f8aefff9b6b78376c5060af7d95b5c26437b7abfce38"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-18T19:27:33.005188+09:00"
+      "checked": "2026-12-18T20:06:06.520097+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-18T19:27:33.005446+09:00"
+      "checked": "2026-12-18T20:06:06.520353+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-18T19:27:33.005481+09:00"
+      "checked": "2026-12-18T20:06:06.520427+09:00"
     }
   },
   "report_queue": {
@@ -2167,6 +2168,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 19:27 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스는 홍콩 주식 거래 서비스에 대한 예정된 업그레이드를 지원할 예정입니다 - 2026-12-19\n<i>Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-19</i>\n12/18 19:00:10 · <a href=\"https://www.binance.com/en/support/announcement/9a33ab6d2acf42a9b914b1192ff5487f\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "55702cb18e95541c853e339d5a8c8d837e8d87b31be0003fd0c86404d539a0a8": {
+      "events": [
+        "BYBIT:article.artd7568f75fb51:9d5d986e8aa9d51554d6f8aefff9b6b78376c5060af7d95b5c26437b7abfce38"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 20:06 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔴 <b>거래지원 종료</b>\nPNUT 상장폐지 안내\n<i>Notice of PNUT Delisting</i>\n12/18 20:00:00 · <a href=\"https://announcements.bybit.com/en/article/notice-of-pnut-delisting--artd7568f75fb51/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
