@@ -402,24 +402,26 @@
     "BINANCE:292768": "708a70e1e82cb5882af5e5c4923748b6ac30d7cd8b924fcf66ae60acd1a8ec83",
     "BITHUMB:1656261": "4b179a628aa4529fe7a2e712d0a34ce3f7679d3ca9a9a11782b490632e3e1758",
     "BITHUMB:1656269": "d9934fd39753691daece1f74da594cc1742d42547fe3dd3041d645ae254ffada",
-    "BITHUMB:1656270": "53b742d7c692af5227fba499b73276a20a3d8855797107e0e4a8d3ea4a5af6d4"
+    "BITHUMB:1656270": "53b742d7c692af5227fba499b73276a20a3d8855797107e0e4a8d3ea4a5af6d4",
+    "BINANCE:292772": "a95c5413e9dfbe18e0849de3c62fd740a0af56f6fe410f14da0c0acf17497b44",
+    "BITHUMB:1656271": "4a7af7b0ec1b2bd10e6c552b89070cf8fca578b7a62bea98545730ae9d5d0df6"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-18T15:25:24.174888+09:00"
+      "checked": "2026-12-18T16:33:49.278472+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-18T15:25:24.175079+09:00"
+      "checked": "2026-12-18T16:33:49.278679+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-18T15:25:24.175098+09:00"
+      "checked": "2026-12-18T16:33:49.278702+09:00"
     }
   },
   "report_queue": {
@@ -2072,6 +2074,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 15:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n루미웨이브프로토콜(LWP) 입출금 일시 중지 안내 (12/22 오후 8시~)\n12/18 14:30:00 · <a href=\"https://feed.bithumb.com/notice/1656270\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "56cbb240487a44085e8c2288b1488b00d17b5282eb96e820f591935b47165763": {
+      "events": [
+        "BINANCE:292772:a95c5413e9dfbe18e0849de3c62fd740a0af56f6fe410f14da0c0acf17497b44",
+        "BITHUMB:1656271:4a7af7b0ec1b2bd10e6c552b89070cf8fca578b7a62bea98545730ae9d5d0df6"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.18 16:33 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟠 <b>입출금</b>\n바이낸스는 일부 네트워크의 토큰 입출금 지원을 중단합니다 - 2026-12-25\n<i>Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2026-12-25</i>\n12/18 16:00:10 · <a href=\"https://www.binance.com/en/support/announcement/0294c38be8574541af0b9a31e44e84ed\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🔴 <b>거래지원 종료</b>\n아하토큰(AHT), 시빅(CVC) 거래지원 종료\n12/18 16:00:00 · <a href=\"https://feed.bithumb.com/notice/1656271\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
