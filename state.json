@@ -408,7 +408,7 @@
     "BINANCE:292802": "5bf766a9f38d6a12d7c49f08c14bd1fb312fae4a4014edccc3b467ed21efbaea",
     "BINANCE:292826": "2282fe86eb1f6df638b745e7f829911875dba86477f728eae2a433bebd20377e",
     "BYBIT:article.art0d17a5f90f13": "7e0a455e59139fac9eb504a34599b7ba422f6c12337bd2063dd9b7bce361ea13",
-    "BITHUMB:1656272": "deff5d4308dbb8cd5173860fbbe2e632f500299ebb8869d6532aefa0d395980f",
+    "BITHUMB:1656272": "ad6344f459ab8711edde2782d0d0964b6450de5b499af2b87e92229d6a211c27",
     "BINANCE:292767": "312af6c681a30454c3e35c47d2bff33ed9f582450dd054a73f4d103ca7dc4a25",
     "BINANCE:292831": "158453e01999dfe68ec85fdecc74e0e19f4cecc989a3bb451adc903618d6db1d",
     "BYBIT:article.art520f2fb5ac59": "5f46fcc26855440442867fb9e775a35796d307bdc6bf3f7cab3fc237b6bdf987",
@@ -426,17 +426,17 @@
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-19T16:14:20.875532+09:00"
+      "checked": "2026-12-19T16:53:57.466098+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-19T16:14:20.875714+09:00"
+      "checked": "2026-12-19T16:53:57.466389+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-19T16:14:20.875734+09:00"
+      "checked": "2026-12-19T16:53:57.466424+09:00"
     }
   },
   "report_queue": {
@@ -2303,6 +2303,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.19 02:24 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\nEU의 22차 제재 패키지에 따른 Bybit의 제한된 상대방 목록 업데이트\n<i>Update to Bybit’s Restricted Counterparty List Following the EU’s 22nd Sanctions Package</i>\n12/19 02:01:32 · <a href=\"https://announcements.bybit.com/en/article/update-to-bybit-s-restricted-counterparty-list-following-the-eu-s-22nd-sanctions-package--artbaf0c3d7b117/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "33f80b0743a3a995ea4a021c3d30ef77752789c915ac60c43fa6b5aa3d79f225": {
+      "events": [
+        "BITHUMB:1656272:ad6344f459ab8711edde2782d0d0964b6450de5b499af2b87e92229d6a211c27"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.19 16:53 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n디와이디엑스(DYDX) 입출금 일시 중지 안내 (12/19 재개)\n🔄 기존 공지 변경\n12/18 16:30:00 · <a href=\"https://feed.bithumb.com/notice/1656272\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
