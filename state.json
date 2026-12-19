@@ -401,7 +401,7 @@
     "BITHUMB:1656268": "662ce72a285bcb731ccbec54769169a48da74c48ebe199610bdea9476503a1ce",
     "BINANCE:292768": "708a70e1e82cb5882af5e5c4923748b6ac30d7cd8b924fcf66ae60acd1a8ec83",
     "BITHUMB:1656261": "c05c8c6bb8e41b2c54a28808c8dab1b5434931aef23ed78482e098970c7e94b1",
-    "BITHUMB:1656269": "d9934fd39753691daece1f74da594cc1742d42547fe3dd3041d645ae254ffada",
+    "BITHUMB:1656269": "1c41a51bbb21cf117cebb4ed6e5c5c836403640e3249484de5ae9bf432645c6c",
     "BITHUMB:1656270": "53b742d7c692af5227fba499b73276a20a3d8855797107e0e4a8d3ea4a5af6d4",
     "BINANCE:292772": "a95c5413e9dfbe18e0849de3c62fd740a0af56f6fe410f14da0c0acf17497b44",
     "BITHUMB:1656271": "4a7af7b0ec1b2bd10e6c552b89070cf8fca578b7a62bea98545730ae9d5d0df6",
@@ -426,17 +426,17 @@
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-19T16:53:57.466098+09:00"
+      "checked": "2026-12-19T17:25:36.731349+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-19T16:53:57.466389+09:00"
+      "checked": "2026-12-19T17:25:36.731555+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-19T16:53:57.466424+09:00"
+      "checked": "2026-12-19T17:25:36.731580+09:00"
     }
   },
   "report_queue": {
@@ -2319,6 +2319,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.19 16:53 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n디와이디엑스(DYDX) 입출금 일시 중지 안내 (12/19 재개)\n🔄 기존 공지 변경\n12/18 16:30:00 · <a href=\"https://feed.bithumb.com/notice/1656272\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "5957768ee93596399c5f818c216dbdac3e720791902ca34681aaac15fd521030": {
+      "events": [
+        "BITHUMB:1656269:1c41a51bbb21cf117cebb4ed6e5c5c836403640e3249484de5ae9bf432645c6c"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.19 17:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n오스모시스(OSMO) 입출금 일시 중지 안내 (12/19 재개)\n🔄 기존 공지 변경\n12/18 14:00:00 · <a href=\"https://feed.bithumb.com/notice/1656269\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
