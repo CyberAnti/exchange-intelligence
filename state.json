@@ -424,24 +424,25 @@
     "BITHUMB:1656274": "88fb13652fb2b32b2a5d1c1451de398b62a1ee7088d5d06b3a46c9b4266d606d",
     "BITHUMB:1656275": "393a2870047da825cc97f2bc19b31ae2a113d431a819c6074fc0cbe4b0ae06b9",
     "BITHUMB:1656280": "e4778c49aa1c3d37d2c021c80a390005414507987cfc6e5c5b341c79ddf1a94c",
-    "BITHUMB:1656282": "57a694beb2514dcf4f51f1c6864855ee2ece7f2a6282f2f8d4308fea3abbfc6f"
+    "BITHUMB:1656282": "57a694beb2514dcf4f51f1c6864855ee2ece7f2a6282f2f8d4308fea3abbfc6f",
+    "BYBIT:article.arta817572db9a4": "eedf6eeaa1466972da26b17b66d7217780a1df1581bdd93ae7703a29699ff674"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-21T17:44:08.076554+09:00"
+      "checked": "2026-12-21T18:38:01.104944+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-21T17:44:08.076777+09:00"
+      "checked": "2026-12-21T18:38:01.105122+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-21T17:44:08.076806+09:00"
+      "checked": "2026-12-21T18:38:01.105143+09:00"
     }
   },
   "report_queue": {
@@ -2420,6 +2421,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.21 17:44 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟣 <b>에어드롭</b>\n12월 3주차 가스(GAS) 에어드랍 지급 안내\n12/21 17:13:53 · <a href=\"https://feed.bithumb.com/notice/1656282\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "145f0e18e72f2d478a8e5cd16094186651b47226670ded16f23961f565166b58": {
+      "events": [
+        "BYBIT:article.arta817572db9a4:eedf6eeaa1466972da26b17b66d7217780a1df1581bdd93ae7703a29699ff674"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.21 18:38 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\n일부 무기한 계약 NVDUSDT에 대한 위험 한도 조정(2026년 12월 24일)\n<i>Risk limit adjustment for selected Perpetual Contracts NVDUSDT(Dec 24, 2026)</i>\n12/21 17:45:01 · <a href=\"https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-nvdusdt-dec-24-2026--arta817572db9a4/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
