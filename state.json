@@ -419,24 +419,25 @@
     "BYBIT:article.art9bab9e73e959": "96f33dd9c5d16abe8851d5091d77afdb9664b715270bd4b23e70be5ac45c74ea",
     "BINANCE:292853": "1ac2d5b54a240ac3e36ce02f042be28c9dda03d7a28441b4c15f4dd7fbe6224e",
     "BYBIT:article.art75f11285d41d": "2e57b52d66cc4001e792bf082404ce949d39b3607833c641d23c8511398b75ce",
-    "BYBIT:article.artbaf0c3d7b117": "762b4474e1e8e07c0df1b524823038384b96cc4904f4df4b8a31b39dc10a3a6c"
+    "BYBIT:article.artbaf0c3d7b117": "762b4474e1e8e07c0df1b524823038384b96cc4904f4df4b8a31b39dc10a3a6c",
+    "BINANCE:292889": "624c493a4b2ee6eca569304aa4d71104ee4a9beb0b4d470d6270b84afb559710"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-21T10:54:08.760466+09:00"
+      "checked": "2026-12-21T11:43:47.602576+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-21T10:54:08.760734+09:00"
+      "checked": "2026-12-21T11:43:47.602766+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-21T10:54:08.760777+09:00"
+      "checked": "2026-12-21T11:43:47.602785+09:00"
     }
   },
   "report_queue": {
@@ -2335,6 +2336,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.19 17:25 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n오스모시스(OSMO) 입출금 일시 중지 안내 (12/19 재개)\n🔄 기존 공지 변경\n12/18 14:00:00 · <a href=\"https://feed.bithumb.com/notice/1656269\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "0382461d21388a3ffcd70663017be447fda8cfd2075b9172c5a0b16267324fa7": {
+      "events": [
+        "BINANCE:292889:624c493a4b2ee6eca569304aa4d71104ee4a9beb0b4d470d6270b84afb559710"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.21 11:43 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\nWord of the Day: Test Your Knowledge on “Multi-Asset Diversification” to Unlock BNB Rewards!\n<i>한글 번역 미제공</i>\n12/21 11:00:03 · <a href=\"https://www.binance.com/en/support/announcement/60289d5c650a4a4096e81b987004b86e\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
