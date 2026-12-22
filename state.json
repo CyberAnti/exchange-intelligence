@@ -436,24 +436,26 @@
     "BYBIT:article.art8ae981087ce6": "6e060324294d4cfb5a15948716edd50dd0c6ebfbe42b11dc018043dd3beaeb6d",
     "BYBIT:article.art86cf9fa1614f": "76a2044730544c7f11d653f0308039b234ddd4c7ba2886e497856f3b11957543",
     "BINANCE:292935": "a794366763d51adb76b3bc8ac4d51c61b0b1772318819f5ed672f5a9a96608de",
-    "BINANCE:292933": "3cdec3dfd8bee33b54e8ec10baf46dfd8d38f0750df1e96aad77ed8be9763333"
+    "BINANCE:292933": "3cdec3dfd8bee33b54e8ec10baf46dfd8d38f0750df1e96aad77ed8be9763333",
+    "BINANCE:292942": "12cff3216a72d8da86a0fcc36db10310e80c2759fbac148cabebc43bef43ab45",
+    "BITHUMB:1656362": "c426ca282699709d544911dc50c25967cbff66dbda142ab1e8bddc8f9d3fc99a"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-22T14:25:47.673322+09:00"
+      "checked": "2026-12-22T15:10:48.521422+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-22T14:25:47.673526+09:00"
+      "checked": "2026-12-22T15:10:48.521568+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-22T14:25:47.673547+09:00"
+      "checked": "2026-12-22T15:10:48.521587+09:00"
     }
   },
   "report_queue": {
@@ -2564,6 +2566,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 13:36 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 라이프스타일 크리스마스 &amp; 새해 캠페인: 선물 상자를 모아 20,000 USDT 상당의 보상을 공유하세요!\n<i>Binance Lifestyle Christmas &amp; New Year Campaign: Collect Gift Boxes and Share 20,000 USDT Worth of Rewards!</i>\n12/22 13:00:10 · <a href=\"https://www.binance.com/en/support/announcement/0592fa193d8741afba2c38d85c754955\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "37334ee15b270f9ac237070b0c31046eb2d51008a6a451ab212f055a95591dda": {
+      "events": [
+        "BINANCE:292942:12cff3216a72d8da86a0fcc36db10310e80c2759fbac148cabebc43bef43ab45",
+        "BITHUMB:1656362:c426ca282699709d544911dc50c25967cbff66dbda142ab1e8bddc8f9d3fc99a"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 15:10 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nUpdates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-23)\n<i>한글 번역 미제공</i>\n12/22 15:00:02 · <a href=\"https://www.binance.com/en/support/announcement/764620b5ce504ed8af5bee496cc12ff0\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🎁 <b>이벤트</b>\n거래 수수료 없이 원하는 만큼 매수하세요! &#x27;스마트 매수&#x27; 오픈!\n12/22 14:31:03 · <a href=\"https://feed.bithumb.com/notice/1656362\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
