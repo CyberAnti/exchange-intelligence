@@ -438,24 +438,26 @@
     "BINANCE:292935": "a794366763d51adb76b3bc8ac4d51c61b0b1772318819f5ed672f5a9a96608de",
     "BINANCE:292933": "3cdec3dfd8bee33b54e8ec10baf46dfd8d38f0750df1e96aad77ed8be9763333",
     "BINANCE:292942": "12cff3216a72d8da86a0fcc36db10310e80c2759fbac148cabebc43bef43ab45",
-    "BITHUMB:1656362": "c426ca282699709d544911dc50c25967cbff66dbda142ab1e8bddc8f9d3fc99a"
+    "BITHUMB:1656362": "c426ca282699709d544911dc50c25967cbff66dbda142ab1e8bddc8f9d3fc99a",
+    "BINANCE:292948": "c7a8dfc98dbac692d8aa6c46a75da5c2616f00de00606cc4e2def3b1099b4b96",
+    "BYBIT:article.art05c0394ce552": "e4c8778c0b792dbeeb7f700f4b08b8ac1045bad2bf63c09fa1ca5dba5d9e5093"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-22T15:10:48.521422+09:00"
+      "checked": "2026-12-22T16:07:35.210744+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-22T15:10:48.521568+09:00"
+      "checked": "2026-12-22T16:07:35.210929+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-22T15:10:48.521587+09:00"
+      "checked": "2026-12-22T16:07:35.210951+09:00"
     }
   },
   "report_queue": {
@@ -2583,6 +2585,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 15:10 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nUpdates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-23)\n<i>한글 번역 미제공</i>\n12/22 15:00:02 · <a href=\"https://www.binance.com/en/support/announcement/764620b5ce504ed8af5bee496cc12ff0\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🎁 <b>이벤트</b>\n거래 수수료 없이 원하는 만큼 매수하세요! &#x27;스마트 매수&#x27; 오픈!\n12/22 14:31:03 · <a href=\"https://feed.bithumb.com/notice/1656362\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "a3391f0ecd8bee05b4ae6c7e5d309764a52038463d2a03bcb102f11adab2154c": {
+      "events": [
+        "BINANCE:292948:c7a8dfc98dbac692d8aa6c46a75da5c2616f00de00606cc4e2def3b1099b4b96",
+        "BYBIT:article.art05c0394ce552:e4c8778c0b792dbeeb7f700f4b08b8ac1045bad2bf63c09fa1ca5dba5d9e5093"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 16:07 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nUSDⓈ-M 무기한 계약의 마진 등급 업데이트(2026-12-26)\n<i>Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-26)</i>\n12/22 16:00:02 · <a href=\"https://www.binance.com/en/support/announcement/a51df68922034bd39a4dc1fe1bfca4f2\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\n좋은 통찰력은 좋아요 이상의 가치가 있습니다. ByX의 최고 거래자 복사\n<i>Good Insights Deserve More Than a Like. Copy Top Traders on ByX</i>\n12/22 15:39:18 · <a href=\"https://announcements.bybit.com/en/article/good-insights-deserve-more-than-a-like-copy-top-traders-on-byx--art05c0394ce552/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
