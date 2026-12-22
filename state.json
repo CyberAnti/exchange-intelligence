@@ -453,24 +453,26 @@
     "BYBIT:article.art1d55ef2b95b0": "2237b9be799f0e86bb20a49497ac62beec1f4b6616089e4ef4f61286073f21c0",
     "BYBIT:article.arta3dc8492273c": "73bed0a5404ccd1fc258659fa9bcb6aaaa7e05bce75825950cb8ddb609d9e064",
     "BITHUMB:1656363": "4f1dbcef65f1a1a580b7a6720134c889d15173c7fac44cae6b0dee5258176d85",
-    "BINANCE:293000": "1ff10d6151dcefbc313e4e5f11160af4eb7f8f20e9aca35b19c5fac090366f45"
+    "BINANCE:293000": "1ff10d6151dcefbc313e4e5f11160af4eb7f8f20e9aca35b19c5fac090366f45",
+    "BINANCE:293010": "76f6ba728864ab3374d5eae0b262a80623832b566ec2ee8c9bb7182e69ed7f7e",
+    "BINANCE:293037": "e802774144998319e900e1597aab436ac14b33e79d8efe1a38fc8487f3784697"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-22T21:24:51.440621+09:00"
+      "checked": "2026-12-22T22:28:30.031440+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-22T21:24:51.440890+09:00"
+      "checked": "2026-12-22T22:28:30.031619+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-22T21:24:51.440927+09:00"
+      "checked": "2026-12-22T22:28:30.031638+09:00"
     }
   },
   "report_queue": {
@@ -2688,6 +2690,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 20:45 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스 거래소, 바이낸스 현물/전환에 새로운 Kuaishou Technology, Meituan 및 GraniteShares 2x Long NVDA ETF bStocks 거래 쌍 추가 - 2026-12-23\n<i>Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23</i>\n12/22 20:30:03 · <a href=\"https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "c3efe82dc5fc7c9159409f2b9d20a1553d860ed968c5580f02cb4fa6cacb2a67": {
+      "events": [
+        "BINANCE:293010:76f6ba728864ab3374d5eae0b262a80623832b566ec2ee8c9bb7182e69ed7f7e",
+        "BINANCE:293037:e802774144998319e900e1597aab436ac14b33e79d8efe1a38fc8487f3784697"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 22:28 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🎁 <b>이벤트</b>\n올해의 리뷰 스토리를 공유하고 1,000 USDC 상금을 획득하세요!\n<i>Share Your Year in Review Story and Win From a 1,000 USDC Prize Pool!</i>\n12/22 22:00:04 · <a href=\"https://www.binance.com/en/support/announcement/d35396f2e2cf421fa2ed9df443c695c3\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n바이낸스는 3개의 bStocks 토큰화 증권을 담보 자산으로 추가할 예정입니다 - 2026-12-23\n<i>Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23</i>\n12/22 21:30:06 · <a href=\"https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
