@@ -452,24 +452,25 @@
     "BYBIT:article.art0ef3c035117a": "6193c915f71250acaf4aee7fd6b9cf2ff0a900a802f7bfce2b3f51113086303e",
     "BYBIT:article.art1d55ef2b95b0": "2237b9be799f0e86bb20a49497ac62beec1f4b6616089e4ef4f61286073f21c0",
     "BYBIT:article.arta3dc8492273c": "73bed0a5404ccd1fc258659fa9bcb6aaaa7e05bce75825950cb8ddb609d9e064",
-    "BITHUMB:1656363": "4f1dbcef65f1a1a580b7a6720134c889d15173c7fac44cae6b0dee5258176d85"
+    "BITHUMB:1656363": "4f1dbcef65f1a1a580b7a6720134c889d15173c7fac44cae6b0dee5258176d85",
+    "BINANCE:293000": "1ff10d6151dcefbc313e4e5f11160af4eb7f8f20e9aca35b19c5fac090366f45"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-22T20:06:52.257518+09:00"
+      "checked": "2026-12-22T20:45:30.363183+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-22T20:06:52.257726+09:00"
+      "checked": "2026-12-22T20:45:30.363391+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-22T20:06:52.257751+09:00"
+      "checked": "2026-12-22T20:45:30.363414+09:00"
     }
   },
   "report_queue": {
@@ -2671,6 +2672,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 19:24 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 7건  |  거래소 3/5\n\n<b>🟠 BYBIT · 6건</b>\n\n🔴 <b>거래지원 종료</b>\nNESAUSDT 무기한계약 상장폐지\n<i>Delisting of NESAUSDT Perpetual Contract</i>\n12/22 19:02:06 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-nesausdt-perpetual-contract--artc584263b34e4/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nMOVRUSDT 무기한계약 상장폐지\n<i>Delisting of MOVRUSDT Perpetual Contract</i>\n12/22 19:02:01 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-movrusdt-perpetual-contract--artb671785622e6/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nHEIUSDT 무기한계약 상장폐지 안내\n<i>Delisting of HEIUSDT Perpetual Contract</i>\n12/22 19:01:57 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-heiusdt-perpetual-contract--arte0e94adf41fe/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nBOBAUSDT 무기한 계약 상장 폐지\n<i>Delisting of BOBAUSDT Perpetual Contract</i>\n12/22 19:01:42 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-bobausdt-perpetual-contract--art0ef3c035117a/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n현물거래 최대수량 조정 안내 (2026년 12월 24일 UTC)\n<i>Notice on adjustment to maximum spot trade quantity (Dec 24, 2026 UTC) </i>\n12/22 19:00:03 · <a href=\"https://announcements.bybit.com/en/article/notice-on-adjustment-to-maximum-spot-trade-quantity-dec-24-2026-utc--arta3dc8492273c/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 22일 오전 11시(UTC) Bybit Pre-IPO Tradfi Perpetual에 DEEPSEEKUSDT 상장\n<i>New listing: Listing of DEEPSEEKUSDT on Bybit Pre-IPO Tradfi Perpetual on Dec 22, 2026, 11:00AM UTC</i>\n12/22 18:42:34 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-deepseekusdt-on-bybit-pre-ipo-tradfi-perpetual-on-dec-22-2026-11-00am-utc--art1d55ef2b95b0/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🎁 <b>이벤트</b>\n[AI 트레이드 킷 1조 돌파] 빗썸이 AI로 한번 더 앞서갑니다! 감사 이벤트 진행!\n12/22 18:57:20 · <a href=\"https://feed.bithumb.com/notice/1656363\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "e15d503633f61aeb35a5bab271eb1b8c19d8db5da3dd7426aa6092adb9ed32b5": {
+      "events": [
+        "BINANCE:293000:1ff10d6151dcefbc313e4e5f11160af4eb7f8f20e9aca35b19c5fac090366f45"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 20:45 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스 거래소, 바이낸스 현물/전환에 새로운 Kuaishou Technology, Meituan 및 GraniteShares 2x Long NVDA ETF bStocks 거래 쌍 추가 - 2026-12-23\n<i>Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23</i>\n12/22 20:30:03 · <a href=\"https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
