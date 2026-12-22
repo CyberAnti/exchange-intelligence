@@ -435,24 +435,25 @@
     "BINANCE:292912": "0cb6392d30b539271487442fc19926c4e1b7ff24b64d9109360ac3fc4ff7e54b",
     "BYBIT:article.art8ae981087ce6": "6e060324294d4cfb5a15948716edd50dd0c6ebfbe42b11dc018043dd3beaeb6d",
     "BYBIT:article.art86cf9fa1614f": "76a2044730544c7f11d653f0308039b234ddd4c7ba2886e497856f3b11957543",
-    "BINANCE:292935": "a794366763d51adb76b3bc8ac4d51c61b0b1772318819f5ed672f5a9a96608de"
+    "BINANCE:292935": "a794366763d51adb76b3bc8ac4d51c61b0b1772318819f5ed672f5a9a96608de",
+    "BINANCE:292933": "3cdec3dfd8bee33b54e8ec10baf46dfd8d38f0750df1e96aad77ed8be9763333"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-22T12:54:52.303106+09:00"
+      "checked": "2026-12-22T13:36:36.807259+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-22T12:54:52.303282+09:00"
+      "checked": "2026-12-22T13:36:36.807414+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-22T12:54:52.303305+09:00"
+      "checked": "2026-12-22T13:36:36.807433+09:00"
     }
   },
   "report_queue": {
@@ -2547,6 +2548,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 12:54 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🟢 <b>신규 상장</b>\n바이낸스 선물은 USDⓈ-M 및 COIN-M 분기별 0625 인도 계약을 상장합니다(2026-12-25)\n<i>Binance Futures Will List USDⓈ-M &amp; COIN-M Quarterly 0625 Delivery Contracts (2026-12-25)</i>\n12/22 12:30:02 · <a href=\"https://www.binance.com/en/support/announcement/cd2f306457db4a4b8e713d11ff570a88\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "eea0dc77fe9b838c56c24bfd41ecb5b8b074ee6b16e9bfaf8d5d11b45b2db765": {
+      "events": [
+        "BINANCE:292933:3cdec3dfd8bee33b54e8ec10baf46dfd8d38f0750df1e96aad77ed8be9763333"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 13:36 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 라이프스타일 크리스마스 &amp; 새해 캠페인: 선물 상자를 모아 20,000 USDT 상당의 보상을 공유하세요!\n<i>Binance Lifestyle Christmas &amp; New Year Campaign: Collect Gift Boxes and Share 20,000 USDT Worth of Rewards!</i>\n12/22 13:00:10 · <a href=\"https://www.binance.com/en/support/announcement/0592fa193d8741afba2c38d85c754955\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
