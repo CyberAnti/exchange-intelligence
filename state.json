@@ -445,24 +445,31 @@
     "BINANCE:292952": "eff74a9eb764cba4e1ba6b707190b4be29da15c3b9a7ec9f1e3474468511ed06",
     "BYBIT:article.artb03da6fd76de": "5d03f9fa828d0ab85b9e29c591ed6e65a68a2444e71e96caed2a0b71c42ee888",
     "BINANCE:292977": "5ae93d2afac49aec010162ca751fe9166f7dd014f3fe52de5adc0cc0c631640a",
-    "BYBIT:article.artc9ba2eda88f7": "e90e80b4ffa4b38bae50d632e965da87a5e065be8fb437161074e7d9c972809d"
+    "BYBIT:article.artc9ba2eda88f7": "e90e80b4ffa4b38bae50d632e965da87a5e065be8fb437161074e7d9c972809d",
+    "BYBIT:article.artc584263b34e4": "fcc36911ea4985b582f574377bebddc577cb156918bb7f6f4298fb0a299ce1d4",
+    "BYBIT:article.artb671785622e6": "aa9285ee71bced12550e2cc8aeb6014e7bf4f3408c5f73b44b41b87b362fe79a",
+    "BYBIT:article.arte0e94adf41fe": "34f624169a2d8d9df6db80a7ef7664620da19e9dbf0d505c24aa651de2b7b952",
+    "BYBIT:article.art0ef3c035117a": "6193c915f71250acaf4aee7fd6b9cf2ff0a900a802f7bfce2b3f51113086303e",
+    "BYBIT:article.art1d55ef2b95b0": "2237b9be799f0e86bb20a49497ac62beec1f4b6616089e4ef4f61286073f21c0",
+    "BYBIT:article.arta3dc8492273c": "73bed0a5404ccd1fc258659fa9bcb6aaaa7e05bce75825950cb8ddb609d9e064",
+    "BITHUMB:1656363": "4f1dbcef65f1a1a580b7a6720134c889d15173c7fac44cae6b0dee5258176d85"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-22T18:38:41.133080+09:00"
+      "checked": "2026-12-22T19:24:59.236961+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-22T18:38:41.133305+09:00"
+      "checked": "2026-12-22T19:24:59.237374+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-22T18:38:41.133335+09:00"
+      "checked": "2026-12-22T19:24:59.237437+09:00"
     }
   },
   "report_queue": {
@@ -2642,6 +2649,28 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 18:38 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n2026년 바이낸스 검토\n<i>2026 Binance Year in Review</i>\n12/22 18:00:08 · <a href=\"https://www.binance.com/en/support/announcement/a389d8eb421843158a8d39aef957e51d\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit, Verona (VERONA) v35.0.1 네트워크 업그레이드 지원\n<i>Bybit to Support Verona (VERONA) v35.0.1 Network Upgrade</i>\n12/22 18:11:49 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-verona-verona-v35-0-1-network-upgrade--artc9ba2eda88f7/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "5491f63b624105d67b16c96e2bf380f51fb986016da12ea0c6dfc4a53029ee60": {
+      "events": [
+        "BYBIT:article.artc584263b34e4:fcc36911ea4985b582f574377bebddc577cb156918bb7f6f4298fb0a299ce1d4",
+        "BYBIT:article.artb671785622e6:aa9285ee71bced12550e2cc8aeb6014e7bf4f3408c5f73b44b41b87b362fe79a",
+        "BYBIT:article.arte0e94adf41fe:34f624169a2d8d9df6db80a7ef7664620da19e9dbf0d505c24aa651de2b7b952",
+        "BYBIT:article.art0ef3c035117a:6193c915f71250acaf4aee7fd6b9cf2ff0a900a802f7bfce2b3f51113086303e",
+        "BYBIT:article.art1d55ef2b95b0:2237b9be799f0e86bb20a49497ac62beec1f4b6616089e4ef4f61286073f21c0",
+        "BYBIT:article.arta3dc8492273c:73bed0a5404ccd1fc258659fa9bcb6aaaa7e05bce75825950cb8ddb609d9e064",
+        "BITHUMB:1656363:4f1dbcef65f1a1a580b7a6720134c889d15173c7fac44cae6b0dee5258176d85"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.22 19:24 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 7건  |  거래소 3/5\n\n<b>🟠 BYBIT · 6건</b>\n\n🔴 <b>거래지원 종료</b>\nNESAUSDT 무기한계약 상장폐지\n<i>Delisting of NESAUSDT Perpetual Contract</i>\n12/22 19:02:06 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-nesausdt-perpetual-contract--artc584263b34e4/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nMOVRUSDT 무기한계약 상장폐지\n<i>Delisting of MOVRUSDT Perpetual Contract</i>\n12/22 19:02:01 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-movrusdt-perpetual-contract--artb671785622e6/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nHEIUSDT 무기한계약 상장폐지 안내\n<i>Delisting of HEIUSDT Perpetual Contract</i>\n12/22 19:01:57 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-heiusdt-perpetual-contract--arte0e94adf41fe/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nBOBAUSDT 무기한 계약 상장 폐지\n<i>Delisting of BOBAUSDT Perpetual Contract</i>\n12/22 19:01:42 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-bobausdt-perpetual-contract--art0ef3c035117a/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n현물거래 최대수량 조정 안내 (2026년 12월 24일 UTC)\n<i>Notice on adjustment to maximum spot trade quantity (Dec 24, 2026 UTC) </i>\n12/22 19:00:03 · <a href=\"https://announcements.bybit.com/en/article/notice-on-adjustment-to-maximum-spot-trade-quantity-dec-24-2026-utc--arta3dc8492273c/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 22일 오전 11시(UTC) Bybit Pre-IPO Tradfi Perpetual에 DEEPSEEKUSDT 상장\n<i>New listing: Listing of DEEPSEEKUSDT on Bybit Pre-IPO Tradfi Perpetual on Dec 22, 2026, 11:00AM UTC</i>\n12/22 18:42:34 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-deepseekusdt-on-bybit-pre-ipo-tradfi-perpetual-on-dec-22-2026-11-00am-utc--art1d55ef2b95b0/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🎁 <b>이벤트</b>\n[AI 트레이드 킷 1조 돌파] 빗썸이 AI로 한번 더 앞서갑니다! 감사 이벤트 진행!\n12/22 18:57:20 · <a href=\"https://feed.bithumb.com/notice/1656363\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
