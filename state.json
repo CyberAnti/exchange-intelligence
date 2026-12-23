@@ -468,24 +468,31 @@
     "BINANCE:293062": "a151a9320486aae486df136aef3115e348f5c2a396113358d4987868cb852a78",
     "BYBIT:article.art49eac84e630c": "87bb963eb0e20c629b22d9aff3a6c16eb939605408a030046abc8ba12ed8c4f0",
     "BITHUMB:1656386": "749ed9683211014d6cea89a4ffe7dc9cd73f1b0b058c8be02106751135ba1212",
-    "BITHUMB:1656387": "262bb09a8505963ed1fbd373bf9cac8080a99e7fc5939248c83021cabb7d7b28"
+    "BITHUMB:1656387": "262bb09a8505963ed1fbd373bf9cac8080a99e7fc5939248c83021cabb7d7b28",
+    "BYBIT:article.art9a2c0214bd41": "5638417773c9f97349ab3f10515159e74f8f0507a6f4eb149b9a33f1b1d3108c",
+    "BYBIT:article.art8c1cde60b921": "8c4253fe53c2c66d1b79101552432c84a8cc1c891bdcfa57cdaa0a1c33f83d37",
+    "BYBIT:article.art1d2c3d86ce45": "88c72b1310f24e3caeec651f901f9dd0850e4a122b0b66b9b1bc4e5c80bce6d9",
+    "BYBIT:article.art39257f4711b3": "82dc5473ffd2e62034feda19e7672f2794bf0965a0fcfc7185baa25cfe221869",
+    "BYBIT:article.artef1bb8a168a0": "ef6a274686f64232a5e4ad16c7e371b9f9ff753d9bb5ec6e732f89734077d821",
+    "BYBIT:article.artc556cf5277a0": "26b7f748eea955e7a75c8266b44312273533214b462905b62f7206df34d2ff80",
+    "BYBIT:article.artba7db0063ce7": "6dd10b9f0cc80f77322ed08cc77ca4c94147e0d364fdd79ee5ccff6829f15ec0"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-23T18:54:33.311000+09:00"
+      "checked": "2026-12-23T19:34:05.071496+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-23T18:54:33.311187+09:00"
+      "checked": "2026-12-23T19:34:05.071717+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-23T18:54:33.311210+09:00"
+      "checked": "2026-12-23T19:34:05.071746+09:00"
     }
   },
   "report_queue": {
@@ -2870,6 +2877,28 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 18:54 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 3건</b>\n\n🔴 <b>투자유의</b>\n스카이프로토콜(SKY), 유에스디에스(USDS) 거래유의종목 지정 해제\n12/23 18:30:00 · <a href=\"https://feed.bithumb.com/notice/1656386\">원문 보기</a>\n\n\n🔴 <b>투자유의</b>\n제로지(0G) 거래유의종목 지정 연장\n12/23 18:20:00 · <a href=\"https://feed.bithumb.com/notice/1656387\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n디그리드에이아이(DGAI) 원화 마켓 추가\n🔄 기존 공지 변경\n12/23 16:56:46 · <a href=\"https://feed.bithumb.com/notice/1656385\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "3a42572d8cb75d69496b773fe1af561fd0a9eecc7ad7f14ef0ef0056a5e7cf6b": {
+      "events": [
+        "BYBIT:article.art9a2c0214bd41:5638417773c9f97349ab3f10515159e74f8f0507a6f4eb149b9a33f1b1d3108c",
+        "BYBIT:article.art8c1cde60b921:8c4253fe53c2c66d1b79101552432c84a8cc1c891bdcfa57cdaa0a1c33f83d37",
+        "BYBIT:article.art1d2c3d86ce45:88c72b1310f24e3caeec651f901f9dd0850e4a122b0b66b9b1bc4e5c80bce6d9",
+        "BYBIT:article.art39257f4711b3:82dc5473ffd2e62034feda19e7672f2794bf0965a0fcfc7185baa25cfe221869",
+        "BYBIT:article.artef1bb8a168a0:ef6a274686f64232a5e4ad16c7e371b9f9ff753d9bb5ec6e732f89734077d821",
+        "BYBIT:article.artc556cf5277a0:26b7f748eea955e7a75c8266b44312273533214b462905b62f7206df34d2ff80",
+        "BYBIT:article.artba7db0063ce7:6dd10b9f0cc80f77322ed08cc77ca4c94147e0d364fdd79ee5ccff6829f15ec0"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 19:34 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 7건  |  거래소 3/5\n\n<b>🟠 BYBIT · 7건</b>\n\n🔵 <b>시스템</b>\n암호화폐 대출 업그레이드: 한 곳에서 여러 포지션 관리\n<i>Crypto Loans Upgrade: Manage Multiple Positions In One Place</i>\n12/23 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/crypto-loans-upgrade-manage-multiple-positions-in-one-place--artef1bb8a168a0/\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\nBybit, 출금 수수료 없이 Celo에서 USAT 지원\n<i>Bybit To Support USAT On Celo With Zero Withdrawal Fees</i>\n12/23 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-usat-on-celo-with-zero-withdrawal-fees--artc556cf5277a0/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\nUSDC VIP 테이커 수수료 할인이 곧 종료됩니다\n<i>USDC VIP Taker Fee Discount Ending Soon</i>\n12/23 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/usdc-vip-taker-fee-discount-ending-soon--artba7db0063ce7/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nFLEXUSDT 무기한계약 상장폐지\n<i>Delisting of FLEXUSDT Perpetual Contract</i>\n12/23 18:59:14 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-flexusdt-perpetual-contract--art9a2c0214bd41/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 23일 오전 11시(UTC) Bybit TradFi Perpetual에 CIBRUSDT 상장\n<i>New listing: Listing of CIBRUSDT on Bybit TradFi Perpetual on Dec 23, 2026, 11:00AM UTC</i>\n12/23 18:55:25 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-cibrusdt-on-bybit-tradfi-perpetual-on-dec-23-2026-11-00am-utc--art8c1cde60b921/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 23일 오전 11시(UTC) Bybit TradFi Perpetual에 NTSKUSDT 상장\n<i>New listing: Listing of NTSKUSDT on Bybit TradFi Perpetual on Dec 23, 2026, 11:00AM UTC</i>\n12/23 18:55:20 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-ntskusdt-on-bybit-tradfi-perpetual-on-dec-23-2026-11-00am-utc--art1d2c3d86ce45/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 23일 오전 11시(UTC) Bybit TradFi Perpetual에 FTNTUSDT 상장\n<i>New listing: Listing of FTNTUSDT on Bybit TradFi Perpetual on Dec 23, 2026, 11:00AM UTC</i>\n12/23 18:55:16 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-ftntusdt-on-bybit-tradfi-perpetual-on-dec-23-2026-11-00am-utc--art39257f4711b3/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
