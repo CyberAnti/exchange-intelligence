@@ -476,24 +476,25 @@
     "BYBIT:article.artef1bb8a168a0": "ef6a274686f64232a5e4ad16c7e371b9f9ff753d9bb5ec6e732f89734077d821",
     "BYBIT:article.artc556cf5277a0": "26b7f748eea955e7a75c8266b44312273533214b462905b62f7206df34d2ff80",
     "BYBIT:article.artba7db0063ce7": "6dd10b9f0cc80f77322ed08cc77ca4c94147e0d364fdd79ee5ccff6829f15ec0",
-    "BINANCE:293114": "9b36151da4f9a278ebbc03d87e349501bfc1a93426cf0649c70e55457d7ec829"
+    "BINANCE:293114": "9b36151da4f9a278ebbc03d87e349501bfc1a93426cf0649c70e55457d7ec829",
+    "BYBIT:article.artaff3ffaef66d": "bb659708067ea9e1ccfcca0f552e6375e15d9b755be2f07c522e91c920dc42da"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-24T00:13:39.590827+09:00"
+      "checked": "2026-12-24T00:55:42.939458+09:00"
     },
     "BYBIT": {
-      "status": "FAILED",
-      "error": "HTTPError",
-      "checked": "2026-12-24T00:13:39.591029+09:00"
+      "status": "SUCCESS",
+      "articles": 20,
+      "checked": "2026-12-24T00:55:42.939685+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-24T00:13:39.591033+09:00"
+      "checked": "2026-12-24T00:55:42.939713+09:00"
     }
   },
   "report_queue": {
@@ -2917,6 +2918,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 20:15 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 알파 거래 대회: 거래 직관(TRUST) 및 20만 달러 상당의 보상 공유(2026-12-23)\n<i>Binance Alpha Trading Competition: Trade Intuition (TRUST) and Share $200K Worth of Rewards (2026-12-23)</i>\n12/23 20:00:06 · <a href=\"https://www.binance.com/en/support/announcement/6495b0b445664034839ad779ad9b4cd6\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n디그리드에이아이(DGAI) 원화 마켓 추가(거래 오픈 오후 7시 30분 예정)\n🔄 기존 공지 변경\n12/23 16:56:46 · <a href=\"https://feed.bithumb.com/notice/1656385\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "1c71de6848e17f3aa72943e4f9ed73afb3248513d9d3e435d7d288fecc1886ab": {
+      "events": [
+        "BYBIT:article.artaff3ffaef66d:bb659708067ea9e1ccfcca0f552e6375e15d9b755be2f07c522e91c920dc42da"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 00:55 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit에서 MANTRA(MANTRA) 네트워크 업그레이드 지원 안내(2026년 12월 24일)\n<i>Bybit to Support MANTRA (MANTRA) Network Upgrade (Dec 24, 2026)</i>\n12/24 00:14:01 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-mantra-mantra-network-upgrade-dec-24-2026--artaff3ffaef66d/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
