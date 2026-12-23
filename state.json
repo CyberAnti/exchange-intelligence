@@ -457,24 +457,25 @@
     "BINANCE:293010": "76f6ba728864ab3374d5eae0b262a80623832b566ec2ee8c9bb7182e69ed7f7e",
     "BINANCE:293037": "e802774144998319e900e1597aab436ac14b33e79d8efe1a38fc8487f3784697",
     "BITHUMB:1656370": "26f13edc385f78a6c3d5056848220c27274fd492128285fa38631e8bd706af2f",
-    "BINANCE:293039": "64cfb5d49febac61d2f84987b53b9f797679f8b4bf0dbd40d53f290bec5526cd"
+    "BINANCE:293039": "64cfb5d49febac61d2f84987b53b9f797679f8b4bf0dbd40d53f290bec5526cd",
+    "BITHUMB:1656380": "1026c06f443bc30c2ba1f584776ad063a97127b623541552daced5719feb54b8"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-23T11:28:11.457958+09:00"
+      "checked": "2026-12-23T12:13:53.876456+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-23T11:28:11.458159+09:00"
+      "checked": "2026-12-23T12:13:53.876676+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-23T11:28:11.458181+09:00"
+      "checked": "2026-12-23T12:13:53.876710+09:00"
     }
   },
   "report_queue": {
@@ -2741,6 +2742,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 11:28 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 라이트 대출 크리스마스 스페셜: 간편하게 대출받고 수수료 50% 할인받기(2026-12-23)\n<i>Binance Lite Loan Christmas Special: Borrow Simply and Pay 50% Less in Fees (2026-12-23)</i>\n12/23 11:00:09 · <a href=\"https://www.binance.com/en/support/announcement/3f1999d750e342db9e2d6481a7fdceca\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "71836ab61a5fa8e82c96b1607ded43bb085410baea73274c0820df07c8938ba9": {
+      "events": [
+        "BITHUMB:1656380:1026c06f443bc30c2ba1f584776ad063a97127b623541552daced5719feb54b8"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 12:13 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n알로라(ALLO) 입출금 일시 중지 안내 (12/23 오후 8시~)\n12/23 11:30:00 · <a href=\"https://feed.bithumb.com/notice/1656380\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
