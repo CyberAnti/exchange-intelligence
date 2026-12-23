@@ -463,27 +463,29 @@
     "BINANCE:293058": "5ce137a03896f02845e51e843f53639310f3fd44f14068007a7d62db798685f3",
     "BITHUMB:1656382": "5e077cce816b74efe8a4b79abb21f6ea5e044cc3da6347e782d32a3ef118a2b8",
     "BINANCE:293078": "8c0ecfa6978e03506229300705366c00f23b08b88c3921a4637bb43ad73c1418",
-    "BITHUMB:1656385": "da059e62147065494969cee8e33cec34ed056deb0dd169379e04788eece76da7",
+    "BITHUMB:1656385": "56969ee7a294db790c49f1a9d149b482e8c8e362b257610ca977ced583e449c0",
     "BINANCE:293082": "0bb322dd3ddecde117529f0daea0d3a54446f29152c3bf0688f5370e2040d711",
     "BINANCE:293062": "a151a9320486aae486df136aef3115e348f5c2a396113358d4987868cb852a78",
-    "BYBIT:article.art49eac84e630c": "87bb963eb0e20c629b22d9aff3a6c16eb939605408a030046abc8ba12ed8c4f0"
+    "BYBIT:article.art49eac84e630c": "87bb963eb0e20c629b22d9aff3a6c16eb939605408a030046abc8ba12ed8c4f0",
+    "BITHUMB:1656386": "749ed9683211014d6cea89a4ffe7dc9cd73f1b0b058c8be02106751135ba1212",
+    "BITHUMB:1656387": "262bb09a8505963ed1fbd373bf9cac8080a99e7fc5939248c83021cabb7d7b28"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-23T18:11:01.695349+09:00"
+      "checked": "2026-12-23T18:54:33.311000+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-23T18:11:01.695631+09:00"
+      "checked": "2026-12-23T18:54:33.311187+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-23T18:11:01.695691+09:00"
+      "checked": "2026-12-23T18:54:33.311210+09:00"
     }
   },
   "report_queue": {
@@ -2850,6 +2852,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 18:11 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n🎁 <b>이벤트</b>\n현물 거래 토너먼트 시즌 19: 거래하여 최대 200,000 USDC 토큰 바우처를 공유하세요\n<i>Spot Trading Tournament Season 19: Trade to Share Up to 200,000 USDC Token Vouchers</i>\n12/23 18:00:10 · <a href=\"https://www.binance.com/en/support/announcement/3a7fea8d64e1470c933d322c0658a781\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\n바이낸스 선물, USDⓈ-M FLEXUSDT TradFi 영구 계약 상장 폐지 예정 (2026-12-29)\n<i>Binance Futures Will Delist USDⓈ-M FLEXUSDT TradFi Perpetual Contract (2026-12-29)</i>\n12/23 17:45:02 · <a href=\"https://www.binance.com/en/support/announcement/3cfd3dbd6ace44f9885947067f3a7c61\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\n[MENA 독점] MENA Falcon 데모 트레이딩: 전략을 펼치세요\n<i>[MENA Exclusive] MENA Falcon Demo Trading: Let Your Strategy Take Flight</i>\n12/23 17:25:47 · <a href=\"https://announcements.bybit.com/en/article/mena-exclusive-mena-falcon-demo-trading-let-your-strategy-take-flight--art49eac84e630c/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n디그리드에이아이(DGAI) 원화 마켓 추가\n🔄 기존 공지 변경\n12/23 16:56:46 · <a href=\"https://feed.bithumb.com/notice/1656385\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "619756090d8a7d49d4ab0ebcbf3f4f0da1feda422a3eec506abbaea3a3c922fe": {
+      "events": [
+        "BITHUMB:1656386:749ed9683211014d6cea89a4ffe7dc9cd73f1b0b058c8be02106751135ba1212",
+        "BITHUMB:1656387:262bb09a8505963ed1fbd373bf9cac8080a99e7fc5939248c83021cabb7d7b28",
+        "BITHUMB:1656385:56969ee7a294db790c49f1a9d149b482e8c8e362b257610ca977ced583e449c0"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 18:54 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 3건</b>\n\n🔴 <b>투자유의</b>\n스카이프로토콜(SKY), 유에스디에스(USDS) 거래유의종목 지정 해제\n12/23 18:30:00 · <a href=\"https://feed.bithumb.com/notice/1656386\">원문 보기</a>\n\n\n🔴 <b>투자유의</b>\n제로지(0G) 거래유의종목 지정 연장\n12/23 18:20:00 · <a href=\"https://feed.bithumb.com/notice/1656387\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n디그리드에이아이(DGAI) 원화 마켓 추가\n🔄 기존 공지 변경\n12/23 16:56:46 · <a href=\"https://feed.bithumb.com/notice/1656385\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
