@@ -461,24 +461,26 @@
     "BITHUMB:1656380": "1026c06f443bc30c2ba1f584776ad063a97127b623541552daced5719feb54b8",
     "BITHUMB:1656381": "70a89df8d93af24fa20262f0c9ade0fbb38a3a84065c0a6d52f3ebda5be5ed9f",
     "BINANCE:293058": "5ce137a03896f02845e51e843f53639310f3fd44f14068007a7d62db798685f3",
-    "BITHUMB:1656382": "5e077cce816b74efe8a4b79abb21f6ea5e044cc3da6347e782d32a3ef118a2b8"
+    "BITHUMB:1656382": "5e077cce816b74efe8a4b79abb21f6ea5e044cc3da6347e782d32a3ef118a2b8",
+    "BINANCE:293078": "8c0ecfa6978e03506229300705366c00f23b08b88c3921a4637bb43ad73c1418",
+    "BITHUMB:1656385": "e81d776472904b004d6891dbb1224c5a587ba892c2f52c00093ac518ab933812"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-23T16:20:04.367557+09:00"
+      "checked": "2026-12-23T17:24:06.259865+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-23T16:20:04.367760+09:00"
+      "checked": "2026-12-23T17:24:06.260073+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-23T16:20:04.367785+09:00"
+      "checked": "2026-12-23T17:24:06.260095+09:00"
     }
   },
   "report_queue": {
@@ -2809,6 +2811,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 16:20 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n만트라(MANTRA) 출금 일시 중지 안내 (12/24 오전 9시~)\n12/23 15:30:00 · <a href=\"https://feed.bithumb.com/notice/1656382\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "7e65dd1fed307f51f20ff62f82574040027969451bf124a6e26d0d4ba1115c30": {
+      "events": [
+        "BINANCE:293078:8c0ecfa6978e03506229300705366c00f23b08b88c3921a4637bb43ad73c1418",
+        "BITHUMB:1656385:e81d776472904b004d6891dbb1224c5a587ba892c2f52c00093ac518ab933812"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 17:24 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n모든 바이낸스 계정에 U를 보유하고 기본 APR을 최대 2.0배까지 획득하세요\n<i>Hold U in Any Binance Accounts to Earn Up to 2.0x the Base APR</i>\n12/23 17:00:11 · <a href=\"https://www.binance.com/en/support/announcement/c79d1adac88846b9b9c01f90d6288127\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n디그리드에이아이(DGAI) 원화 마켓 추가\n12/23 16:56:46 · <a href=\"https://feed.bithumb.com/notice/1656385\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
