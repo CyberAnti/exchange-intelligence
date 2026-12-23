@@ -459,24 +459,25 @@
     "BITHUMB:1656370": "26f13edc385f78a6c3d5056848220c27274fd492128285fa38631e8bd706af2f",
     "BINANCE:293039": "64cfb5d49febac61d2f84987b53b9f797679f8b4bf0dbd40d53f290bec5526cd",
     "BITHUMB:1656380": "1026c06f443bc30c2ba1f584776ad063a97127b623541552daced5719feb54b8",
-    "BITHUMB:1656381": "70a89df8d93af24fa20262f0c9ade0fbb38a3a84065c0a6d52f3ebda5be5ed9f"
+    "BITHUMB:1656381": "70a89df8d93af24fa20262f0c9ade0fbb38a3a84065c0a6d52f3ebda5be5ed9f",
+    "BINANCE:293058": "5ce137a03896f02845e51e843f53639310f3fd44f14068007a7d62db798685f3"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-23T14:29:45.158209+09:00"
+      "checked": "2026-12-23T15:14:59.901578+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-23T14:29:45.158401+09:00"
+      "checked": "2026-12-23T15:14:59.901785+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-23T14:29:45.158426+09:00"
+      "checked": "2026-12-23T15:14:59.901809+09:00"
     }
   },
   "report_queue": {
@@ -2775,6 +2776,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 12:58 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\nNeo N3 네트워크 계열 가상자산 2종 입출금 일시 중지 안내 (12/24 오후 6시~)\n12/23 12:00:00 · <a href=\"https://feed.bithumb.com/notice/1656381\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "1645110d2c62ce09310f0a43dd672f2b517e9de15e98ce3b8edddd10d7a07982": {
+      "events": [
+        "BINANCE:293058:5ce137a03896f02845e51e843f53639310f3fd44f14068007a7d62db798685f3"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 15:14 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 수익 창출 아레나: 이번 주의 새로운 기간 한정 혜택으로 3억 4980만 MON을 공유하세요! (2026-12-23)\n<i>Binance Earn Yield Arena: Share 349.8 Million MON With This Week’s New Limited-Time Offers! (2026-12-23)</i>\n12/23 15:00:11 · <a href=\"https://www.binance.com/en/support/announcement/03a3b32c92b34f0f9b83c8ae9b3acc80\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
