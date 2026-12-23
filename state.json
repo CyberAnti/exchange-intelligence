@@ -463,7 +463,7 @@
     "BINANCE:293058": "5ce137a03896f02845e51e843f53639310f3fd44f14068007a7d62db798685f3",
     "BITHUMB:1656382": "5e077cce816b74efe8a4b79abb21f6ea5e044cc3da6347e782d32a3ef118a2b8",
     "BINANCE:293078": "8c0ecfa6978e03506229300705366c00f23b08b88c3921a4637bb43ad73c1418",
-    "BITHUMB:1656385": "56969ee7a294db790c49f1a9d149b482e8c8e362b257610ca977ced583e449c0",
+    "BITHUMB:1656385": "2e8762da078755940f709114b154656194414c659d23cbed7b50eb190cf41144",
     "BINANCE:293082": "0bb322dd3ddecde117529f0daea0d3a54446f29152c3bf0688f5370e2040d711",
     "BINANCE:293062": "a151a9320486aae486df136aef3115e348f5c2a396113358d4987868cb852a78",
     "BYBIT:article.art49eac84e630c": "87bb963eb0e20c629b22d9aff3a6c16eb939605408a030046abc8ba12ed8c4f0",
@@ -475,24 +475,25 @@
     "BYBIT:article.art39257f4711b3": "82dc5473ffd2e62034feda19e7672f2794bf0965a0fcfc7185baa25cfe221869",
     "BYBIT:article.artef1bb8a168a0": "ef6a274686f64232a5e4ad16c7e371b9f9ff753d9bb5ec6e732f89734077d821",
     "BYBIT:article.artc556cf5277a0": "26b7f748eea955e7a75c8266b44312273533214b462905b62f7206df34d2ff80",
-    "BYBIT:article.artba7db0063ce7": "6dd10b9f0cc80f77322ed08cc77ca4c94147e0d364fdd79ee5ccff6829f15ec0"
+    "BYBIT:article.artba7db0063ce7": "6dd10b9f0cc80f77322ed08cc77ca4c94147e0d364fdd79ee5ccff6829f15ec0",
+    "BINANCE:293114": "9b36151da4f9a278ebbc03d87e349501bfc1a93426cf0649c70e55457d7ec829"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-23T19:34:05.071496+09:00"
+      "checked": "2026-12-23T20:15:29.468226+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-23T19:34:05.071717+09:00"
+      "checked": "2026-12-23T20:15:29.468463+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-23T19:34:05.071746+09:00"
+      "checked": "2026-12-23T20:15:29.468495+09:00"
     }
   },
   "report_queue": {
@@ -2899,6 +2900,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 19:34 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 7건  |  거래소 3/5\n\n<b>🟠 BYBIT · 7건</b>\n\n🔵 <b>시스템</b>\n암호화폐 대출 업그레이드: 한 곳에서 여러 포지션 관리\n<i>Crypto Loans Upgrade: Manage Multiple Positions In One Place</i>\n12/23 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/crypto-loans-upgrade-manage-multiple-positions-in-one-place--artef1bb8a168a0/\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\nBybit, 출금 수수료 없이 Celo에서 USAT 지원\n<i>Bybit To Support USAT On Celo With Zero Withdrawal Fees</i>\n12/23 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-usat-on-celo-with-zero-withdrawal-fees--artc556cf5277a0/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\nUSDC VIP 테이커 수수료 할인이 곧 종료됩니다\n<i>USDC VIP Taker Fee Discount Ending Soon</i>\n12/23 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/usdc-vip-taker-fee-discount-ending-soon--artba7db0063ce7/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nFLEXUSDT 무기한계약 상장폐지\n<i>Delisting of FLEXUSDT Perpetual Contract</i>\n12/23 18:59:14 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-flexusdt-perpetual-contract--art9a2c0214bd41/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 23일 오전 11시(UTC) Bybit TradFi Perpetual에 CIBRUSDT 상장\n<i>New listing: Listing of CIBRUSDT on Bybit TradFi Perpetual on Dec 23, 2026, 11:00AM UTC</i>\n12/23 18:55:25 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-cibrusdt-on-bybit-tradfi-perpetual-on-dec-23-2026-11-00am-utc--art8c1cde60b921/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 23일 오전 11시(UTC) Bybit TradFi Perpetual에 NTSKUSDT 상장\n<i>New listing: Listing of NTSKUSDT on Bybit TradFi Perpetual on Dec 23, 2026, 11:00AM UTC</i>\n12/23 18:55:20 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-ntskusdt-on-bybit-tradfi-perpetual-on-dec-23-2026-11-00am-utc--art1d2c3d86ce45/\">원문 보기</a>\n\n\n🟢 <b>신규 상장</b>\n신규 상장: 2026년 12월 23일 오전 11시(UTC) Bybit TradFi Perpetual에 FTNTUSDT 상장\n<i>New listing: Listing of FTNTUSDT on Bybit TradFi Perpetual on Dec 23, 2026, 11:00AM UTC</i>\n12/23 18:55:16 · <a href=\"https://announcements.bybit.com/en/article/new-listing-listing-of-ftntusdt-on-bybit-tradfi-perpetual-on-dec-23-2026-11-00am-utc--art39257f4711b3/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "462f1ea307464eaec561b8787e198b7914847c63f3650733916f2cd42b07146e": {
+      "events": [
+        "BINANCE:293114:9b36151da4f9a278ebbc03d87e349501bfc1a93426cf0649c70e55457d7ec829",
+        "BITHUMB:1656385:2e8762da078755940f709114b154656194414c659d23cbed7b50eb190cf41144"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.23 20:15 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 알파 거래 대회: 거래 직관(TRUST) 및 20만 달러 상당의 보상 공유(2026-12-23)\n<i>Binance Alpha Trading Competition: Trade Intuition (TRUST) and Share $200K Worth of Rewards (2026-12-23)</i>\n12/23 20:00:06 · <a href=\"https://www.binance.com/en/support/announcement/6495b0b445664034839ad779ad9b4cd6\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n디그리드에이아이(DGAI) 원화 마켓 추가(거래 오픈 오후 7시 30분 예정)\n🔄 기존 공지 변경\n12/23 16:56:46 · <a href=\"https://feed.bithumb.com/notice/1656385\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
