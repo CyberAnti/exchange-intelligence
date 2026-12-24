@@ -477,24 +477,25 @@
     "BYBIT:article.artc556cf5277a0": "26b7f748eea955e7a75c8266b44312273533214b462905b62f7206df34d2ff80",
     "BYBIT:article.artba7db0063ce7": "6dd10b9f0cc80f77322ed08cc77ca4c94147e0d364fdd79ee5ccff6829f15ec0",
     "BINANCE:293114": "9b36151da4f9a278ebbc03d87e349501bfc1a93426cf0649c70e55457d7ec829",
-    "BYBIT:article.artaff3ffaef66d": "bb659708067ea9e1ccfcca0f552e6375e15d9b755be2f07c522e91c920dc42da"
+    "BYBIT:article.artaff3ffaef66d": "bb659708067ea9e1ccfcca0f552e6375e15d9b755be2f07c522e91c920dc42da",
+    "BINANCE:293130": "191d87991186408cbeb555b1689e4a3856463f31ad08d70118209481f21f4f68"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-24T09:42:07.149715+09:00"
+      "checked": "2026-12-24T10:45:27.594943+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-24T09:42:07.149936+09:00"
+      "checked": "2026-12-24T10:45:27.595124+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-24T09:42:07.149960+09:00"
+      "checked": "2026-12-24T10:45:27.595146+09:00"
     }
   },
   "report_queue": {
@@ -2934,6 +2935,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 00:55 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit에서 MANTRA(MANTRA) 네트워크 업그레이드 지원 안내(2026년 12월 24일)\n<i>Bybit to Support MANTRA (MANTRA) Network Upgrade (Dec 24, 2026)</i>\n12/24 00:14:01 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-mantra-mantra-network-upgrade-dec-24-2026--artaff3ffaef66d/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "f8dd1243f4733d9abab2d054f9ee137d0c62e069e957e7193f00736e547fcc77": {
+      "events": [
+        "BINANCE:293130:191d87991186408cbeb555b1689e4a3856463f31ad08d70118209481f21f4f68"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 10:45 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n비트코인(BTC) 네트워크 지갑 유지 관리 - 2026-12-24\n<i>Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-24</i>\n12/24 10:00:02 · <a href=\"https://www.binance.com/en/support/announcement/41356c29028545c2ae9d14d1a806e608\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
