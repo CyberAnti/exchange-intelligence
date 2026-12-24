@@ -496,24 +496,25 @@
     "BYBIT:article.artd34f3c61bc13": "2b5b408cd594e85f19df93b4bc632f874d860609357f13e0a1c49874c41ec6ab",
     "BITHUMB:1656402": "3cd254437361420f9701ab4c0077027e8fd424faad34197b7502eed8bdf9543f",
     "BINANCE:293236": "eba25e21139662d6c718a5f82dec3f4f1c4e88ae3c46dc0578522c006e5b312a",
-    "BINANCE:293233": "91096b845594a6ed7acfa8a9222a85039bdd65163114b224ce040b4a2f345298"
+    "BINANCE:293233": "91096b845594a6ed7acfa8a9222a85039bdd65163114b224ce040b4a2f345298",
+    "BINANCE:293269": "b9255e492ca27d55e25b20ea167d39fbeb13677165ba7c84b9f9a2b16bd94553"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-24T21:13:14.314363+09:00"
+      "checked": "2026-12-24T22:05:13.462099+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-24T21:13:14.314585+09:00"
+      "checked": "2026-12-24T22:05:13.462317+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-24T21:13:14.314610+09:00"
+      "checked": "2026-12-24T22:05:13.462363+09:00"
     }
   },
   "report_queue": {
@@ -3127,6 +3128,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 20:32 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 알파 거래 대회: 염소자리(APR) 거래 및 20만 달러 상당의 보상 공유(2026-12-24)\n<i>Binance Alpha Trading Competition: Trade Capricorn (APR) and Share $200K Worth of Rewards (2026-12-24)</i>\n12/24 20:00:08 · <a href=\"https://www.binance.com/en/support/announcement/2b19e6b993cd4370be0ada8fdb8c43fe\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "3a18ae7d0f6f71996cd58f058b5649921b630bf318b00761b68a6c239e5509d6": {
+      "events": [
+        "BINANCE:293269:b9255e492ca27d55e25b20ea167d39fbeb13677165ba7c84b9f9a2b16bd94553"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 22:05 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nSAMSUNGUSDT TradFi 무기한 계약 배당 조정 프로세스 관련 중요 업데이트 (2026-12-29)\n<i>Important Updates on Dividend Adjustment Process of SAMSUNGUSDT TradFi Perpetual Contract (2026-12-29)</i>\n12/24 21:45:08 · <a href=\"https://www.binance.com/en/support/announcement/f7484a1a6d9e4e119643720f7fef79d0\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
