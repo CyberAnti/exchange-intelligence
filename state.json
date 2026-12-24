@@ -466,7 +466,7 @@
     "BITHUMB:1656385": "2e8762da078755940f709114b154656194414c659d23cbed7b50eb190cf41144",
     "BINANCE:293082": "0bb322dd3ddecde117529f0daea0d3a54446f29152c3bf0688f5370e2040d711",
     "BINANCE:293062": "a151a9320486aae486df136aef3115e348f5c2a396113358d4987868cb852a78",
-    "BYBIT:article.art49eac84e630c": "87bb963eb0e20c629b22d9aff3a6c16eb939605408a030046abc8ba12ed8c4f0",
+    "BYBIT:article.art49eac84e630c": "7fab6278b34e9c82ade105afa81269a5a923a402188e3e4607a675406fea38f2",
     "BITHUMB:1656386": "749ed9683211014d6cea89a4ffe7dc9cd73f1b0b058c8be02106751135ba1212",
     "BITHUMB:1656387": "262bb09a8505963ed1fbd373bf9cac8080a99e7fc5939248c83021cabb7d7b28",
     "BYBIT:article.art9a2c0214bd41": "5638417773c9f97349ab3f10515159e74f8f0507a6f4eb149b9a33f1b1d3108c",
@@ -490,24 +490,28 @@
     "BYBIT:article.art127f381e87c4": "d3f7d2f87428ed62d4109faceb0a31bbd76ae548dc48f7d4a1973f733b54f29e",
     "BYBIT:article.arte6fe205b8266": "c024462fb790a5bb23eb803a7956a2d6f44e7611533e9635c4f50699f971f661",
     "BITHUMB:1656395": "ed1c18d165ad02193da2e0e8a154d4c4f084ef00906a2c924a76efaef2d5aa2c",
-    "BITHUMB:1656397": "ead71bef47d51053baa39fa51b1f6c3f4202183a35c8af8c7868ff64e8c5e7ea"
+    "BITHUMB:1656397": "0213b2e532bb74ff70876794a8430cba6dbbb4aeff50696ada415c390be84557",
+    "BINANCE:293230": "f353e5dce7fbbe47083cf72b8451b8c2ef811af3f59b79446d3e85ecfc7454bf",
+    "BYBIT:article.art4669843d7ed1": "fd5f8d4369853ab6f60db32c98adb15061adbebd30dd7c15c0e4821f684cbcab",
+    "BYBIT:article.artd34f3c61bc13": "2b5b408cd594e85f19df93b4bc632f874d860609357f13e0a1c49874c41ec6ab",
+    "BITHUMB:1656402": "3cd254437361420f9701ab4c0077027e8fd424faad34197b7502eed8bdf9543f"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-24T18:21:23.562984+09:00"
+      "checked": "2026-12-24T19:09:19.926986+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-24T18:21:23.563193+09:00"
+      "checked": "2026-12-24T19:09:19.927204+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-24T18:21:23.563217+09:00"
+      "checked": "2026-12-24T19:09:19.927231+09:00"
     }
   },
   "report_queue": {
@@ -3068,6 +3072,27 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 18:21 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스는 bStocks를 통해 MU, MVLL, INTW, SKDD, SKUU, NVDL, MUU, SOXS, KORU, SOXL, TMF 및 DRAM의 현금 배당금 분배를 지원합니다\n<i>Binance Will Support the Cash Dividend Distribution of MU, MVLL, INTW, SKDD, SKUU, NVDL, MUU, SOXS, KORU, SOXL, TMF, and DRAM via bStocks</i>\n🔄 기존 공지 변경\n12/24 12:00:06 · <a href=\"https://www.binance.com/en/support/announcement/ef952ccde722471196cea042e987c0e3\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\nBybit는 1월 말까지 VIP 등급을 보호하고 다른 거래소의 VIP를 환영합니다\n<i>Bybit Protects VIP Tiers Until the End of January and Welcomes VIPs From Other Exchanges</i>\n12/24 18:16:12 · <a href=\"https://announcements.bybit.com/en/article/bybit-protects-vip-tiers-until-the-end-of-january-and-welcomes-vips-from-other-exchanges--arte6fe205b8266/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n가상자산 분기실사를 위한 가상자산 입출금 일시 중지 안내\n12/24 18:00:00 · <a href=\"https://feed.bithumb.com/notice/1656395\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n아이콘(ICX) 출금 재개 및 출금 지원 종료 예정 안내(12/31 21:00)\n12/24 17:55:00 · <a href=\"https://feed.bithumb.com/notice/1656397\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "fbaac6adf26b0235e747f252dbc3dfe753a8685706027def9b87ffd0cc82dde1": {
+      "events": [
+        "BINANCE:293230:f353e5dce7fbbe47083cf72b8451b8c2ef811af3f59b79446d3e85ecfc7454bf",
+        "BYBIT:article.art4669843d7ed1:fd5f8d4369853ab6f60db32c98adb15061adbebd30dd7c15c0e4821f684cbcab",
+        "BYBIT:article.artd34f3c61bc13:2b5b408cd594e85f19df93b4bc632f874d860609357f13e0a1c49874c41ec6ab",
+        "BYBIT:article.art49eac84e630c:7fab6278b34e9c82ade105afa81269a5a923a402188e3e4607a675406fea38f2",
+        "BITHUMB:1656402:3cd254437361420f9701ab4c0077027e8fd424faad34197b7502eed8bdf9543f",
+        "BITHUMB:1656397:0213b2e532bb74ff70876794a8430cba6dbbb4aeff50696ada415c390be84557"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 19:09 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 6건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🔵 <b>시스템</b>\n바이낸스는 홍콩 주식 거래 서비스에 대한 예정된 업그레이드를 지원할 예정입니다 - 2026-12-26\n<i>Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-26</i>\n12/24 19:00:05 · <a href=\"https://www.binance.com/en/support/announcement/c5f4c69b1aaa4274a2d3bafd89feff40\">원문 보기</a>\n\n<b>🟠 BYBIT · 3건</b>\n\n⚪ <b>일반 공지</b>\n이제 트레이딩 봇 백테스팅이 선물 마틴게일과 선물 콤보를 지원합니다\n<i>Trading Bot Backtesting Now Supports Futures Martingale And Futures Combo</i>\n12/24 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/trading-bot-backtesting-now-supports-futures-martingale-and-futures-combo--art4669843d7ed1/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\nBybit는 모든 TradFi 옵션에 대해 수동적 유동성 보호를 도입합니다\n<i>Bybit Introduces Passive Liquidity Protection for All TradFi Options</i>\n12/24 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/bybit-introduces-passive-liquidity-protection-for-all-tradfi-options--artd34f3c61bc13/\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\n[MENA 독점] Falcon 데모 트레이딩: 전략을 펼치세요\n<i>[MENA Exclusive] Falcon Demo Trading: Let Your Strategy Take Flight</i>\n🔄 기존 공지 변경\n12/24 18:54:10 · <a href=\"https://announcements.bybit.com/en/article/mena-exclusive-mena-falcon-demo-trading-let-your-strategy-take-flight--art49eac84e630c/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n크레딧코인(CTC) 메인넷 전환으로 인한 입출금 중지 안내 (12/28 오전 11시~)\n12/24 18:30:00 · <a href=\"https://feed.bithumb.com/notice/1656402\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n아이콘(ICX) 출금 재개 및 출금 지원 종료 예정 안내(12/31 17:00) (종료 시간 변경)\n🔄 기존 공지 변경\n12/24 17:55:00 · <a href=\"https://feed.bithumb.com/notice/1656397\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
