@@ -506,17 +506,17 @@
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-25T08:00:37.120612+09:00"
+      "checked": "2026-12-25T08:32:50.967462+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-25T08:00:37.120864+09:00"
+      "checked": "2026-12-25T08:32:50.967661+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-25T08:00:37.120898+09:00"
+      "checked": "2026-12-25T08:32:50.967680+09:00"
     }
   },
   "report_queue": {
