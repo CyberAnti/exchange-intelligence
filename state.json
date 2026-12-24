@@ -489,7 +489,7 @@
     "BYBIT:article.artdd1d1c188a61": "9febb1c79dcfe316560e0c56fb3a872d4735e852db3995bb20836049114c9f0c",
     "BYBIT:article.art127f381e87c4": "d3f7d2f87428ed62d4109faceb0a31bbd76ae548dc48f7d4a1973f733b54f29e",
     "BYBIT:article.arte6fe205b8266": "c024462fb790a5bb23eb803a7956a2d6f44e7611533e9635c4f50699f971f661",
-    "BITHUMB:1656395": "ed1c18d165ad02193da2e0e8a154d4c4f084ef00906a2c924a76efaef2d5aa2c",
+    "BITHUMB:1656395": "fc31151ca750457c29c5bb9381403ff6caa8e9e36f9c5d3da910a5175b2d0426",
     "BITHUMB:1656397": "0213b2e532bb74ff70876794a8430cba6dbbb4aeff50696ada415c390be84557",
     "BINANCE:293230": "f353e5dce7fbbe47083cf72b8451b8c2ef811af3f59b79446d3e85ecfc7454bf",
     "BYBIT:article.art4669843d7ed1": "fd5f8d4369853ab6f60db32c98adb15061adbebd30dd7c15c0e4821f684cbcab",
@@ -499,24 +499,24 @@
     "BINANCE:293233": "91096b845594a6ed7acfa8a9222a85039bdd65163114b224ce040b4a2f345298",
     "BINANCE:293269": "b9255e492ca27d55e25b20ea167d39fbeb13677165ba7c84b9f9a2b16bd94553",
     "BITHUMB:1656404": "0ed6ac7126ea7ce9d8d9d3c232ce7cb91694c0d9e6a3d972b0286c51fc9126e1",
-    "BITHUMB:1656403": "7aea37ec58b3e4576be4e4d059e62a2b7d04d21b7e6e2e11114c7d7f07165fe3"
+    "BITHUMB:1656403": "03a7a42b20971e17738fb0e5cbcd40bf78957d1073603b80ef9aab625698f977"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-24T22:59:22.553068+09:00"
+      "checked": "2026-12-24T23:42:04.948412+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-24T22:59:22.553316+09:00"
+      "checked": "2026-12-24T23:42:04.948596+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-24T22:59:22.553348+09:00"
+      "checked": "2026-12-24T23:42:04.948620+09:00"
     }
   },
   "report_queue": {
@@ -3163,6 +3163,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 22:59 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 2건</b>\n\n⚪ <b>일반 공지</b>\n오닉스코인(XCN) 유의촉구 안내\n12/24 22:55:02 · <a href=\"https://feed.bithumb.com/notice/1656404\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n오닉스코인(XCN) 입출금 일시 중단 안내\n12/24 22:45:33 · <a href=\"https://feed.bithumb.com/notice/1656403\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "0a1c439d312f6227fec3d7bfbc7ed37f1acdf31e6e5e9a4cb2c170bfc0f380ee": {
+      "events": [
+        "BITHUMB:1656403:03a7a42b20971e17738fb0e5cbcd40bf78957d1073603b80ef9aab625698f977",
+        "BITHUMB:1656395:fc31151ca750457c29c5bb9381403ff6caa8e9e36f9c5d3da910a5175b2d0426"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 23:42 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n오닉스코인(XCN) 입출금 일시 중단 안내\n🔄 기존 공지 변경\n12/24 22:45:33 · <a href=\"https://feed.bithumb.com/notice/1656403\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n가상자산 분기실사를 위한 가상자산 입출금 일시 중지 안내\n🔄 기존 공지 변경\n12/24 18:00:00 · <a href=\"https://feed.bithumb.com/notice/1656395\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
