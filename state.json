@@ -480,24 +480,25 @@
     "BYBIT:article.artaff3ffaef66d": "bb659708067ea9e1ccfcca0f552e6375e15d9b755be2f07c522e91c920dc42da",
     "BINANCE:293130": "191d87991186408cbeb555b1689e4a3856463f31ad08d70118209481f21f4f68",
     "BINANCE:293151": "236dfb01b2bc20f03bf40798acbc66e331f6a8c85a484eebcc73df7e17bd7993",
-    "BITHUMB:1656391": "b4f3f747ddcb180135ab44a54d549b99f7fc25a9ea277d52244bc844136b4074"
+    "BITHUMB:1656391": "8eb0b14f03e41e80473f0b12bbed52341679d4acc9d4e84875671f5db83f90d8",
+    "BINANCE:293172": "b04047c5c882c0428f31e19c56c9f841eb421612d13ff77696b7f106d9314c51"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-24T11:30:33.204501+09:00"
+      "checked": "2026-12-24T12:19:29.211245+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-24T11:30:33.204710+09:00"
+      "checked": "2026-12-24T12:19:29.211472+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-24T11:30:33.204731+09:00"
+      "checked": "2026-12-24T12:19:29.211503+09:00"
     }
   },
   "report_queue": {
@@ -2970,6 +2971,23 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 11:30 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스는 이제 105개의 bStocks 토큰화 증권을 VIP 대출 담보 자산으로 지원합니다(2026-12-24)\n<i>Binance Now Supports 105 bStocks Tokenized Securities as VIP Loan Collateral Assets (2026-12-24)</i>\n12/24 11:00:02 · <a href=\"https://www.binance.com/en/support/announcement/c4ee8833abe84e1dafa783a758da9f3d\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n낫코인(NOT) 원화 마켓 추가\n12/24 10:37:21 · <a href=\"https://feed.bithumb.com/notice/1656391\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "ee486e03007241c3a8a4aba2add48a9eff9c69b5bf00a7ad479416ddfd550d27": {
+      "events": [
+        "BINANCE:293172:b04047c5c882c0428f31e19c56c9f841eb421612d13ff77696b7f106d9314c51",
+        "BITHUMB:1656391:8eb0b14f03e41e80473f0b12bbed52341679d4acc9d4e84875671f5db83f90d8"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 12:19 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스는 bStocks를 통해 MU, MVLL, INTW, SKDD, SKUU, NVDL, MUU, SOXX, KORU, SOXL, TMF 및 DRAM의 현금 배당금 분배를 지원합니다\n<i>Binance Will Support the Cash Dividend Distribution of MU, MVLL, INTW, SKDD, SKUU, NVDL, MUU, SOXX, KORU, SOXL, TMF, and DRAM via bStocks</i>\n12/24 12:00:06 · <a href=\"https://www.binance.com/en/support/announcement/ef952ccde722471196cea042e987c0e3\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n낫코인(NOT) 원화 마켓 추가\n🔄 기존 공지 변경\n12/24 10:37:21 · <a href=\"https://feed.bithumb.com/notice/1656391\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
