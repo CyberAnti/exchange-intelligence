@@ -484,24 +484,27 @@
     "BINANCE:293172": "b04047c5c882c0428f31e19c56c9f841eb421612d13ff77696b7f106d9314c51",
     "BINANCE:293127": "4edaf1c473cfdd1fc7aba7d83546ce3bd64b53456014348a9157d091b456ca10",
     "BINANCE:293214": "d3b76d5ebac781422c7d6dce3c591ea7b1cbc50fc2b8a9ff1834e0598be2dd0c",
-    "BITHUMB:1656396": "b13ee92cde230561b8ed3b9efdce4d95663e04bea70a8f7cfacc5b518aa16af1"
+    "BITHUMB:1656396": "b13ee92cde230561b8ed3b9efdce4d95663e04bea70a8f7cfacc5b518aa16af1",
+    "BINANCE:293219": "dacc58dfe2c770a413cfc32e73a6ba2dc294212b1ca873a6490472478de654b4",
+    "BYBIT:article.artdd1d1c188a61": "9febb1c79dcfe316560e0c56fb3a872d4735e852db3995bb20836049114c9f0c",
+    "BYBIT:article.art127f381e87c4": "d3f7d2f87428ed62d4109faceb0a31bbd76ae548dc48f7d4a1973f733b54f29e"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-24T16:40:04.899759+09:00"
+      "checked": "2026-12-24T17:34:47.456323+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-24T16:40:04.899993+09:00"
+      "checked": "2026-12-24T17:34:47.456727+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-24T16:40:04.900025+09:00"
+      "checked": "2026-12-24T17:34:47.456789+09:00"
     }
   },
   "report_queue": {
@@ -3025,6 +3028,24 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 16:40 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 선물 업데이트 TradFi Perps에 대한 거래 수수료 할인(2026-12-30)\n<i>Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-12-30)</i>\n12/24 16:00:07 · <a href=\"https://www.binance.com/en/support/announcement/fef6bd2449a542c8978de7a490b84d7d\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🔴 <b>거래지원 종료</b>\n사이버(CYBER) 거래유의종목 지정 해제 및 이니시아(INIT) 거래지원 종료\n12/24 16:00:00 · <a href=\"https://feed.bithumb.com/notice/1656396\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "93be9b2a5b5fad0c27d78ad9976cb04da122225df714909535888ff600de1f72": {
+      "events": [
+        "BINANCE:293219:dacc58dfe2c770a413cfc32e73a6ba2dc294212b1ca873a6490472478de654b4",
+        "BYBIT:article.artdd1d1c188a61:9febb1c79dcfe316560e0c56fb3a872d4735e852db3995bb20836049114c9f0c",
+        "BYBIT:article.art127f381e87c4:d3f7d2f87428ed62d4109faceb0a31bbd76ae548dc48f7d4a1973f733b54f29e"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 17:34 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 3건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 거래소, bStocks 거래 쌍에 대한 제로 메이커 수수료 프로모션 연장 - 2026-12-24\n<i>Binance Exchange Extends Zero Maker Fee Promotion for bStocks Trading Pairs - 2026-12-24</i>\n12/24 17:00:05 · <a href=\"https://www.binance.com/en/support/announcement/2582135a0d584e3782ac7e17734ed957\">원문 보기</a>\n\n<b>🟠 BYBIT · 2건</b>\n\n🔴 <b>거래지원 종료</b>\nBybit, 2026년 12월 31일 2개 거래쌍 상장폐지 예정\n<i>Bybit to Delist 2 Trading Pair(s) on Dec 31, 2026</i>\n12/24 17:00:03 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-delist-2-trading-pair-s-on-dec-31-2026--artdd1d1c188a61/\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\nBybit, 2026년 12월 31일 2개의 토큰 상장 폐지 예정\n<i>Bybit to Delist 2 Token(s) on Dec 31, 2026</i>\n12/24 17:00:03 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-delist-2-token-s-on-dec-31-2026--art127f381e87c4/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
