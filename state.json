@@ -499,24 +499,25 @@
     "BINANCE:293233": "91096b845594a6ed7acfa8a9222a85039bdd65163114b224ce040b4a2f345298",
     "BINANCE:293269": "b9255e492ca27d55e25b20ea167d39fbeb13677165ba7c84b9f9a2b16bd94553",
     "BITHUMB:1656404": "0ed6ac7126ea7ce9d8d9d3c232ce7cb91694c0d9e6a3d972b0286c51fc9126e1",
-    "BITHUMB:1656403": "03a7a42b20971e17738fb0e5cbcd40bf78957d1073603b80ef9aab625698f977"
+    "BITHUMB:1656403": "03a7a42b20971e17738fb0e5cbcd40bf78957d1073603b80ef9aab625698f977",
+    "BYBIT:article.art1989e3d7be28": "df3ded4fddbbb417a1e61ad40be6e530aad52a24b466cec143384b465cd48bf6"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-25T18:20:11.303500+09:00"
+      "checked": "2026-12-25T19:04:38.462314+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-25T18:20:11.303709+09:00"
+      "checked": "2026-12-25T19:04:38.462560+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-25T18:20:11.303735+09:00"
+      "checked": "2026-12-25T19:04:38.462602+09:00"
     }
   },
   "report_queue": {
@@ -3180,6 +3181,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.24 23:42 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 2건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟠 <b>입출금</b>\n오닉스코인(XCN) 입출금 일시 중단 안내\n🔄 기존 공지 변경\n12/24 22:45:33 · <a href=\"https://feed.bithumb.com/notice/1656403\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n가상자산 분기실사를 위한 가상자산 입출금 일시 중지 안내\n🔄 기존 공지 변경\n12/24 18:00:00 · <a href=\"https://feed.bithumb.com/notice/1656395\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "778cbdf3adc8eb1dc4b01c432ef25bba5dc68405fa177ea2a03d28cc4e69f946": {
+      "events": [
+        "BYBIT:article.art1989e3d7be28:df3ded4fddbbb417a1e61ad40be6e530aad52a24b466cec143384b465cd48bf6"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.25 19:04 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n🔴 <b>거래지원 종료</b>\nMOVR, INIT, SLX, CORE 담보 및 대출 자산 중단\n<i>Discontinuation of MOVR, INIT, SLX, CORE  as Collateral and Lending Asset</i>\n12/25 19:00:03 · <a href=\"https://announcements.bybit.com/en/article/discontinuation-of-movr-init-slx-core-as-collateral-and-lending-asset--art1989e3d7be28/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
