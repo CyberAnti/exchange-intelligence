@@ -502,24 +502,25 @@
     "BITHUMB:1656403": "03a7a42b20971e17738fb0e5cbcd40bf78957d1073603b80ef9aab625698f977",
     "BYBIT:article.art1989e3d7be28": "df3ded4fddbbb417a1e61ad40be6e530aad52a24b466cec143384b465cd48bf6",
     "BYBIT:article.art19b0aecd612c": "a67c67bff9c906cb261ea305e7dd197927103f35ab989c1e6e36d781953784b6",
-    "BITHUMB:1656405": "fa8325b222e62f5f2f5540b7eb19985c1cd860bd463e4bcbac6c565872aaf22e"
+    "BITHUMB:1656405": "fa8325b222e62f5f2f5540b7eb19985c1cd860bd463e4bcbac6c565872aaf22e",
+    "BINANCE:293287": "9e33a27e44d721159ea275742d160f17447374e8fd64b4fd95c10006ca2d072e"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-26T21:21:03.502893+09:00"
+      "checked": "2026-12-26T22:12:13.718453+09:00"
     },
     "BYBIT": {
-      "status": "SUCCESS",
-      "articles": 20,
-      "checked": "2026-12-26T21:21:03.503104+09:00"
+      "status": "FAILED",
+      "error": "HTTPError",
+      "checked": "2026-12-26T22:12:13.718668+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-26T21:21:03.503132+09:00"
+      "checked": "2026-12-26T22:12:13.718673+09:00"
     }
   },
   "report_queue": {
@@ -3231,6 +3232,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.26 12:27 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n만타 네트워크(MANTA) 입출금 일시 중지 안내\n12/26 11:24:21 · <a href=\"https://feed.bithumb.com/notice/1656405\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "2c29ce5882411b3c31b64a20ca58739383a101e925d54b00aa4c1f6e6261440c": {
+      "events": [
+        "BINANCE:293287:9e33a27e44d721159ea275742d160f17447374e8fd64b4fd95c10006ca2d072e"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.26 22:12 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 2/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\nNotice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts\n<i>한글 번역 미제공</i>\n12/26 21:50:47 · <a href=\"https://www.binance.com/en/support/announcement/5c9953b2665c48bfbc2b21982b03a3ed\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BITHUMB\n⚪ 미연결·오류: BYBIT, OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
