@@ -497,7 +497,7 @@
     "BITHUMB:1656402": "3cd254437361420f9701ab4c0077027e8fd424faad34197b7502eed8bdf9543f",
     "BINANCE:293236": "eba25e21139662d6c718a5f82dec3f4f1c4e88ae3c46dc0578522c006e5b312a",
     "BINANCE:293233": "91096b845594a6ed7acfa8a9222a85039bdd65163114b224ce040b4a2f345298",
-    "BINANCE:293269": "b9255e492ca27d55e25b20ea167d39fbeb13677165ba7c84b9f9a2b16bd94553",
+    "BINANCE:293269": "95b5a6a691ab1d914b8b46ce2b0b07a35d71e800cd49da06811818fe344c8013",
     "BITHUMB:1656404": "0ed6ac7126ea7ce9d8d9d3c232ce7cb91694c0d9e6a3d972b0286c51fc9126e1",
     "BITHUMB:1656403": "03a7a42b20971e17738fb0e5cbcd40bf78957d1073603b80ef9aab625698f977",
     "BYBIT:article.art1989e3d7be28": "df3ded4fddbbb417a1e61ad40be6e530aad52a24b466cec143384b465cd48bf6",
@@ -511,24 +511,27 @@
     "BYBIT:article.artd37fac47c9d5": "f1c2775d7d30956f9f90d82fbe22688de0f100acfc8e3c42fff6f02333847eea",
     "BITHUMB:1656480": "5387a37d8164193f462a372e9b9cba6784d7eae4fc17c14ee8261c29afe31489",
     "BITHUMB:1656479": "99c471b8ece58f554fe778837b80d45f835214889f43ea71cc258575bbed69c0",
-    "BITHUMB:1656478": "e69137f4153520566a070fe6cfbbe99e3e52f19914f0aa9d4d72dea39fc7d418"
+    "BITHUMB:1656478": "e69137f4153520566a070fe6cfbbe99e3e52f19914f0aa9d4d72dea39fc7d418",
+    "BINANCE:293358": "94919c4e14181b7646d855bf1d89dd7101877d945a49bbddda320a82825795db",
+    "BYBIT:article.arta6fa23259a70": "3970fd0f091f8849d7ef1251293066961f55645ed34b531bc5f7f469d4e7edc2",
+    "BITHUMB:1656481": "5a903c124077b884ba67bde4fb2de2a4021e140ddbc49304775626452573d1c3"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-28T17:34:45.384109+09:00"
+      "checked": "2026-12-29T04:23:33.084912+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-28T17:34:45.384273+09:00"
+      "checked": "2026-12-29T04:23:33.085206+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-28T17:34:45.384293+09:00"
+      "checked": "2026-12-29T04:23:33.085239+09:00"
     }
   },
   "report_queue": {
@@ -3279,6 +3282,25 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.28 17:34 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 8건  |  거래소 3/5\n\n<b>🟡 BINANCE · 3건</b>\n\n🟠 <b>입출금</b>\n바이낸스는 일부 네트워크의 토큰 입출금 지원을 중단합니다 - 2027-01-03\n<i>Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2027-01-03</i>\n12/28 17:00:10 · <a href=\"https://www.binance.com/en/support/announcement/f40fde1be2874c28a08fa4a3ed74869e\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n바이낸스, 모나드(MON) 네트워크에 USDC(USDC)와 테더(USDT) 통합 완료, 입출금 개시 - 2026-12-28\n<i>Binance Completes Integration of USDC (USDC) and Tether (USDT) on Monad (MON) Network, Opens Deposits and Withdrawals - 2026-12-28</i>\n12/28 12:00:02 · <a href=\"https://www.binance.com/en/support/announcement/6660048b6a3347f8a4713785d878e040\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n오늘의 단어: BNB 보상을 잠금 해제하기 위해 &quot;2026년 바이낸스 리뷰&quot;에 대한 지식을 테스트해보세요!\n<i>Word of the Day: Test Your Knowledge on “Binance Year in Review 2026” to Unlock BNB Rewards!</i>\n12/28 11:00:10 · <a href=\"https://www.binance.com/en/support/announcement/005ecf6c613d4618a9395fc49d0a4944\">원문 보기</a>\n\n<b>🟠 BYBIT · 2건</b>\n\n⚪ <b>일반 공지</b>\n1분 업/다운이 이제 Bybit Odds에 적용됩니다\n<i>1-Minute Up/Down Is Now Live on Bybit Odds</i>\n12/28 17:00:00 · <a href=\"https://announcements.bybit.com/en/article/1-minute-up-down-is-now-live-on-bybit-odds--artd37fac47c9d5/\">원문 보기</a>\n\n\n🔵 <b>시스템</b>\n선택된 무기한 계약에 대한 위험 한도 조정 XRPUSDT,XAUTUSDT...(2026년 12월 31일)\n<i>Risk limit adjustment for selected Perpetual Contracts XRPUSDT,XAUTUSDT...(Dec 31, 2026)</i>\n12/28 15:51:20 · <a href=\"https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-xrpusdt-xautusdt-dec-31-2026--artde767d87304b/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 3건</b>\n\n🟠 <b>입출금</b>\n루나2(LUNA2) 출금 일시 중지 안내 (12/29 오후 6시~)\n12/28 17:00:00 · <a href=\"https://feed.bithumb.com/notice/1656480\">원문 보기</a>\n\n\n🔴 <b>투자유의</b>\n알케미페이(ACH), 에인션트8(A8) 거래유의종목 지정\n12/28 16:00:00 · <a href=\"https://feed.bithumb.com/notice/1656479\">원문 보기</a>\n\n\n🟣 <b>에어드롭</b>\n12월 4주차 가스(GAS) 에어드랍 지급 안내\n12/28 14:46:26 · <a href=\"https://feed.bithumb.com/notice/1656478\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "7dc87d85bdefcc78e85bb6190806e0aaa1be7cd226770a572fa235a7da9b4487": {
+      "events": [
+        "BINANCE:293358:94919c4e14181b7646d855bf1d89dd7101877d945a49bbddda320a82825795db",
+        "BINANCE:293269:95b5a6a691ab1d914b8b46ce2b0b07a35d71e800cd49da06811818fe344c8013",
+        "BYBIT:article.arta6fa23259a70:3970fd0f091f8849d7ef1251293066961f55645ed34b531bc5f7f469d4e7edc2",
+        "BITHUMB:1656481:5a903c124077b884ba67bde4fb2de2a4021e140ddbc49304775626452573d1c3"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.29 04:23 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n⚪ <b>일반 공지</b>\n교차마진 및 포트폴리오 마진 담보비율 업데이트 (2026-12-31)\n<i>Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-12-31)</i>\n12/28 20:00:04 · <a href=\"https://www.binance.com/en/support/announcement/e36f94f130a248e68b833a4065172876\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\nSAMSUNGUSDT 및 SAMSUNGEMUSDT TradFi 무기한 계약의 배당 조정 프로세스에 대한 중요 업데이트(2026-12-29)\n<i>Important Updates on Dividend Adjustment Process of SAMSUNGUSDT and SAMSUNGEMUSDT TradFi Perpetual Contracts (2026-12-29)</i>\n🔄 기존 공지 변경\n12/24 21:45:08 · <a href=\"https://www.binance.com/en/support/announcement/f7484a1a6d9e4e119643720f7fef79d0\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔴 <b>거래지원 종료</b>\nUSDC 무기한계약 2종 상장폐지\n<i>Delisting of 2 USDC Perpetual Contracts</i>\n12/28 20:24:24 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-2-usdc-perpetual-contracts--arta6fa23259a70/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n헤데라(HBAR) 입출금 일시 중지 안내 (12/29 오후 7시~)\n12/28 17:30:00 · <a href=\"https://feed.bithumb.com/notice/1656481\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
