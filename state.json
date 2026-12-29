@@ -520,25 +520,28 @@
     "BINANCE:293376": "8b786f2854309f6a89c2fbbfabeab97db1c604f5a6326923535a519836dfbe7c",
     "BINANCE:293372": "ad7441fa3146ac55121041ccb5796d2a9eff82c1aa76efae2c9d1e9459f872c4",
     "BYBIT:article.art0e3010f24a08": "de397a9cc1b21a4a5aae770671c19b08c5e6687cabfe1a98b482d26dde6e1eb6",
-    "BITHUMB:1656484": "bb2665a6f0550966749593ee0be63bee361fa06afd0d3ce165383ba512ba7183",
-    "BITHUMB:1656483": "7ff57216f40bd987718444d125304b6382b54b1c507135277833f6773858e1b2"
+    "BITHUMB:1656484": "60c78442b960a31ac0de28857fcb80f14f1d8c6a29574fcce1e7272c8c7c40fe",
+    "BITHUMB:1656483": "7ff57216f40bd987718444d125304b6382b54b1c507135277833f6773858e1b2",
+    "BINANCE:293389": "f5c8610981b9e5335b7098274ba9045e62b6fd9d9ca00a66cf2ee99690491aaf",
+    "BINANCE:293383": "f4ddae84aa8649b4b06c0d41609439113400ee9143c6a4e5e2a66847d3bc9ce6",
+    "BYBIT:article.artfe24d50fabcc": "2efa098e5bbff89edf880366737400f07cf1cd07bad778f228474108c66ee949"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-29T18:54:53.523190+09:00"
+      "checked": "2026-12-30T02:36:46.766772+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-29T18:54:53.523417+09:00"
+      "checked": "2026-12-30T02:36:46.767016+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-29T18:54:53.523442+09:00"
+      "checked": "2026-12-30T02:36:46.767037+09:00"
     }
   },
   "report_queue": {
@@ -3345,6 +3348,25 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.29 18:54 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 6건  |  거래소 3/5\n\n<b>🟡 BINANCE · 3건</b>\n\n🎁 <b>이벤트</b>\n이번 12월 선물 거래 및 승리: 작업을 완료하여 200 BNB를 보상으로 공유하세요!\n<i>Trade Futures &amp; Win This December: Complete Tasks to Share 200 BNB in Rewards!</i>\n12/29 17:30:08 · <a href=\"https://www.binance.com/en/support/announcement/757360312d004fe0be914e74930cea9b\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n바이낸스 옵션: 일일 옵션 행사 수수료 없음(2026-12-30)\n<i>Binance Options: Zero Exercise Fee on Daily Options (2026-12-30)</i>\n12/29 17:00:09 · <a href=\"https://www.binance.com/en/support/announcement/c2c569f5314d479bb28c072563740b3a\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\nUSDⓈ-M 무기한 계약의 레버리지 및 마진 등급 업데이트(2026-12-31)\n<i>Update on the Leverage &amp; Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-31)</i>\n12/29 15:00:10 · <a href=\"https://www.binance.com/en/support/announcement/5fcd43a991f3444ab7ba748f3f315f6c\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit의 Terra(LUNA) v2.22.2 네트워크 업그레이드 지원\n<i>Bybit to Support Terra (LUNA) v2.22.2 Network Upgrade</i>\n12/29 17:50:06 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-terra-luna-v2-22-2-network-upgrade--art0e3010f24a08/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🟢 <b>신규 상장</b>\n디아(DIA) 원화 마켓 추가 (거래 오픈 오후 7시 예정)\n12/29 14:30:57 · <a href=\"https://feed.bithumb.com/notice/1656484\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\n스크롤(SCR) 네트워크 전환으로 인한 출금 중지 안내 (12/29 오후 6시~)\n12/29 12:00:00 · <a href=\"https://feed.bithumb.com/notice/1656483\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "6a11295b4552d386b4fa979d5fe0e94960942672a717848c417ccf462fe7d4ef": {
+      "events": [
+        "BINANCE:293389:f5c8610981b9e5335b7098274ba9045e62b6fd9d9ca00a66cf2ee99690491aaf",
+        "BINANCE:293383:f4ddae84aa8649b4b06c0d41609439113400ee9143c6a4e5e2a66847d3bc9ce6",
+        "BYBIT:article.artfe24d50fabcc:2efa098e5bbff89edf880366737400f07cf1cd07bad778f228474108c66ee949",
+        "BITHUMB:1656484:60c78442b960a31ac0de28857fcb80f14f1d8c6a29574fcce1e7272c8c7c40fe"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.30 02:36 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스는 bStocks를 통해 EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY에 대한 잠재적 소비세 분배를 지원합니다.\n<i>Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY via bStocks</i>\n12/29 23:00:03 · <a href=\"https://www.binance.com/en/support/announcement/3f7de2456e69446da2d40a470b86956b\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n바이낸스 알파 거래 대회: UnifAI 네트워크(UAI) 거래 및 20만 달러 상당의 보상 공유 (2026-12-29)\n<i>Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29)</i>\n12/29 20:00:07 · <a href=\"https://www.binance.com/en/support/announcement/fc4721806b9f42d1a8e96a9726a017fa\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nBybit의 헤데라(HBAR) 네트워크 업그레이드 지원 (2026년 12월 29일)\n<i>Bybit to Support Hedera (HBAR) Network Upgrade (Dec 29, 2026)</i>\n12/29 19:50:05 · <a href=\"https://announcements.bybit.com/en/article/bybit-to-support-hedera-hbar-network-upgrade-dec-29-2026--artfe24d50fabcc/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟢 <b>신규 상장</b>\n디아(DIA) 원화 마켓 추가 (거래 오픈 오후 7시 예정)\n🔄 기존 공지 변경\n12/29 14:30:57 · <a href=\"https://feed.bithumb.com/notice/1656484\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
