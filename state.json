@@ -514,24 +514,25 @@
     "BITHUMB:1656478": "e69137f4153520566a070fe6cfbbe99e3e52f19914f0aa9d4d72dea39fc7d418",
     "BINANCE:293358": "94919c4e14181b7646d855bf1d89dd7101877d945a49bbddda320a82825795db",
     "BYBIT:article.arta6fa23259a70": "3970fd0f091f8849d7ef1251293066961f55645ed34b531bc5f7f469d4e7edc2",
-    "BITHUMB:1656481": "5a903c124077b884ba67bde4fb2de2a4021e140ddbc49304775626452573d1c3"
+    "BITHUMB:1656481": "5a903c124077b884ba67bde4fb2de2a4021e140ddbc49304775626452573d1c3",
+    "BINANCE:293356": "d6f61bf37b5931418675713be055e044d8fa9a5701ff09049901318f04c57aa2"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-29T04:23:33.084912+09:00"
+      "checked": "2026-12-29T11:31:36.309464+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-29T04:23:33.085206+09:00"
+      "checked": "2026-12-29T11:31:36.309694+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-29T04:23:33.085239+09:00"
+      "checked": "2026-12-29T11:31:36.309723+09:00"
     }
   },
   "report_queue": {
@@ -3301,6 +3302,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.29 04:23 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 2건</b>\n\n⚪ <b>일반 공지</b>\n교차마진 및 포트폴리오 마진 담보비율 업데이트 (2026-12-31)\n<i>Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-12-31)</i>\n12/28 20:00:04 · <a href=\"https://www.binance.com/en/support/announcement/e36f94f130a248e68b833a4065172876\">원문 보기</a>\n\n\n⚪ <b>일반 공지</b>\nSAMSUNGUSDT 및 SAMSUNGEMUSDT TradFi 무기한 계약의 배당 조정 프로세스에 대한 중요 업데이트(2026-12-29)\n<i>Important Updates on Dividend Adjustment Process of SAMSUNGUSDT and SAMSUNGEMUSDT TradFi Perpetual Contracts (2026-12-29)</i>\n🔄 기존 공지 변경\n12/24 21:45:08 · <a href=\"https://www.binance.com/en/support/announcement/f7484a1a6d9e4e119643720f7fef79d0\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔴 <b>거래지원 종료</b>\nUSDC 무기한계약 2종 상장폐지\n<i>Delisting of 2 USDC Perpetual Contracts</i>\n12/28 20:24:24 · <a href=\"https://announcements.bybit.com/en/article/delisting-of-2-usdc-perpetual-contracts--arta6fa23259a70/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🟠 <b>입출금</b>\n헤데라(HBAR) 입출금 일시 중지 안내 (12/29 오후 7시~)\n12/28 17:30:00 · <a href=\"https://feed.bithumb.com/notice/1656481\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "5ad40bf5b1375b9e4d8a7935752d0e9f348a99b21d765349fe7c34dc3ea10def": {
+      "events": [
+        "BINANCE:293356:d6f61bf37b5931418675713be055e044d8fa9a5701ff09049901318f04c57aa2"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.29 11:31 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 수익 창출: 첫 번째 구독을 하고 선택된 주요 ETF에 대해 추가 10% APR 부스트를 즐겨보세요\n<i>Binance Earn: Make Your First Subscription and Enjoy an Additional 10% APR Boost on Selected Featured ETFs</i>\n12/29 11:00:09 · <a href=\"https://www.binance.com/en/support/announcement/c0f4f1a60ae24c838fa4b99cd401714d\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
