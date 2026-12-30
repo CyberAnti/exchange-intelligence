@@ -540,24 +540,28 @@
     "BYBIT:article.art1b2c6adf8566": "d2fbe64dfd4bfb13c07dea42dea13f197d8619f51932b3118ff640c306a1f2ac",
     "BYBIT:article.art98a5dfeac241": "60cd5402ce5a269ade1ea646bb009f9c0f81b8ade85240d1adda7de96d45295d",
     "BYBIT:article.arte58d3b472654": "5207da77c86738a7dc93da52661e532695eea6e11f4ed9a4ef3dd49eed03fa64",
-    "BITHUMB:1656506": "7a225340b4f167bb24de1673f2115d9fd34fbe3b315fd065a30a7857b25c86e1"
+    "BITHUMB:1656506": "7a225340b4f167bb24de1673f2115d9fd34fbe3b315fd065a30a7857b25c86e1",
+    "BINANCE:293481": "438190f32201c174c33db010c687339afffa83148d49801ea45e5b94b0e8ea8f",
+    "BINANCE:293477": "48c302399d477599f5955cfb29c4250c0f8296051ff2e1046b5e422e6c3c6c9e",
+    "BINANCE:293475": "9dae3e68e9b323f60ebaacd43a9714f59d610c57bbc81d5b9274ebb6ab9cfc22",
+    "BITHUMB:1656507": "85971fc60be5cea5a322bcf9aed0325a9793487f0aaa7ce09b21265236ecd154"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-30T19:30:50.346765+09:00"
+      "checked": "2026-12-31T02:54:00.672505+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-30T19:30:50.347075+09:00"
+      "checked": "2026-12-31T02:54:00.672707+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-30T19:30:50.347112+09:00"
+      "checked": "2026-12-31T02:54:00.672736+09:00"
     }
   },
   "report_queue": {
@@ -3440,6 +3444,25 @@
       ],
       "progress": {
         "TELEGRAM_CHAT_ID": 2,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "083bc9bb721f1f1cfdf8d77367c69a5c90e72a795e4fa9bc4e21242fe68845b6": {
+      "events": [
+        "BINANCE:293481:438190f32201c174c33db010c687339afffa83148d49801ea45e5b94b0e8ea8f",
+        "BINANCE:293477:48c302399d477599f5955cfb29c4250c0f8296051ff2e1046b5e422e6c3c6c9e",
+        "BINANCE:293475:9dae3e68e9b323f60ebaacd43a9714f59d610c57bbc81d5b9274ebb6ab9cfc22",
+        "BITHUMB:1656507:85971fc60be5cea5a322bcf9aed0325a9793487f0aaa7ce09b21265236ecd154"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.31 02:54 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 4건  |  거래소 3/5\n\n<b>🟡 BINANCE · 3건</b>\n\n🎁 <b>이벤트</b>\n지역 독점 추천 러시 2차: 친구를 초대하여 250,000 USDT의 토큰 바우처를 공유하세요\n<i>Region-Exclusive Referral Rush Round 2: Invite Friends to Share 250,000 USDT in Token Vouchers</i>\n12/30 21:00:04 · <a href=\"https://www.binance.com/en/support/announcement/c02f7849259b4085beea0f2ac61db07e\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\nUSD1 보유로 USD1 토큰 5백만 개 공유 (2027-01-01)\n<i>Hold USD1 to Share 5 Million USD1 Tokens (2027-01-01)</i>\n12/30 20:30:05 · <a href=\"https://www.binance.com/en/support/announcement/633feeaf2f9e4df490be2b70e581bd3c\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n가상 눈덩이 게임에 참여하여 5,000 USDC의 토큰 바우처 보상을 공유하세요\n<i>Join the Virtual Snowball Game to Share 5,000 USDC in Token Voucher Rewards</i>\n12/30 20:00:04 · <a href=\"https://www.binance.com/en/support/announcement/29c64a54ad6946a6879402c9da19d55b\">원문 보기</a>\n\n<b>🟠 BITHUMB · 1건</b>\n\n🔴 <b>투자유의</b>\n비트텐서(TAO) 거래유의종목 지정\n12/30 19:30:00 · <a href=\"https://feed.bithumb.com/notice/1656507\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
         "TELEGRAM_GROUP_CHAT_ID": 0
       }
     }
