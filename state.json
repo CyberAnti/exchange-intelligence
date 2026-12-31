@@ -553,24 +553,25 @@
     "BINANCE:293508": "a623e9928ea06bb6e1facf4ac4333ee7eca15187d6e4748914b30358f7e6ea80",
     "BYBIT:article.art0c7cbe233f6d": "32dee7497b6338599bf21dc2dcbaeaec2d7f5b41bc6fc0f2ad1c80176ecbb249",
     "BITHUMB:1656515": "2c2e0e871606f03b71ff187bc51ddd367e2d04d95871511e870dbbd00ffcf53d",
-    "BITHUMB:1656514": "f93606d1ecac9a4789fd44d8b7560eee6b415aa43862f656d91fdac4080c2ca1"
+    "BITHUMB:1656514": "f93606d1ecac9a4789fd44d8b7560eee6b415aa43862f656d91fdac4080c2ca1",
+    "BINANCE:293551": "61e9c282014b42ee0322afc7d08ed32d02baa6fc22789f4f10c57a84247ab8fa"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2026-12-31T20:22:49.985675+09:00"
+      "checked": "2027-01-01T03:53:33.134717+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2026-12-31T20:22:49.985855+09:00"
+      "checked": "2027-01-01T03:53:33.135020+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2026-12-31T20:22:49.985872+09:00"
+      "checked": "2027-01-01T03:53:33.135051+09:00"
     }
   },
   "report_queue": {
@@ -3504,6 +3505,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2026.12.31 20:22 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 8건  |  거래소 3/5\n\n<b>🟡 BINANCE · 5건</b>\n\n🎁 <b>이벤트</b>\n바이낸스 알파 트레이딩 대회: ICNT(Trade Impossible Cloud Network) 및 20만 달러 상당의 보상 공유(2026-12-31)\n<i>Binance Alpha Trading Competition: Trade Impossible Cloud Network (ICNT) and Share $200K Worth of Rewards (2026-12-31)</i>\n12/31 20:00:03 · <a href=\"https://www.binance.com/en/support/announcement/3e270736bd414948bd2b0eb237365d29\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n1월 제휴 듀얼 스타 프로그램: 제휴 회원 및 신규 초대 사용자를 위한 보상으로 450,000 USDC!\n<i>January Affiliate Dual-Star Program: 450,000 USDC in Rewards for Affiliates and New Invited Users!</i>\n12/31 19:00:06 · <a href=\"https://www.binance.com/en/support/announcement/5522c0040e334568a3466d0875c84f53\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\nBALLER SQUAD S2: 새해가 다가오고 있습니다. 팀을 구성하고 NBA를 예측하고 50,000 USDT를 공유하세요!\n<i>BALLER SQUAD S2: NEW YEAR Is Coming — Team Up, Predict NBA, and Share 50,000 USDT!</i>\n12/31 18:15:10 · <a href=\"https://www.binance.com/en/support/announcement/5f131a9fbacb407490ed1442e2dc2495\">원문 보기</a>\n\n\n🎁 <b>이벤트</b>\n1월 추천 토너먼트: 친구를 초대하고 순위표에 오르고 토큰 바우처로 최대 1,000 USDC를 획득하세요\n<i>January Referral Tournament: Invite Friends, Climb the Leaderboard and Earn Up to 1,000 USDC in Token Vouchers</i>\n12/31 18:00:01 · <a href=\"https://www.binance.com/en/support/announcement/3b59c11dd366477682ae4c0dbff3d629\">원문 보기</a>\n\n\n🔴 <b>거래지원 종료</b>\n바이낸스 대출은 2027년 1월 6일에 REQ 및 TUSD 담보 자산을 상장 폐지합니다\n<i>Binance Loans Will Delist Collateral Assets: REQ and TUSD on 2027-01-06</i>\n12/31 17:00:05 · <a href=\"https://www.binance.com/en/support/announcement/8018a51c99cf408085463de26184550b\">원문 보기</a>\n\n<b>🟠 BYBIT · 1건</b>\n\n🔵 <b>시스템</b>\nTradFi Perp 인센티브 프로그램 업데이트\n<i>TradFi Perp Incentive Program Update</i>\n12/31 17:21:32 · <a href=\"https://announcements.bybit.com/en/article/tradfi-perp-incentive-program-update--art0c7cbe233f6d/\">원문 보기</a>\n\n<b>🟠 BITHUMB · 2건</b>\n\n🔴 <b>거래지원 종료</b>\n플럭스(FLUX), 펌프(PUMPBTC) 거래지원 종료\n12/31 16:00:00 · <a href=\"https://feed.bithumb.com/notice/1656515\">원문 보기</a>\n\n\n🟠 <b>입출금</b>\nData Network 네트워크 계열 가상자산 2종 입출금 일시 중지 안내 (01/03 오후 6시~)\n12/31 12:15:00 · <a href=\"https://feed.bithumb.com/notice/1656514\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "02770ec4810fee93a886cda12d71ae4cd3afc359d2f148a3dcd882c33ef66b2a": {
+      "events": [
+        "BINANCE:293551:61e9c282014b42ee0322afc7d08ed32d02baa6fc22789f4f10c57a84247ab8fa"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2027.01.01 03:53 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 아시아 Pte. Ltd., Gelephu Mindfulness City에서 운영할 수 있는 전체 라이센스 취득\n<i>Binance Asia Pte. Ltd. Receives Full License to Operate in Gelephu Mindfulness City</i>\n12/31 22:00:11 · <a href=\"https://www.binance.com/en/support/announcement/a33b6921967542308ad4a71dbcbc2482\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
