@@ -554,24 +554,25 @@
     "BYBIT:article.art0c7cbe233f6d": "32dee7497b6338599bf21dc2dcbaeaec2d7f5b41bc6fc0f2ad1c80176ecbb249",
     "BITHUMB:1656515": "2c2e0e871606f03b71ff187bc51ddd367e2d04d95871511e870dbbd00ffcf53d",
     "BITHUMB:1656514": "f93606d1ecac9a4789fd44d8b7560eee6b415aa43862f656d91fdac4080c2ca1",
-    "BINANCE:293551": "61e9c282014b42ee0322afc7d08ed32d02baa6fc22789f4f10c57a84247ab8fa"
+    "BINANCE:293551": "61e9c282014b42ee0322afc7d08ed32d02baa6fc22789f4f10c57a84247ab8fa",
+    "BYBIT:article.art397ced3e018e": "6c8391b6f6b9b34e55d0445804923fcf0eabd35a6597f597cf3f664a0142a0c0"
   },
   "pending": {},
   "health": {
     "BINANCE": {
       "status": "SUCCESS",
       "articles": 140,
-      "checked": "2027-01-01T13:30:02.974666+09:00"
+      "checked": "2027-01-01T22:04:51.575597+09:00"
     },
     "BYBIT": {
       "status": "SUCCESS",
       "articles": 20,
-      "checked": "2027-01-01T13:30:02.974935+09:00"
+      "checked": "2027-01-01T22:04:51.575870+09:00"
     },
     "BITHUMB": {
       "status": "SUCCESS",
       "articles": 5,
-      "checked": "2027-01-01T13:30:02.974973+09:00"
+      "checked": "2027-01-01T22:04:51.575911+09:00"
     }
   },
   "report_queue": {
@@ -3521,6 +3522,22 @@
       ],
       "reports": [
         "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2027.01.01 03:53 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟡 BINANCE · 1건</b>\n\n⚪ <b>일반 공지</b>\n바이낸스 아시아 Pte. Ltd., Gelephu Mindfulness City에서 운영할 수 있는 전체 라이센스 취득\n<i>Binance Asia Pte. Ltd. Receives Full License to Operate in Gelephu Mindfulness City</i>\n12/31 22:00:11 · <a href=\"https://www.binance.com/en/support/announcement/a33b6921967542308ad4a71dbcbc2482\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
+      ],
+      "targets": [
+        "TELEGRAM_CHAT_ID",
+        "TELEGRAM_GROUP_CHAT_ID"
+      ],
+      "progress": {
+        "TELEGRAM_CHAT_ID": 1,
+        "TELEGRAM_GROUP_CHAT_ID": 0
+      }
+    },
+    "e30fe765276c5fe33054b36847b4f110e9a01a3f90a8dce8320c4378ffb7df7b": {
+      "events": [
+        "BYBIT:article.art397ced3e018e:6c8391b6f6b9b34e55d0445804923fcf0eabd35a6597f597cf3f664a0142a0c0"
+      ],
+      "reports": [
+        "<b>◆ EXCHANGE INTELLIGENCE V1.1</b>\n2027.01.01 22:04 KST\n━━━━━━━━━━━━━━━━━━━━\n📋 신규·변경 공지 1건  |  거래소 3/5\n\n<b>🟠 BYBIT · 1건</b>\n\n⚪ <b>일반 공지</b>\nShort-Dated Options Fee Discount Extended: Save Up to 14%\n<i>한글 번역 미제공</i>\n01/01 19:00:00 · <a href=\"https://announcements.bybit.com/en/article/short-dated-options-fee-discount-extended-save-up-to-14--art397ced3e018e/\">원문 보기</a>\n\n━━━━━━━━━━━━━━━━━━━━\n🟢 정상: BINANCE, BYBIT, BITHUMB\n⚪ 미연결·오류: OKX, UPBIT\n5 MIN MONITORING | KST"
       ],
       "targets": [
         "TELEGRAM_CHAT_ID",
